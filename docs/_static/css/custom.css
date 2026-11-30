@@ -320,6 +320,26 @@ table.docutils.plain td {
   overflow: visible;
 }
 
+/* Stop wrapped lines in table cells overlapping.
+   The theme fixes td p at line-height 1rem (16px), which is too tight once inline
+   code boxes (padding + border) wrap onto a second line. */
+html.writer-html5 .rst-content table.docutils td > p,
+html.writer-html5 .rst-content table.docutils th > p,
+.rst-content table.docutils td p,
+.rst-content table.docutils th p,
+.rst-content table.docutils td li {
+  line-height: 1.75;
+}
+
+/* Inline code inside table cells: keep each line's box neat when it wraps */
+.rst-content table.docutils td code.literal,
+.rst-content table.docutils th code.literal {
+  white-space: normal;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  line-height: 1.5;
+}
+
 /*Then add :class: wrap to each table you want to wrap:  */
 .wy-table-responsive table.wrap td,
 .wy-table-responsive table.wrap th {
