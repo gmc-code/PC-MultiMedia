@@ -202,7 +202,7 @@ Semantic page layout
 
 .. list-table::
    :header-rows: 1
-   :widths: 25 75
+   :widths: 30 70
 
    * - Tag
      - Use for
@@ -340,7 +340,7 @@ Links
 
 .. list-table::
    :header-rows: 1
-   :widths: 45 55
+   :widths: 55 45
 
    * - Code
      - Link goes to
@@ -392,7 +392,7 @@ Images and media
 
 .. list-table::
    :header-rows: 1
-   :widths: 40 60
+   :widths: 60 40
 
    * - Code
      - What it does
@@ -515,7 +515,7 @@ Forms
 
 .. list-table::
    :header-rows: 1
-   :widths: 40 60
+   :widths: 50 50
 
    * - Code
      - What it makes
