@@ -85,7 +85,7 @@ The page skeleton
 
 .. list-table:: Tags that go in the ``<head>``
    :header-rows: 1
-   :widths: 40 60
+   :widths: 70 30
 
    * - Tag
      - What it does
