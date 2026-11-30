@@ -190,6 +190,53 @@ Tutorial: a fact page with links and pictures
 
 ----
 
+Syntax summary
+--------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 50 50
+
+   * - Code
+     - Use
+   * - ``<a href="page.html">text</a>``
+     - Link to a page in the same folder
+   * - ``<a href="https://...">text</a>``
+     - Link to another website
+   * - ``target="_blank"``
+     - Open in a new tab
+   * - ``<a href="#id">text</a>``
+     - Jump to the element with that ``id``
+   * - ``<a href="mailto:...">text</a>``
+     - Email link
+   * - ``<a href="file.pdf" download>text</a>``
+     - Download a file
+   * - ``<img src="path" alt="description">``
+     - Image (empty element). ``alt`` is required.
+   * - ``loading="lazy"``
+     - Load the image only when scrolled near
+   * - ``<figure>`` + ``<figcaption>``
+     - Image with a caption
+   * - ``folder/file.html``
+     - Path down into a folder
+   * - ``../file.html``
+     - Path up one folder
+
+Clickable image:
+
+.. code-block:: html
+
+   <a href="gallery.html">
+     <img src="images/thumb.jpg" alt="Open my animation gallery">
+   </a>
+
+.. admonition:: Cheat sheets and reference
+
+   * :download:`HTML cheat sheet (Word) <cheat_sheets/html_cheat_sheet.docx>`
+   * Full tag and property lists with more examples: :doc:`web_ref_html`
+
+----
+
 Check your understanding
 ------------------------
 

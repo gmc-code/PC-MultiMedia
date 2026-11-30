@@ -197,6 +197,85 @@ When a page looks wrong, check for these common bugs:
 
 ----
 
+More text tags
+--------------
+
+These tags add meaning to small parts of your text.
+
+.. code-block:: html
+
+   <p>Water is H<sub>2</sub>O and 10<sup>3</sup> is a thousand.</p>
+   <p><mark>Highlighted</mark> text, like a highlighter pen.</p>
+   <p><small>Fine print, such as copyright notices.</small></p>
+   <blockquote>A long quote from someone else goes in a blockquote.</blockquote>
+   <p>In <cite>Toy Story</cite>, Buzz says <q>To infinity and beyond!</q></p>
+   <p>The <abbr title="World Wide Web">WWW</abbr> was invented in 1989.</p>
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 70
+
+   * - Tag
+     - Use
+   * - ``<sub>`` / ``<sup>``
+     - Subscript (H₂O) / superscript (10³)
+   * - ``<mark>``
+     - Highlighted text
+   * - ``<small>``
+     - Fine print
+   * - ``<blockquote>`` / ``<q>``
+     - A long quote (its own block) / a short quote inside a sentence
+   * - ``<cite>``
+     - The title of a book, film or song
+   * - ``<abbr title="...">``
+     - An abbreviation; the full words show on hover
+
+----
+
+Syntax summary
+--------------
+
+.. code-block:: html
+   :class: no-copybutton
+
+   <tag>content</tag>               element = opening tag + content + closing tag
+   <tag attribute="value">          attributes go inside the opening tag
+   <br>  <hr>  <img>  <meta>        empty elements: no closing tag
+   <!-- comment -->                 ignored by the browser
+   <p>I <em>love</em> it</p>        nesting: close the inside tag first
+
+.. list-table::
+   :header-rows: 1
+   :widths: 35 65
+
+   * - Tag
+     - Use
+   * - ``<!DOCTYPE html>``
+     - First line of every page
+   * - ``<html lang="en-AU">``
+     - Wraps the whole page
+   * - ``<head>``
+     - Information about the page (not shown)
+   * - ``<title>``
+     - Browser tab text
+   * - ``<body>``
+     - Everything you see
+   * - ``<h1>`` to ``<h6>``
+     - Headings, from main (1) to smallest (6)
+   * - ``<p>``
+     - Paragraph
+   * - ``<strong>`` / ``<em>``
+     - Important (bold) / emphasised (italics)
+   * - ``<br>`` / ``<hr>``
+     - Line break / horizontal line
+
+.. admonition:: Cheat sheets and reference
+
+   * :download:`HTML cheat sheet (Word) <cheat_sheets/html_cheat_sheet.docx>`
+   * Full tag and property lists with more examples: :doc:`web_ref_html`
+
+----
+
 Check your understanding
 ------------------------
 

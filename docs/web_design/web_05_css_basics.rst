@@ -209,6 +209,76 @@ What happens if two rules disagree? CSS follows the **cascade**:
 
 ----
 
+More CSS examples
+-----------------
+
+Hover and focus states
+~~~~~~~~~~~~~~~~~~~~~~
+
+**Pseudo-classes** style an element when something happens to it. They start
+with a colon.
+
+.. code-block:: css
+
+   a:hover        { color: tomato; }         /* mouse over */
+   a:focus        { outline: 3px solid gold; } /* reached with the Tab key */
+   a:visited      { color: purple; }          /* already clicked */
+   li:first-child { font-weight: bold; }      /* first item in a list */
+   tr:nth-child(even) { background-color: #f2f2f2; }  /* stripy rows */
+
+Borders, corners and shadows
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. code-block:: css
+
+   .fact-box {
+     background-color: #e8f5e9;
+     border-left: 6px solid #2e7d32;   /* a coloured bar on the left */
+     border-radius: 8px;               /* rounded corners */
+     padding: 15px;
+     box-shadow: 0 2px 6px rgb(0 0 0 / 20%);  /* across, down, blur, colour */
+   }
+
+A button made from a link
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. code-block:: html
+
+   <a href="facts.html" class="button">Read the facts</a>
+
+.. code-block:: css
+
+   .button {
+     display: inline-block;
+     padding: 10px 24px;
+     background-color: #2e7d32;
+     color: white;
+     text-decoration: none;
+     border-radius: 25px;
+     transition: background-color 0.2s;   /* change colour smoothly */
+   }
+
+   .button:hover {
+     background-color: #1b5e20;
+   }
+
+Colour variables
+~~~~~~~~~~~~~~~~
+
+Store your colour scheme once and reuse it:
+
+.. code-block:: css
+
+   :root {
+     --brand: #2e7d32;
+     --accent: #f9c80e;
+   }
+
+   h1     { color: var(--brand); }
+   .button { background-color: var(--accent); }
+
+----
+
 Tutorial: style your fact page
 ------------------------------
 
@@ -251,6 +321,71 @@ Debugging CSS
 
    Use **Inspect** in your browser. The Styles panel shows which rules apply, and
    crosses out rules that lost the cascade.
+
+----
+
+Syntax summary
+--------------
+
+.. code-block:: css
+   :class: no-copybutton
+
+   selector {
+     property: value;     /* each declaration ends with ; */
+   }
+
+.. list-table::
+   :header-rows: 1
+   :widths: 35 65
+
+   * - Selector
+     - Selects
+   * - ``p``
+     - Every ``<p>``
+   * - ``.name``
+     - Elements with ``class="name"``
+   * - ``#name``
+     - The element with ``id="name"``
+   * - ``h1, h2``
+     - Both (comma)
+   * - ``nav a``
+     - ``<a>`` inside ``<nav>`` (space)
+   * - ``a:hover``
+     - When the mouse is over it
+
+.. list-table::
+   :header-rows: 1
+   :widths: 35 65
+
+   * - Property
+     - Example
+   * - ``color``
+     - ``color: #222;``
+   * - ``background-color``
+     - ``background-color: #fff8e7;``
+   * - ``font-family``
+     - ``font-family: "Nunito", Arial, sans-serif;``
+   * - ``font-size``
+     - ``font-size: 1.2rem;``
+   * - ``font-weight``
+     - ``font-weight: bold;``
+   * - ``line-height``
+     - ``line-height: 1.6;``
+   * - ``text-align``
+     - ``text-align: center;``
+   * - ``text-decoration``
+     - ``text-decoration: none;``
+   * - ``border``
+     - ``border: 2px solid navy;``
+   * - ``border-radius``
+     - ``border-radius: 8px;``
+
+Link a stylesheet: ``<link rel="stylesheet" href="style.css">`` in the ``<head>``.
+
+.. admonition:: Cheat sheets and reference
+
+   * :download:`CSS cheat sheet (Word) <cheat_sheets/css_cheat_sheet.docx>`
+   * Full tag and property lists with more examples: :doc:`web_ref_css`
 
 ----
 

@@ -160,6 +160,46 @@ Extension: add a shadow with ``box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);``.
 
 ----
 
+Syntax summary
+--------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 45 55
+
+   * - Code
+     - Effect
+   * - ``width: 300px;`` / ``max-width: 900px;``
+     - Box width / largest width
+   * - ``padding: 20px;``
+     - Space inside the border
+   * - ``margin: 20px;``
+     - Space outside the border
+   * - ``margin: 0 auto;``
+     - Centre a block that has a width
+   * - ``padding: 10px 20px;``
+     - Top and bottom, left and right
+   * - ``padding: 1px 2px 3px 4px;``
+     - Top, right, bottom, left (TRouBLe)
+   * - ``border: 2px solid #333;``
+     - Width, style, colour
+   * - ``border-radius: 50%;``
+     - Circle (on a square)
+   * - ``box-shadow: 0 4px 10px #0003;``
+     - Across, down, blur, colour
+   * - ``box-sizing: border-box;``
+     - Width includes padding and border
+   * - ``display: block / inline / inline-block / none``
+     - How the box sits on the page
+
+.. admonition:: Cheat sheets and reference
+
+   * :download:`CSS cheat sheet (Word) <cheat_sheets/css_cheat_sheet.docx>`
+   * :download:`CSS layout cheat sheet (Word) <cheat_sheets/css_layout_cheat_sheet.docx>`
+   * Full tag and property lists with more examples: :doc:`web_ref_css`
+
+----
+
 Check your understanding
 ------------------------
 

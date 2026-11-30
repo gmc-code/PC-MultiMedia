@@ -128,6 +128,36 @@ On a **child**, ``flex: 1;`` means "grow to share the spare space equally".
 
 ----
 
+Going further: CSS grid
+-----------------------
+
+Flexbox lines things up in **one** direction. **Grid** controls rows **and**
+columns at the same time, which is perfect for a gallery.
+
+.. code-block:: css
+
+   .gallery {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);   /* three equal columns */
+     gap: 15px;
+   }
+
+   /* As many 200px-or-wider columns as fit: responsive with no media query */
+   .gallery-auto {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+     gap: 15px;
+   }
+
+   .feature {
+     grid-column: span 2;   /* this item is two columns wide */
+   }
+
+``fr`` means "one share of the free space", so ``1fr 2fr`` makes the second
+column twice as wide as the first.
+
+----
+
 Tutorial: a navigation bar
 --------------------------
 
@@ -195,6 +225,49 @@ Tutorial: a row of cards
 #. Make the browser window narrower. What happens to the cards? (``flex-wrap``)
 #. Change ``justify-content`` in the header to ``center``. What happens?
 #. Add a ``<footer>`` and centre its text.
+
+----
+
+Syntax summary
+--------------
+
+.. code-block:: html
+   :class: no-copybutton
+
+   <header> <nav> </nav> </header>
+   <main> <section> <article> </article> </section> <aside> </aside> </main>
+   <footer> </footer>
+
+.. list-table::
+   :header-rows: 1
+   :widths: 45 55
+
+   * - Code (on the parent)
+     - Effect
+   * - ``display: flex;``
+     - Children line up in a row
+   * - ``flex-direction: column;``
+     - Children stack in a column
+   * - ``justify-content: space-between;``
+     - Spread along the row (also ``center``, ``flex-start``, ``flex-end``,
+       ``space-around``)
+   * - ``align-items: center;``
+     - Line up across the row
+   * - ``gap: 20px;``
+     - Space between items
+   * - ``flex-wrap: wrap;``
+     - Wrap onto new lines
+   * - ``display: grid;``
+     - Rows and columns
+   * - ``grid-template-columns: repeat(3, 1fr);``
+     - Three equal columns
+   * - ``flex: 1;`` (on a child)
+     - Share spare space equally
+
+.. admonition:: Cheat sheets and reference
+
+   * :download:`CSS layout cheat sheet (Word) <cheat_sheets/css_layout_cheat_sheet.docx>`
+   * Full tag and property lists with more examples: :doc:`web_ref_css`
 
 ----
 

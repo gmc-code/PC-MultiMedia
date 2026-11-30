@@ -192,6 +192,100 @@ and add:
 
 ----
 
+More examples
+-------------
+
+A table cell that spans columns, and a heading for each row:
+
+.. code-block:: html
+
+   <table>
+     <caption>Weekly practice</caption>
+     <tr>
+       <th scope="col">Day</th>
+       <th scope="col">Morning</th>
+       <th scope="col">Afternoon</th>
+     </tr>
+     <tr>
+       <th scope="row">Monday</th>
+       <td>Sketching</td>
+       <td>Animation</td>
+     </tr>
+     <tr>
+       <th scope="row">Saturday</th>
+       <td colspan="2">Day off!</td>
+     </tr>
+   </table>
+
+More form controls:
+
+.. code-block:: html
+
+   <label for="year">Year level</label>
+   <select id="year" name="year">
+     <option>Year 9</option>
+     <option selected>Year 10</option>
+   </select>
+
+   <fieldset>
+     <legend>Favourite unit</legend>
+     <input type="radio" id="anim" name="unit"> <label for="anim">Animation</label>
+     <input type="radio" id="web" name="unit"> <label for="web">Web design</label>
+   </fieldset>
+
+   <input type="checkbox" id="news"> <label for="news">Send me updates</label>
+
+   <label for="colour">Pick a colour</label>
+   <input type="color" id="colour">
+
+Radio buttons with the same ``name`` let the user pick only **one**.
+
+----
+
+Syntax summary
+--------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 60
+
+   * - Tag
+     - Use
+   * - ``<ul>`` / ``<ol>`` / ``<li>``
+     - Bulleted list / numbered list / list item
+   * - ``<ol start="5">``, ``<ol reversed>``
+     - Start at 5 / count down
+   * - ``<table>``, ``<caption>``
+     - Table and its title
+   * - ``<thead>``, ``<tbody>``
+     - Heading rows, body rows
+   * - ``<tr>``, ``<th>``, ``<td>``
+     - Row, heading cell, data cell
+   * - ``colspan="2"`` / ``rowspan="2"``
+     - Cell spans 2 columns / 2 rows
+   * - ``<video src="" controls>``
+     - Video with controls
+   * - ``<audio src="" controls>``
+     - Audio with controls
+   * - ``<iframe src="">``
+     - Embed (YouTube, maps)
+   * - ``<form>``, ``<label for="">``
+     - Form; label linked to an ``id``
+   * - ``<input type="...">``
+     - ``text``, ``email``, ``number``, ``date``, ``color``, ``range``,
+       ``checkbox``, ``radio``
+   * - ``<select>`` + ``<option>``
+     - Drop-down list
+   * - ``<textarea>``, ``<button>``
+     - Multi-line text box, button
+
+.. admonition:: Cheat sheets and reference
+
+   * :download:`HTML cheat sheet (Word) <cheat_sheets/html_cheat_sheet.docx>`
+   * Full tag and property lists with more examples: :doc:`web_ref_html`
+
+----
+
 Check your understanding
 ------------------------
 

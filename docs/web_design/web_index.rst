@@ -53,6 +53,30 @@ template and placeholder images.
 
 :download:`web_student_kit.zip <web_kit/web_student_kit.zip>`
 
+Cheat sheets and reference
+--------------------------
+
+Print these and keep them beside you while you code. Each one is a Word file.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 60
+
+   * - Download
+     - What is in it
+   * - :download:`HTML cheat sheet <cheat_sheets/html_cheat_sheet.docx>`
+     - Syntax rules, page skeleton, text, layout, lists, links, images, media,
+       tables, forms and special characters
+   * - :download:`CSS cheat sheet <cheat_sheets/css_cheat_sheet.docx>`
+     - Syntax rules, selectors, the cascade, colours, units, text, backgrounds
+       and the box model
+   * - :download:`CSS layout cheat sheet <cheat_sheets/css_layout_cheat_sheet.docx>`
+     - Display, position, flexbox, grid, media queries, transitions and
+       animation
+
+For the full lists with worked examples, see the :doc:`web_ref_html` and the
+:doc:`web_ref_css`.
+
 What you need
 -------------
 
@@ -77,3 +101,5 @@ What you need
    web_10_javascript
    web_11_portfolio_assessment
    web_revision
+   web_ref_html
+   web_ref_css

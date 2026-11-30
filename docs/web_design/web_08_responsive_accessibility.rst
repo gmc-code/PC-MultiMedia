@@ -154,6 +154,57 @@ Tutorial: make your layout responsive
 
 ----
 
+Syntax summary
+--------------
+
+.. code-block:: html
+   :class: no-copybutton
+
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <html lang="en-AU">
+
+.. code-block:: css
+   :class: no-copybutton
+
+   img { max-width: 100%; height: auto; }      /* flexible images */
+
+   @media (max-width: 600px) {                 /* phones */
+     nav ul { flex-direction: column; }
+   }
+
+   @media (min-width: 900px) { ... }            /* laptops and wider */
+
+   a:focus { outline: 3px solid gold; }         /* visible keyboard focus */
+
+   @media (prefers-reduced-motion: reduce) {    /* user turned off animation */
+     * { animation: none; transition: none; }
+   }
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 60
+
+   * - Accessibility code
+     - Why
+   * - ``alt="..."`` / ``alt=""``
+     - Describe images / mark decoration
+   * - ``<label for="id">``
+     - Screen readers read the label
+   * - ``<h1>`` then ``<h2>``...
+     - Headings in order make a map of the page
+   * - ``font-size`` in ``rem``
+     - Text grows with the user's settings
+   * - ``<track kind="captions">``
+     - Captions on your own videos
+
+.. admonition:: Cheat sheets and reference
+
+   * :download:`CSS layout cheat sheet (Word) <cheat_sheets/css_layout_cheat_sheet.docx>`
+   * :download:`HTML cheat sheet (Word) <cheat_sheets/html_cheat_sheet.docx>`
+   * Full tag and property lists with more examples: :doc:`web_ref_css` and :doc:`web_ref_html`
+
+----
+
 Check your understanding
 ------------------------
 
