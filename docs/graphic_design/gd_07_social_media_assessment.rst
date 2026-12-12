@@ -195,23 +195,26 @@ Reflection questions
 Hand-in checklist
 -----------------
 
-.. list-table::
-   :header-rows: 1
-   :widths: 75 25
+Tick each item as you finish it. Your ticks are saved in this browser.
 
-   * - Item
-     - Done?
-   * - Planning sheet with audience, research and mood board
-     - ☐
-   * - Three or more thumbnail sketches and a detailed plan
-     - ☐
-   * - Three finished posts (PNG or JPG) at the correct sizes
-     - ☐
-   * - PSD files with named layers
-     - ☐
-   * - Phone mock-up and audience feedback notes
-     - ☐
-   * - Credits list (TASL)
-     - ☐
-   * - Reflection answers
-     - ☐
+.. checklist:: Social media posts: before you hand in
+   :id: gd-social-handin
+   :done: Everything is ticked. Check the file names, then hand in your work.
+
+   ## Hand in
+   Planning sheet with audience, research and mood board
+   Three or more thumbnail sketches and a detailed plan
+   Three finished posts (PNG or JPG) at the correct sizes
+   PSD files with named layers
+   Phone mock-up and audience feedback notes
+   Credits list (TASL)
+   Reflection answers
+   ## Quality check
+   The three posts clearly belong together (same colours, fonts and style)
+   I used at least two different sizes, such as square and Story
+   At least one photo is edited with an adjustment layer or a mask
+   Someone can tell what each post is about in 3 seconds
+   All text is readable on a real phone screen
+   Text colours pass the contrast check (at least 4.5 : 1, or 3 : 1 for big headings)
+   Every post has a clear call to action, such as **Sign up** or **Book now**
+   I checked spelling, dates, times and prices with someone else

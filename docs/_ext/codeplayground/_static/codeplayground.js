@@ -233,7 +233,8 @@
       case "console":
         return state.consoleText.toLowerCase().indexOf(value.toLowerCase()) >= 0;
       case "noerrors":
-        return state.loaded && state.errors === 0;
+        // Only counts once the student has changed something.
+        return state.loaded && state.errors === 0 && state.edited;
       default:
         return false;
     }
@@ -642,6 +643,7 @@
         consoleText: consoleLines.join("\n"),
         loaded: loaded,
         errors: errorCount,
+        edited: tabs.some(tab => current[tab] !== startCode[tab]),
       };
       let passed = 0;
       checks.forEach((check, i) => {

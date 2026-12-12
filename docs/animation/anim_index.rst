@@ -11,6 +11,11 @@ GIF made from a design brief.
    **Animated GIF** (media production). You will plan, make and evaluate a looping
    GIF for a client. See :doc:`anim_08_gif_assessment`.
 
+.. tip::
+
+   New word? Check the :doc:`/course/glossary`. Writing your reflection? Use
+   :doc:`/course/writing_evaluations`.
+
 Four-week plan
 --------------
 

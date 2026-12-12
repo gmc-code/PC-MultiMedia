@@ -226,6 +226,101 @@ Tutorial: a row of cards
 #. Change ``justify-content`` in the header to ``center``. What happens?
 #. Add a ``<footer>`` and centre its text.
 
+Practise in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. codeplayground:: Navigation bar and cards with flexbox
+   :open: css
+   :editor-height: 280
+   :height: 380
+
+   --- task ---
+   Use flexbox to put the site name on the left and the menu on the right,
+   with the menu links in a row and no bullets. Then put the three cards in a
+   row that **wraps** onto a new line when there is not enough room. Try the
+   **Phone** button to test the wrapping.
+
+   --- html ---
+   <header>
+     <span class="logo">Sam's Studio</span>
+     <nav>
+       <ul>
+         <li><a href="#">Home</a></li>
+         <li><a href="#">Animation</a></li>
+         <li><a href="#">Design</a></li>
+       </ul>
+     </nav>
+   </header>
+
+   <section class="card-row">
+     <article class="card"><h2>GIFs</h2><p>My animations.</p></article>
+     <article class="card"><h2>Posts</h2><p>Social media work.</p></article>
+     <article class="card"><h2>Web</h2><p>Sites I have built.</p></article>
+   </section>
+
+   --- css ---
+   body { margin: 0; font-family: Arial, sans-serif; background: #f1f5f9; }
+
+   header {
+     background-color: #1f3b63;
+     color: white;
+     padding: 15px 30px;
+   }
+
+   nav a { color: white; text-decoration: none; font-weight: bold; }
+
+   .card {
+     background: white;
+     padding: 20px;
+     border-radius: 10px;
+   }
+
+   --- checks ---
+   css: header\s*\{[^}]*display\s*:\s*flex | The header uses display: flex
+   css: header\s*\{[^}]*justify-content\s*:\s*space-between | The name and menu are pushed apart (space-between)
+   css: nav ul\s*\{[^}]*display\s*:\s*flex | The menu items sit in a row
+   css: nav ul\s*\{[^}]*list-style\s*:\s*none | The bullets are removed
+   css: \.card-row\s*\{[^}]*display\s*:\s*flex | The cards are in a flex row
+   css: \.card-row\s*\{[^}]*flex-wrap\s*:\s*wrap | The cards wrap onto a new line
+   css: gap\s*: | You used gap to space things out
+
+   --- solution-css ---
+   body { margin: 0; font-family: Arial, sans-serif; background: #f1f5f9; }
+
+   header {
+     background-color: #1f3b63;
+     color: white;
+     padding: 15px 30px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+   }
+
+   nav ul {
+     display: flex;
+     gap: 25px;
+     list-style: none;
+     margin: 0;
+     padding: 0;
+   }
+
+   nav a { color: white; text-decoration: none; font-weight: bold; }
+
+   .card-row {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 20px;
+     padding: 20px;
+   }
+
+   .card {
+     flex: 1;
+     min-width: 200px;
+     background: white;
+     padding: 20px;
+     border-radius: 10px;
+   }
+
 ----
 
 Syntax summary

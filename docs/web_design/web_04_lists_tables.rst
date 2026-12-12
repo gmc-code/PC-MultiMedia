@@ -190,6 +190,86 @@ and add:
 #. A short **video** (YouTube embed or your own file) with a ``title``.
 #. A **navigation list** at the top linking ``index.html`` and ``facts.html``.
 
+Practise in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. codeplayground:: Lists and a table
+   :editor-height: 300
+   :height: 380
+
+   --- task ---
+   Add an **unordered list** of at least three pizza toppings, an **ordered
+   list** of the steps to make a pizza, and finish the **table** so it has a
+   heading row and at least three rows of data.
+
+   --- html ---
+   <h1>All about pizza</h1>
+
+   <h2>Best toppings</h2>
+   <!-- unordered list here -->
+
+   <h2>How to make one</h2>
+   <!-- ordered list here -->
+
+   <h2>Pizza prices</h2>
+   <table>
+     <caption>Prices at Luigi's</caption>
+     <tr>
+       <td>Margherita</td>
+       <td>$12</td>
+     </tr>
+   </table>
+
+   --- css ---
+   table { border-collapse: collapse; }
+   th, td { border: 1px solid #999; padding: 6px 12px; }
+   th { background: #fde68a; }
+
+   --- checks ---
+   count: ul li 3 | An unordered list with at least three items
+   count: ol li 3 | An ordered list with at least three steps
+   html: table th | The table has heading cells (<th>)
+   count: table tr 4 | The table has a heading row and at least three data rows
+
+   --- solution-html ---
+   <h1>All about pizza</h1>
+
+   <h2>Best toppings</h2>
+   <ul>
+     <li>Mushroom</li>
+     <li>Pineapple</li>
+     <li>Basil</li>
+   </ul>
+
+   <h2>How to make one</h2>
+   <ol>
+     <li>Roll out the dough</li>
+     <li>Spread the sauce</li>
+     <li>Add cheese and toppings</li>
+     <li>Bake for 12 minutes</li>
+   </ol>
+
+   <h2>Pizza prices</h2>
+   <table>
+     <caption>Prices at Luigi's</caption>
+     <tr>
+       <th>Pizza</th>
+       <th>Price</th>
+     </tr>
+     <tr>
+       <td>Margherita</td>
+       <td>$12</td>
+     </tr>
+     <tr>
+       <td>Hawaiian</td>
+       <td>$14</td>
+     </tr>
+     <tr>
+       <td>Supreme</td>
+       <td>$16</td>
+     </tr>
+   </table>
+
 ----
 
 More examples

@@ -88,6 +88,14 @@ Each task has a rubric. Your teacher looks at four things:
    * - **Evaluation**
      - You can explain your choices and say how to improve.
 
+Help while you work
+~~~~~~~~~~~~~~~~~~~
+
+* :doc:`/intro/Intro`: how the lessons and interactive tools work
+* :doc:`glossary`: every key word explained in plain English
+* :doc:`writing_evaluations`: how to write the reflection or evaluation for
+  each assessment, with sentence starters and examples
+
 ----
 
 The design process

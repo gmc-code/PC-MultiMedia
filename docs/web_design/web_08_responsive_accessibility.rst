@@ -82,6 +82,73 @@ Testing on different sizes
 #. Choose a phone from the list at the top, or drag the edge of the page to change
    the width.
 
+Practise in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. codeplayground:: Make it work on a phone
+   :open: css
+   :editor-height: 280
+   :height: 420
+
+   --- task ---
+   Press **Phone** above the preview. The page is too wide and the picture
+   spills out. Fix it: make images flexible with ``max-width: 100%;``, then add
+   a ``@media (max-width: 600px)`` rule that stacks the two columns
+   (``flex-direction: column;``). Check it at **Phone**, **Tablet** and
+   **Full** width.
+
+   --- html ---
+   <h1>Riverbend Garden</h1>
+   <div class="columns">
+     <div class="column">
+       <img src="images/photo.svg" alt="Green hills under a sunny sky">
+     </div>
+     <div class="column">
+       <h2>Open day</h2>
+       <p>Join us on Saturday at 10am for tours, plant sales and a sausage sizzle.</p>
+     </div>
+   </div>
+
+   --- css ---
+   body { font-family: Arial, sans-serif; margin: 20px; }
+
+   .columns {
+     display: flex;
+     gap: 20px;
+   }
+
+   .column {
+     flex: 1;
+   }
+
+   --- checks ---
+   css: img\s*\{[^}]*max-width\s*:\s*100% | Images can shrink (max-width: 100%)
+   css: @media\s*\(\s*max-width\s*:\s*\d+px\s*\) | There is a media query for small screens
+   css: @media[^{]*\{[\s\S]*flex-direction\s*:\s*column | Inside the media query, the columns stack
+
+   --- solution-css ---
+   body { font-family: Arial, sans-serif; margin: 20px; }
+
+   img {
+     max-width: 100%;
+     height: auto;
+   }
+
+   .columns {
+     display: flex;
+     gap: 20px;
+   }
+
+   .column {
+     flex: 1;
+   }
+
+   @media (max-width: 600px) {
+     .columns {
+       flex-direction: column;
+     }
+   }
+
 ----
 
 Accessibility
@@ -114,7 +181,8 @@ Accessibility checklist
        smaller size.
    * - **Colour contrast**
      - Normal text needs a contrast ratio of at least **4.5 : 1** with its
-       background. Check with the `WebAIM Contrast Checker <https://webaim.org/resources/contrastchecker/>`_.
+       background. Check with the contrast checker below, or the
+       `WebAIM Contrast Checker <https://webaim.org/resources/contrastchecker/>`_.
    * - **Do not rely on colour alone**
      - "Required fields are in red" fails for colour-blind users. Add a ``*`` or
        the word "required" too.
@@ -131,6 +199,24 @@ Accessibility checklist
      - ``<html lang="en-AU">``
    * - **Text can be resized**
      - Use ``rem`` for font sizes. Zoom to 200%: does the page still work?
+
+Check your colour contrast
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Use this checker for your portfolio's text and background colours. You need the
+ratios for your **style guide** and your **testing table**. Type the hex codes
+from your CSS.
+
+.. contrastchecker:: Check your website colours
+   :text: #1f3b63
+   :background: #ffffff
+   :sample: Welcome to my portfolio
+
+   #1f3b63 on #ffffff | Navy on white
+   #ffffff on #1f3b63 | White on navy (header)
+   #f9c80e on #1f3b63 | Yellow on navy (hover)
+   #f9c80e on #ffffff | Yellow on white
+   #8ab4f8 on #121212 | Dark mode link
 
 .. admonition:: Try a screen reader
 
@@ -150,7 +236,7 @@ Tutorial: make your layout responsive
 #. Test with the device toolbar at 375 px (a phone), 768 px (a tablet) and
    1280 px (a laptop).
 #. Run the accessibility checklist above. Fix at least **two** problems.
-#. Check your colours in the WebAIM Contrast Checker and record the ratios.
+#. Check your colours in the contrast checker above and record the ratios.
 
 ----
 

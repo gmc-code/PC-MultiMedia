@@ -158,6 +158,78 @@ Tutorial: profile cards
 
 Extension: add a shadow with ``box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);``.
 
+Practise in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. codeplayground:: A profile card
+   :open: css
+   :editor-height: 260
+   :height: 420
+
+   --- task ---
+   Turn the plain box into a card. Give ``.card`` a width of ``280px``,
+   ``padding``, a ``border``, rounded corners (``border-radius``) and a
+   ``margin``. Make the image fill the card with ``width: 100%;``. Watch how
+   each property changes the box.
+
+   --- html ---
+   <div class="card">
+     <img src="images/profile.svg" alt="Placeholder profile picture">
+     <h2>Sam Nguyen</h2>
+     <p>Year 10 designer who loves comics and skateboarding.</p>
+   </div>
+
+   --- css ---
+   * {
+     box-sizing: border-box;
+   }
+
+   body {
+     font-family: Arial, sans-serif;
+     background: #e2e8f0;
+   }
+
+   .card {
+     background: white;
+   }
+
+   .card img {
+
+   }
+
+   --- checks ---
+   css: \.card\s*\{[^}]*width\s*:\s*280px | The card is 280px wide
+   css: \.card\s*\{[^}]*padding\s*: | The card has padding
+   css: \.card\s*\{[^}]*border\s*: | The card has a border
+   css: \.card\s*\{[^}]*border-radius\s*: | The card has rounded corners
+   css: \.card\s*\{[^}]*margin\s*: | The card has a margin
+   css: \.card img\s*\{[^}]*width\s*:\s*100% | The image is 100% wide
+
+   --- solution-css ---
+   * {
+     box-sizing: border-box;
+   }
+
+   body {
+     font-family: Arial, sans-serif;
+     background: #e2e8f0;
+   }
+
+   .card {
+     background: white;
+     width: 280px;
+     padding: 20px;
+     border: 1px solid #cbd5e1;
+     border-radius: 12px;
+     margin: 20px auto;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+   }
+
+   .card img {
+     width: 100%;
+     border-radius: 8px;
+   }
+
 ----
 
 Syntax summary

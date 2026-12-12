@@ -38,6 +38,30 @@ many frames to add. It works out the steps in between for:
    opacity and effects. For a change of shape (such as squash and stretch), you
    need separate layers, like in the bouncing ball.
 
+Tweens and easing
+~~~~~~~~~~~~~~~~~
+
+Photoshop's tweens are always **linear**: the layer moves the same distance in
+every tween frame. That can look stiff, like a robot. Real things **ease**:
+they start slowly, speed up and slow down before they stop.
+
+.. framelab:: Linear tween or eased movement?
+   :motion: across
+   :frames: 8
+   :delay: 0.1
+   :easing: linear
+   :loop: ping-pong
+   :lock: motion, squash
+
+   Start with Linear (this is what Photoshop's tween makes). Then try each kind of easing and watch the spacing chart.
+
+.. tip::
+
+   **Fake easing in Photoshop.** Make the tween in two or three parts. For a
+   skateboard that slows down as it stops, tween the first half with **few**
+   frames (big steps, fast) and the second half with **more** frames (small
+   steps, slow). You can also give the last frames longer delays.
+
 ----
 
 Tutorial part 1: a sliding skateboard

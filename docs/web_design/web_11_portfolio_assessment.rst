@@ -251,23 +251,27 @@ Evaluation questions
 Hand-in checklist
 -----------------
 
-.. list-table::
-   :header-rows: 1
-   :widths: 75 25
+Tick each item as you finish it. Your ticks are saved in this browser.
 
-   * - Item
-     - Done?
-   * - Design criteria (at least five, testable)
-     - ☐
-   * - Site map and wireframes (two home page ideas compared)
-     - ☐
-   * - Style guide with hex codes and contrast ratios
-     - ☐
-   * - Website folder, zipped, with ``index.html`` at the top level
-     - ☐
-   * - Completed testing table and user feedback
-     - ☐
-   * - Credits for images, fonts and code
-     - ☐
-   * - Evaluation answers
-     - ☐
+.. checklist:: Website portfolio: before you hand in
+   :id: web-portfolio-handin
+   :done: Everything is ticked. Zip your folder and hand it in.
+
+   ## Hand in
+   Design criteria (at least five, testable)
+   Site map and wireframes (two home page ideas compared)
+   Style guide with hex codes and contrast ratios
+   Website folder, zipped, with ``index.html`` at the top level
+   Completed testing table and user feedback
+   Credits for images, fonts and code
+   Evaluation answers
+   ## Quality check
+   Every page has ``<!DOCTYPE html>``, ``lang``, ``<title>`` and the viewport tag
+   The HTML validator shows no errors on any page
+   The same menu is on every page, and every link works
+   File and folder names are lowercase with no spaces
+   Every image has alt text, and no image is bigger than it needs to be
+   The site works at 375 px wide with no sideways scrolling
+   I can reach every link and button with the **Tab** key
+   My JavaScript feature works, and the console shows no red errors
+   I unzipped my zip file on another computer and the site still works

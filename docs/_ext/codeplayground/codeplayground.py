@@ -34,7 +34,8 @@ editor (blank lines start new paragraphs; ``code`` in double backticks is
 shown as code). ``solution-html``, ``solution-css`` and ``solution-js`` are
 shown behind a "Show a solution" button.
 
-Checks (one per line, ``type: test | what the student sees``):
+Checks (one per line, ``type: test | what the student sees``; the label
+starts after the last " | ", so a pattern can use ``|`` without spaces):
 
     html: selector        the page has an element that matches
     count: selector N     at least N elements match (``count: li 3``)
@@ -44,7 +45,7 @@ Checks (one per line, ``type: test | what the student sees``):
     css: pattern          the CSS matches a regular expression (any case)
     js: pattern           the JavaScript matches a regular expression
     console: words        the console shows these words after the code runs
-    noerrors: yes         the code ran with no errors in the console
+    noerrors: yes         the code was changed and then ran with no errors
 
 Options:
     :height:      height of the preview in pixels (default 260)
@@ -119,9 +120,9 @@ def _task_html(text):
 
 def _json_for_script(data):
     """JSON that is safe inside a <script> element."""
-    return (json.dumps(data)
-            .replace("</", "<\\/")
-            .replace("<!--", "<\\!--"))
+    # \u003c is a valid JSON escape for "<", so neither "</script>" nor
+    # "<!--" can appear inside the script element.
+    return json.dumps(data).replace("<", "\\u003c")
 
 
 def visit_codeplayground_html(self, node):
@@ -203,7 +204,10 @@ class CodePlaygroundDirective(SphinxDirective):
             raw = raw.strip()
             if not raw or raw.startswith("#"):
                 continue
-            test, _, label = raw.partition("|")
+            # The label follows the last " | ", so a pattern may use | itself.
+            test, sep_label, label = raw.rpartition(" | ")
+            if not sep_label:
+                test, label = raw, ""
             kind, sep, value = test.partition(":")
             kind = kind.strip().lower()
             value = value.strip()

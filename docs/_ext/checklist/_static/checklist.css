@@ -112,6 +112,10 @@
   background: var(--cl-head);
 }
 
+.checklist-block li.cl-item label > * {
+  margin-bottom: 0 !important;
+}
+
 .checklist-block li.cl-ticked label {
   background: var(--cl-ticked);
 }

@@ -166,10 +166,14 @@
 }
 
 .framelab-block .fl-facts dt {
-  color: #64748b;
-  font-size: 0.85em;
+  background: none !important;
+  border: none !important;
+  color: #64748b !important;
+  display: block !important;
+  font-size: 0.85em !important;
   font-weight: 700;
-  margin: 0.25em 0 0 !important;
+  margin: 0.3em 0 0 !important;
+  padding: 0 !important;
 }
 
 .framelab-block .fl-facts dd {

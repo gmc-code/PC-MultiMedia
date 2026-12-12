@@ -13,6 +13,11 @@ designing and building your own portfolio website.
    pages that shows off your work from this course. See
    :doc:`web_11_portfolio_assessment`.
 
+.. tip::
+
+   New word? Check the :doc:`/course/glossary`. Writing your reflection? Use
+   :doc:`/course/writing_evaluations`.
+
 Eight-week plan
 ---------------
 

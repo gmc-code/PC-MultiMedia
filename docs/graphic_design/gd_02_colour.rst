@@ -183,6 +183,45 @@ You will use hex codes again in CSS in the web design unit.
 
 ----
 
+Can people read it? Colour contrast
+-----------------------------------
+
+A beautiful palette is no use if people cannot read the words. **Contrast** is
+how different the text colour is from the background colour, measured as a
+**contrast ratio**:
+
+* **1 : 1** means no difference at all (white on white).
+* **21 : 1** is the most possible (black on white).
+* Normal text needs at least **4.5 : 1**. Big headings need at least **3 : 1**.
+
+About 1 in 12 boys and 1 in 200 girls are colour blind, and everyone finds low
+contrast hard to read on a phone in bright sunlight. Checking contrast is a quick
+way to make your designs work for more people.
+
+.. contrastchecker:: Test a text and background pair
+   :text: #ffffff
+   :background: #f59e0b
+   :sample: Surf's up! Board sale this weekend
+
+   #ffffff on #f59e0b | White on orange
+   #1e293b on #f59e0b | Navy on orange
+   #ffffff on #0f766e | White on teal
+   #9ca3af on #ffffff | Light grey on white
+   #dc2626 on #16a34a | Red on green
+   #fde047 on #1e1b4b | Yellow on dark purple
+
+.. admonition:: Try this
+
+   #. Click each example. Which ones **fail** for normal text?
+   #. Red on green fails, and it is also the pair that people with the most
+      common kind of colour blindness cannot tell apart. Never put red text on
+      green.
+   #. Type in two colours from your own brand palette. Record the contrast ratio
+      next to them in your workbook. If a pair fails, use the suggested colour or
+      choose a different pair for text.
+
+----
+
 Activity: build a brand palette
 -------------------------------
 
@@ -193,6 +232,8 @@ Activity: build a brand palette
    Pick a colour rule (complementary, analogous, triadic or monochromatic).
 #. Choose a palette of **3 to 5** colours that matches your three words.
 #. Copy the **hex code** of each colour into your workbook.
+#. Use the contrast checker above to find **one pair** from your palette that is
+   safe for text (at least 4.5 : 1). Write down the ratio.
 #. Explain in two sentences why your palette suits the brand and its audience.
 
 ----

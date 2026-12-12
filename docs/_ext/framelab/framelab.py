@@ -33,6 +33,7 @@ pages that use this directive.
 
 import html
 import json
+import re
 from pathlib import Path
 
 from docutils import nodes
@@ -66,6 +67,48 @@ def visit_framelab_html(self, node):
     self.body.append('<div class="fl-mount"><noscript>The frame lab needs JavaScript.</noscript></div>')
     self.body.append('</div>')
     raise nodes.SkipNode
+
+
+def _task_html(lines):
+    """Short task text: paragraphs, and lines starting ``1.`` or ``-`` as lists."""
+    out = []
+    para = []
+    items = []
+    list_tag = None
+
+    def flush_para():
+        if para:
+            out.append(f"<p>{html.escape(' '.join(para))}</p>")
+            para.clear()
+
+    def flush_list():
+        nonlocal list_tag
+        if items:
+            out.append(f"<{list_tag}>" + "".join(f"<li>{html.escape(i)}</li>" for i in items) + f"</{list_tag}>")
+            items.clear()
+        list_tag = None
+
+    for raw in lines:
+        line = raw.strip()
+        numbered = re.match(r"^\d+[.)]\s+(.*)$", line)
+        bullet = re.match(r"^[-*]\s+(.*)$", line)
+        if numbered or bullet:
+            flush_para()
+            tag = "ol" if numbered else "ul"
+            if list_tag and list_tag != tag:
+                flush_list()
+            list_tag = tag
+            items.append((numbered or bullet).group(1))
+        elif not line:
+            flush_para()
+            flush_list()
+        elif items:
+            items[-1] += " " + line       # a wrapped list item
+        else:
+            para.append(line)
+    flush_para()
+    flush_list()
+    return "".join(out)
 
 
 def _seconds(arg):
@@ -109,12 +152,7 @@ class FrameLabDirective(SphinxDirective):
     }
 
     def run(self):
-        task = ""
-        if self.content:
-            paragraphs = "\n".join(self.content).strip().split("\n\n")
-            task = "".join(
-                f"<p>{html.escape(' '.join(p.split()))}</p>" for p in paragraphs if p.strip()
-            )
+        task = _task_html(self.content) if self.content else ""
         node = framelab_node()
         node["title"] = self.arguments[0] if self.arguments else "Frame lab"
         node["task"] = task

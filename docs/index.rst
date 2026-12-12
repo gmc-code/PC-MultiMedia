@@ -2,7 +2,10 @@
 MultiMedia Documentation
 =============================
 
-MultiMedia actiities.
+Notes, tutorials, practice activities and assessment tasks for Year 10
+Multimedia: animation, graphic design and web design.
+
+New here? Start with :doc:`intro/Intro`.
 
 .. toctree::
     :maxdepth: 1
@@ -20,6 +23,14 @@ MultiMedia actiities.
     animation/anim_index.rst
     graphic_design/gd_index.rst
     web_design/web_index.rst
+
+
+.. toctree::
+    :maxdepth: 1
+    :caption: Help and support:
+
+    course/glossary.rst
+    course/writing_evaluations.rst
 
 
 .. toctree::

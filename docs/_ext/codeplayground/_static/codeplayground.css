@@ -363,6 +363,10 @@
   transform: translate(-50%, -50%);
 }
 
+.codeplayground-block .cp-check > span {
+  margin: 0 !important;
+}
+
 .codeplayground-block .cp-check-ok .cp-check-label {
   color: var(--cp-ok);
 }

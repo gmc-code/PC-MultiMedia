@@ -191,6 +191,72 @@ In ``script.js``:
 is there. The **CSS** does the styling; the **JavaScript** only switches the class.
 This keeps the three languages doing their own jobs.
 
+Try it in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+The HTML and CSS are ready. Write the JavaScript in the **JavaScript** tab,
+press **Run**, then click the button in the preview. Open the **Console** to see
+your ``console.log`` messages and any errors.
+
+.. codeplayground:: Dark mode button
+   :open: js
+   :editor-height: 260
+   :height: 220
+
+   --- task ---
+   Make the button switch dark mode on and off. Use ``querySelector`` to find
+   the button, write a function that toggles the ``dark`` class on
+   ``document.body``, and connect it with ``addEventListener``. Add
+   ``console.log("Theme changed");`` inside your function, run it and click the
+   button.
+
+   --- html ---
+   <header>
+     <h1>My portfolio</h1>
+     <button id="theme-button">Dark mode</button>
+   </header>
+   <p>Welcome to my site. I make GIFs, posters and websites.</p>
+   <p>Read about <a href="#">my work</a>.</p>
+
+   --- css ---
+   body { font-family: Arial, sans-serif; padding: 10px 20px; transition: background 0.3s; }
+   body.dark { background-color: #121212; color: #eeeeee; }
+   body.dark a { color: #8ab4f8; }
+   button { padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+
+   --- js ---
+   // 1. Find the button and store it in a constant
+
+
+   // 2. Write a function called toggleTheme
+
+
+   // 3. Run toggleTheme when the button is clicked
+
+   --- checks ---
+   js: querySelector\(\s*["']#theme-button["']\s*\) | You found the button with querySelector("#theme-button")
+   js: function\s+toggleTheme|toggleTheme\s*=\s*(\(|function) | You wrote a function called toggleTheme
+   js: classList\.toggle\(\s*["']dark["']\s*\) | The function toggles the dark class
+   js: addEventListener\(\s*["']click["'] | The button listens for a click
+   console: Theme changed | You clicked the button and saw "Theme changed" in the console
+   noerrors: yes | No errors in the console
+
+   --- solution-js ---
+   const themeButton = document.querySelector("#theme-button");
+
+   function toggleTheme() {
+     document.body.classList.toggle("dark");
+     console.log("Theme changed");
+
+     if (document.body.classList.contains("dark")) {
+       themeButton.textContent = "Light mode";
+     } else {
+       themeButton.textContent = "Dark mode";
+     }
+   }
+
+   themeButton.addEventListener("click", toggleTheme);
+
 ----
 
 Tutorial 2: a clickable gallery
@@ -250,6 +316,77 @@ Show one big image. When a small thumbnail is clicked, the big image changes.
 same event listener to each one. Notice that ``showImage`` is one **reusable
 function** used by every thumbnail: this is **modular** code.
 
+Try it in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+The gallery below has the HTML and CSS done, and pictures ready to use. Finish
+the JavaScript so that clicking a thumbnail shows it in the big image.
+
+.. codeplayground:: Clickable gallery
+   :open: js
+   :editor-height: 300
+   :height: 380
+
+   --- html ---
+   <img id="big-image" src="images/work1.svg" alt="Bouncing ball GIF">
+
+   <div class="thumbnails">
+     <img src="images/work1.svg" alt="Bouncing ball GIF" class="selected">
+     <img src="images/work2.svg" alt="Riverbend garden post">
+     <img src="images/work3.svg" alt="Skate park banner">
+   </div>
+
+   --- css ---
+   body { font-family: Arial, sans-serif; }
+   #big-image { width: 100%; max-width: 420px; display: block; margin-bottom: 10px; border-radius: 8px; }
+   .thumbnails { display: flex; gap: 10px; }
+   .thumbnails img { width: 100px; cursor: pointer; border: 3px solid transparent; border-radius: 6px; }
+   .thumbnails img.selected { border-color: #f9c80e; }
+
+   --- js ---
+   const bigImage = document.querySelector("#big-image");
+   const thumbnails = document.querySelectorAll(".thumbnails img");
+
+   function showImage(event) {
+     const clicked = event.target;
+     // Copy the clicked picture's src and alt into bigImage
+
+
+     // Move the yellow border: remove "selected" from every thumb,
+     // then add it to the clicked one
+
+   }
+
+   for (const thumb of thumbnails) {
+     thumb.addEventListener("click", showImage);
+   }
+
+   --- checks ---
+   js: bigImage\.src\s*=\s*clicked\.src | The big image gets the clicked picture's src
+   js: bigImage\.alt\s*=\s*clicked\.alt | The big image gets the clicked picture's alt text
+   js: classList\.remove\(\s*["']selected["'] | The old border is removed
+   js: clicked\.classList\.add\(\s*["']selected["'] | The clicked thumbnail gets the border
+   noerrors: yes | No errors in the console
+
+   --- solution-js ---
+   const bigImage = document.querySelector("#big-image");
+   const thumbnails = document.querySelectorAll(".thumbnails img");
+
+   function showImage(event) {
+     const clicked = event.target;
+     bigImage.src = clicked.src;
+     bigImage.alt = clicked.alt;
+
+     for (const thumb of thumbnails) {
+       thumb.classList.remove("selected");
+     }
+     clicked.classList.add("selected");
+   }
+
+   for (const thumb of thumbnails) {
+     thumb.addEventListener("click", showImage);
+   }
+
 ----
 
 Debugging JavaScript
@@ -278,6 +415,51 @@ When JavaScript breaks, nothing happens, so you need the **console**.
    * - No error, nothing happens
      - Is the ``<script>`` tag linked? Did you save? Is the event name spelled
        ``"click"``?
+
+Bug hunt
+~~~~~~~~
+
+This code should show a greeting when the button is clicked, but it has
+**three bugs**. Press **Run** and read the red errors in the **Console**: each
+one tells you the line number. Fix one bug, run again, and repeat.
+
+.. codeplayground:: Fix the greeting
+   :open: js
+   :editor-height: 220
+   :height: 160
+
+   --- html ---
+   <button id="greet-button">Say hello</button>
+   <p id="message"></p>
+
+   --- js ---
+   const button = document.querySelector("#greet-buton");
+   const message = document.querySelector("#message");
+
+   function sayHello() {
+     message.textContent = "Hello, welcome to my site!";
+     console.log("Greeting shown")
+   }
+
+   button.addEventListner("click", sayhello);
+
+   --- checks ---
+   js: querySelector\(\s*["']#greet-button["'] | Bug 1: the id is spelled correctly
+   js: addEventListener\( | Bug 2: addEventListener is spelled correctly
+   js: addEventListener\(\s*["']click["']\s*,\s*sayHello\s*\) | Bug 3: the function name matches exactly (capital H)
+   console: Greeting shown | The button works: you clicked it and the console says "Greeting shown"
+   noerrors: yes | No errors in the console
+
+   --- solution-js ---
+   const button = document.querySelector("#greet-button");
+   const message = document.querySelector("#message");
+
+   function sayHello() {
+     message.textContent = "Hello, welcome to my site!";
+     console.log("Greeting shown");
+   }
+
+   button.addEventListener("click", sayHello);
 
 ----
 

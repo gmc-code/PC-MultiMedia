@@ -188,6 +188,55 @@ Tutorial: a fact page with links and pictures
 
 #. Test **every** link and check every image appears.
 
+Practise in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The playground has some pictures ready for you to use: ``images/dog.svg``,
+``images/pizza.svg``, ``images/photo.svg`` and ``images/logo.svg``. Links to
+other pages will not open in the playground, but they will on your real site.
+
+.. codeplayground:: Links and pictures
+   :editor-height: 260
+   :height: 360
+
+   --- task ---
+   Finish this fact page. Add a picture of the dog inside a ``<figure>`` with a
+   ``<figcaption>``, and give it good alt text. Then add a link to a real
+   website about dogs that opens in a new tab.
+
+   --- html ---
+   <h1>Dogs</h1>
+   <p>Dogs have lived with people for thousands of years.</p>
+
+   <!-- Add your figure here -->
+
+   <h2>Find out more</h2>
+   <p>
+     <!-- Add your link here -->
+   </p>
+
+   --- checks ---
+   html: img[src*="dog"] | There is an image of the dog (images/dog.svg)
+   html: img[alt]:not([alt=""]) | The image has alt text
+   html: figure img | The image is inside a <figure>
+   html: figure figcaption | The figure has a <figcaption>
+   html: a[href^="http"] | There is a link to a website (starts with https://)
+   html: a[href^="http"][target="_blank"] | The link opens in a new tab (target="_blank")
+
+   --- solution-html ---
+   <h1>Dogs</h1>
+   <p>Dogs have lived with people for thousands of years.</p>
+
+   <figure>
+     <img src="images/dog.svg" alt="Cartoon of a brown dog with floppy ears" width="250">
+     <figcaption>Dogs can hear sounds four times further away than people can.</figcaption>
+   </figure>
+
+   <h2>Find out more</h2>
+   <p>
+     <a href="https://www.rspca.org.au" target="_blank">RSPCA Australia</a>
+   </p>
+
 ----
 
 Syntax summary

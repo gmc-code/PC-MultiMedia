@@ -261,7 +261,11 @@
     const strip = el("div", { class: "fl-strip", role: "group", "aria-label": "Frames" });
     const spacing = el("canvas", { class: "fl-spacing", width: String(W * dpr), height: String(56 * dpr), "aria-hidden": "true" });
     const spacingCtx = spacing.getContext("2d");
-    const spacingNote = el("p", { class: "fl-spacing-note", text: "Spacing chart: each dot is one frame. Dots close together = slow. Dots far apart = fast." });
+    const spacingNote = el("p", { class: "fl-spacing-note" });
+    function updateSpacingNote() {
+      spacingNote.textContent = "Spacing chart: each dot is one frame. Dots close together = slow. Dots far apart = fast." +
+        (state.motion === "bounce" ? " Numbers above the line are on the way down; numbers below are on the way back up. Left is the top of the bounce; right is the ground." : "");
+    }
 
     const mount = block.querySelector(".fl-mount");
     mount.textContent = "";
@@ -311,7 +315,13 @@
       const n = state.frames;
       for (let i = 0; i < n; i++) {
         let t = progressOf(state, i);
-        if (state.motion === "bounce") t = t < 0.5 ? t * 2 : 2 - t * 2;
+        // The bounce goes down then back up over the same places: label the
+        // way down above the line and the way up below it.
+        let above = i % 2 === 0;
+        if (state.motion === "bounce") {
+          above = t < 0.5;
+          t = t < 0.5 ? t * 2 : 2 - t * 2;
+        }
         const x = lerp(20, W - 20, ease(Math.min(1, t)));
         const isNow = i === state.current;
         c.fillStyle = isNow ? "#dc2626" : "#1e293b";
@@ -322,7 +332,7 @@
           c.font = "11px system-ui, sans-serif";
           c.textAlign = "center";
           c.fillStyle = "#475569";
-          c.fillText(String(i + 1), x, i % 2 ? 52 : 14);
+          c.fillText(String(i + 1), x, above ? 14 : 52);
         }
       }
     }
@@ -431,6 +441,7 @@
       state.direction = 1;
       framesValue.textContent = String(state.frames);
       if (rebuild) buildStrip();
+      updateSpacingNote();
       updateFacts();
       render();
     }

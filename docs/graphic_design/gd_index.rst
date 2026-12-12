@@ -11,6 +11,11 @@ and then design social media content for a client.
    **Social media content** (media production). You will design a set of posts for
    a client from a design brief. See :doc:`gd_07_social_media_assessment`.
 
+.. tip::
+
+   New word? Check the :doc:`/course/glossary`. Writing your reflection? Use
+   :doc:`/course/writing_evaluations`.
+
 Four-week plan
 --------------
 

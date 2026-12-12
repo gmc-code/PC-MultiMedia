@@ -141,6 +141,17 @@ Step 3: Timing
    * Make every delay ``0.03``. What happens?
    * Remove the squash frame. Does the bounce still feel bouncy?
 
+You can test the same experiments here before you change your Photoshop file.
+
+.. framelab:: Test your bounce timing
+   :motion: bounce
+   :frames: 8
+   :delay: 0.06
+   :easing: ease-in
+   :squash:
+
+   Try the delays from the Experiment box: 0.2 sec, then 0.03 sec. Then turn off Squash and stretch.
+
 ----
 
 Step 4: Hide the guide and export

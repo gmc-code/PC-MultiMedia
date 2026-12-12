@@ -297,6 +297,75 @@ Tutorial: style your fact page
 #. Use **3 colours or fewer**, chosen with a colour scheme (hex codes).
 #. Check: is the text easy to read? Is there enough contrast?
 
+Practise in the playground
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The HTML is done for you. Click the **CSS** tab and style the page. Use the
+syntax: ``selector { property: value; }``.
+
+.. codeplayground:: Style the fact page
+   :open: css
+   :editor-height: 260
+   :height: 340
+
+   --- task ---
+   In the **CSS** tab: give the ``body`` a font and a background colour, give
+   the ``h1`` a brand colour, style the ``.fact-box`` class with a background and
+   padding, and add a ``:hover`` colour for links. Then use the ``fact-box``
+   class on a second paragraph in the **HTML** tab.
+
+   --- html ---
+   <h1>Koalas</h1>
+   <p>Koalas live in eucalyptus forests in eastern Australia.</p>
+   <p class="fact-box">A koala sleeps for up to 20 hours a day.</p>
+   <p>They eat about 500 g of leaves every day.</p>
+   <p>Read more at the <a href="https://www.savethekoala.com">Australian Koala Foundation</a>.</p>
+
+   --- css ---
+   /* Style the body */
+   body {
+
+   }
+
+   /* Add your rules below */
+
+   --- checks ---
+   css: body\s*\{[^}]*font-family\s*: | The body has a font-family
+   css: body\s*\{[^}]*background(-color)?\s*: | The body has a background colour
+   css: (^|[\s,}])h1\s*\{([^}]*[\s;])?color\s*: | The h1 has a colour
+   css: \.fact-box\s*\{[^}]*background | .fact-box has a background
+   css: \.fact-box\s*\{[^}]*padding | .fact-box has padding
+   css: a:hover\s*\{ | Links change on :hover
+   count: .fact-box 2 | Two paragraphs use the fact-box class
+
+   --- solution-html ---
+   <h1>Koalas</h1>
+   <p>Koalas live in eucalyptus forests in eastern Australia.</p>
+   <p class="fact-box">A koala sleeps for up to 20 hours a day.</p>
+   <p class="fact-box">They eat about 500 g of leaves every day.</p>
+   <p>Read more at the <a href="https://www.savethekoala.com">Australian Koala Foundation</a>.</p>
+
+   --- solution-css ---
+   body {
+     font-family: Arial, sans-serif;
+     background-color: #f0fdf4;
+     line-height: 1.6;
+   }
+
+   h1 {
+     color: #166534;
+   }
+
+   .fact-box {
+     background-color: #dcfce7;
+     padding: 12px;
+     border-radius: 6px;
+   }
+
+   a:hover {
+     color: #ca8a04;
+   }
+
 ----
 
 Debugging CSS

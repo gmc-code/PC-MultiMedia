@@ -83,6 +83,38 @@ Timing tells the audience how heavy something is.
 * A **beach ball** floats down slowly, bounces high and squashes a lot.
 * A **ping-pong ball** bounces many times, very quickly.
 
+Try it: timing, spacing and squash
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Animators talk about **timing** (how many frames, and how long each one shows)
+and **spacing** (how far the object moves between frames). Use the frame lab to
+see both. The **filmstrip** shows every frame, like the Photoshop Timeline. The
+**spacing chart** shows where the ball is in each frame.
+
+.. framelab:: The bouncing ball lab
+   :motion: bounce
+   :frames: 10
+   :delay: 0.05
+   :easing: linear
+
+   Work through these and write what you notice in your workbook.
+
+   1. With Linear easing the ball moves the same distance every frame. Does it look like a real ball?
+   2. Change the easing to Ease in. Look at the spacing chart: where are the dots close together, and where are they far apart? Why does that look more real?
+   3. Turn on Squash and stretch. Step through the frames with the arrow buttons. Which frame squashes?
+   4. Make the ball feel heavy like a bowling ball, then light like a beach ball, by changing the frames and the delay.
+
+.. admonition:: What you should find
+   :class: dropdown
+
+   * Real things **speed up** as they fall (gravity), so the dots should be close
+     together at the top and spread out near the ground. That is **ease in** on
+     the way down, and the mirror of it, **ease out**, on the way up.
+   * Squash on the frame that touches the ground, and stretch on the fast frames
+     just before and after it.
+   * Fewer frames with short delays feels fast and light. Longer delays feel slow
+     and floaty.
+
 ----
 
 Activity: principle spotting

@@ -174,6 +174,39 @@ Extension challenges
 * Make the face blink **twice** quickly, then wait. (Hint: you need more frames.)
 * Draw your own mouth layers and make the face smile after it blinks.
 
+Try it: frames and delays
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Every frame in the Timeline has a **delay**: how long that frame stays on
+screen. The frame lab uses the same delay choices as Photoshop. Try changing
+the number of frames and the delay, and read the numbers under the controls.
+
+.. framelab:: Frames and delays
+   :motion: across
+   :frames: 6
+   :delay: 0.2
+   :lock: motion, easing, squash
+
+   1. Use 6 frames with a delay of 0.2 sec. How long does one play last?
+   2. Keep the same length of time, but make it smoother: use 12 frames. What delay do you need now?
+   3. Choose No delay (0 sec). Read the warning.
+   4. Turn on Onion skin. It shows faded copies of the frames before, which is like lowering a layer's opacity to trace over it.
+   5. Change Looping to Ping-pong. Why does the ball no longer jump back to the start?
+
+.. admonition:: Answers
+   :class: dropdown
+
+   #. 6 × 0.2 sec = **1.2 seconds**.
+   #. 12 × 0.1 sec = 1.2 seconds, so a delay of **0.1 sec**. Twice as many frames
+      at half the delay takes the same time but looks smoother.
+   #. Most browsers play a 0 sec delay at about 0.1 sec, so a GIF can look
+      slower on a website than it did in Photoshop. Use 0.03 to 0.05 sec for fast
+      movement.
+   #. Onion skinning helps you keep your spacing even when you draw each frame.
+   #. Ping-pong plays the frames forwards and then backwards, so the last frame
+      leads back to the first. In Photoshop you do this by copying your frames
+      and using **Reverse Frames** on the copies.
+
 ----
 
 Useful frame tricks

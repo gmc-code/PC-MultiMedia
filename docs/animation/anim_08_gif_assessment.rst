@@ -235,21 +235,25 @@ Reflection questions
 Hand-in checklist
 -----------------
 
-.. list-table::
-   :header-rows: 1
-   :widths: 75 25
+Tick each item as you finish it. Your ticks are saved in this browser, so you
+can come back to the list each lesson.
 
-   * - Item
-     - Done?
-   * - Investigation answers and two example GIFs
-     - ☐
-   * - Two storyboard ideas and a reason for the final choice
-     - ☐
-   * - ``yourname_gif.psd`` with named layers
-     - ☐
-   * - ``yourname_gif.gif`` under 3 MB, loops forever
-     - ☐
-   * - Credits for any images, fonts or sounds you did not make
-     - ☐
-   * - Reflection answers
-     - ☐
+.. checklist:: Animated GIF: before you hand in
+   :id: anim-gif-handin
+   :done: Everything is ticked. Check the file names, then hand in your work.
+
+   ## Hand in
+   Investigation answers and two example GIFs
+   Two storyboard ideas and a reason for the final choice
+   ``yourname_gif.psd`` with named layers
+   ``yourname_gif.gif`` under 3 MB, loops forever
+   Credits for any images, fonts or sounds you did not make
+   Reflection answers
+   ## Quality check
+   The GIF is the size the brief asks for (check **Image > Image Size**)
+   It lasts 2 to 8 seconds and has at least 12 frames
+   Everything on the brief's **Must include** list is in the GIF
+   I used at least one principle of animation, and I can name it
+   All text stays on screen long enough to read aloud twice
+   The last frame leads smoothly back into the first
+   I watched the exported GIF in a web browser, not just in Photoshop
