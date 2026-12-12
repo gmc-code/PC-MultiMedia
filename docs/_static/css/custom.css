@@ -9,6 +9,12 @@
 }
 
 /* ========================================== */
+/* Wider pages. The theme limits the page to 800px. */
+.wy-nav-content {
+    max-width: 1200px;
+}
+
+/* ========================================== */
 /* body background colour default #fcfcfc    #fffef2*/
 /* .wy-nav-content {
     background: #fcfcfc;

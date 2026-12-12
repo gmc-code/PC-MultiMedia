@@ -207,7 +207,18 @@
     const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     // ---- stage
-    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    // Canvases are drawn at their real on-screen size times the screen's
+    // pixel ratio. A canvas drawn small and stretched by CSS looks blurry.
+    const pixelRatio = () => Math.min(3, window.devicePixelRatio || 1);
+    let dpr = pixelRatio();
+    function setCanvasSize(c, w, h) {
+      w = Math.max(1, Math.round(w));
+      h = Math.max(1, Math.round(h));
+      if (c.width === w && c.height === h) return false;
+      c.width = w;
+      c.height = h;
+      return true;
+    }
     const stage = el("canvas", { class: "fl-stage", width: String(W * dpr), height: String(H * dpr),
       role: "img", tabindex: "0", "aria-label": "Animation preview. Use the left and right arrow keys to step through frames." });
     const ctx = stage.getContext("2d");
@@ -259,7 +270,8 @@
 
     // ---- filmstrip and spacing chart
     const strip = el("div", { class: "fl-strip", role: "group", "aria-label": "Frames" });
-    const spacing = el("canvas", { class: "fl-spacing", width: String(W * dpr), height: String(56 * dpr), "aria-hidden": "true" });
+    const SPACING_H = 56;
+    const spacing = el("canvas", { class: "fl-spacing", width: String(W * dpr), height: String(SPACING_H * dpr), "aria-hidden": "true" });
     const spacingCtx = spacing.getContext("2d");
     const spacingNote = el("p", { class: "fl-spacing-note" });
     function updateSpacingNote() {
@@ -287,7 +299,9 @@
       strip.textContent = "";
       thumbs = [];
       for (let i = 0; i < state.frames; i++) {
-        const c = el("canvas", { width: String(96 * dpr), height: String(54 * dpr) });
+        // Thumbnails show at 72 px wide (see framelab.css).
+        const tw = Math.round(72 * dpr);
+        const c = el("canvas", { width: String(tw), height: String(Math.round(tw * H / W)) });
         const b = el("button", { type: "button", class: "fl-thumb", "aria-label": "Frame " + (i + 1) }, [c, el("span", { text: String(i + 1) })]);
         b.addEventListener("click", () => {
           pause();
@@ -302,14 +316,15 @@
 
     function drawSpacing() {
       const c = spacingCtx;
-      const s = spacing.width / W;
-      c.setTransform(s, 0, 0, s, 0, 0);
-      c.clearRect(0, 0, W, 56);
+      // Draw in CSS pixels across the chart's real width.
+      const cssW = spacing.width / dpr;
+      c.setTransform(dpr, 0, 0, dpr, 0, 0);
+      c.clearRect(0, 0, cssW, SPACING_H);
       c.strokeStyle = "#94a3b8";
       c.lineWidth = 2;
       c.beginPath();
       c.moveTo(20, 28);
-      c.lineTo(W - 20, 28);
+      c.lineTo(cssW - 20, 28);
       c.stroke();
       const ease = EASE[state.easing] || EASE.linear;
       const n = state.frames;
@@ -322,14 +337,14 @@
           above = t < 0.5;
           t = t < 0.5 ? t * 2 : 2 - t * 2;
         }
-        const x = lerp(20, W - 20, ease(Math.min(1, t)));
+        const x = lerp(20, cssW - 20, ease(Math.min(1, t)));
         const isNow = i === state.current;
         c.fillStyle = isNow ? "#dc2626" : "#1e293b";
         c.beginPath();
         c.arc(x, 28, isNow ? 7 : 5, 0, Math.PI * 2);
         c.fill();
         if (n <= 16) {
-          c.font = "11px system-ui, sans-serif";
+          c.font = "12px system-ui, sans-serif";
           c.textAlign = "center";
           c.fillStyle = "#475569";
           c.fillText(String(i + 1), x, above ? 14 : 52);
@@ -454,8 +469,28 @@
     onionBox.addEventListener("change", () => { state.onion = onionBox.checked; render(); });
     squashBox.addEventListener("change", () => { state.squash = squashBox.checked; changed(true); });
 
+    // Match each canvas to its size on screen, and redraw when the page is
+    // resized or zoomed (zooming changes the pixel ratio).
+    function fitCanvases() {
+      const ratioChanged = pixelRatio() !== dpr;
+      dpr = pixelRatio();
+      const stageW = stage.clientWidth || W;
+      const sw = Math.round(stageW * dpr);
+      let resized = setCanvasSize(stage, sw, sw * H / W);
+      resized = setCanvasSize(spacing, (spacing.clientWidth || W) * dpr, SPACING_H * dpr) || resized;
+      if (ratioChanged) buildStrip();
+      if (resized || ratioChanged) render();
+    }
+
     pause();
     changed(true);
+    fitCanvases();
+    if ("ResizeObserver" in window) {
+      const ro = new ResizeObserver(fitCanvases);
+      ro.observe(stage);
+      ro.observe(spacing);
+    }
+    window.addEventListener("resize", fitCanvases);
 
     // Play only while the lab is on screen, and never by itself for people
     // who have asked their device to reduce motion.

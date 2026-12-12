@@ -13,6 +13,9 @@ there is a message (and snow) when every one has been found.
 
 Click a picture to bring it to life.
 
+The snow starts falling when the page opens. If it is not falling, your computer is set to
+reduce motion: click **❄ Snow** above the scene and choose **Medium**.
+
 .. gifscene::
     :theme: christmas
     :title: Christmas scene

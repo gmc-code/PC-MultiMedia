@@ -219,8 +219,9 @@
 }
 
 .framelab-block .fl-thumb canvas {
+  aspect-ratio: 16 / 9;
   display: block;
-  height: 40px;
+  height: auto;
   width: 72px;
 }
 
@@ -230,7 +231,7 @@
 
 .framelab-block .fl-spacing {
   display: block;
-  height: auto;
+  height: 56px;
   width: 100%;
 }
 

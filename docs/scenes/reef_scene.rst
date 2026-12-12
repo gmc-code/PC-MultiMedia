@@ -8,11 +8,15 @@ Things move in lots of different ways under the water. The clownfish, the turtle
 
 Click a picture to bring it to life.
 
+The bubbles start rising when the page opens. If they are not rising, your computer is set to
+reduce motion: click **○ Bubbles** above the scene and choose **Medium**.
+
 .. gifscene::
     :theme: reef
     :title: Under the sea
     :background: reef_images/background.png
     :folder: reef_images
+    :start-effect:
     :sound:
 
     submarine.gif | Submarine | x=70 y=18 width=14 seconds=16 move=wave-left spawn=bubble.gif count=12 spread=trail spawnwidth=2.5

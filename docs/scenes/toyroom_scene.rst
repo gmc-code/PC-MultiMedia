@@ -8,11 +8,15 @@ The toys move in lots of different ways. The train and the car drive across the 
 
 Click a picture to bring it to life.
 
+The confetti starts falling when the page opens. If it is not falling, your computer is set to
+reduce motion: click **✦ Confetti** above the scene and choose **Medium**.
+
 .. gifscene::
     :theme: toyroom
     :title: The toy room
     :background: toyroom_images/background.png
     :folder: toyroom_images
+    :start-effect:
     :sound:
 
     paper_plane.gif | Paper plane | x=42 y=18 width=9 seconds=8 move=wave-left

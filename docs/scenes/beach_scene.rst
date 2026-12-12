@@ -13,11 +13,15 @@ along the sand, and the dolphin leaps out of the water.
 
 Click a picture to bring it to life.
 
+The wind starts blowing when the page opens. If it is not blowing, your computer is set to
+reduce motion: click **≋ Wind** above the scene and choose **Medium**.
+
 .. gifscene::
     :title: Summer at the beach
     :background: beach_images/background.png
     :folder: beach_images
     :theme: beach
+    :start-effect:
     :sound:
 
     sun.gif | Sun | x=86 y=15 width=13
