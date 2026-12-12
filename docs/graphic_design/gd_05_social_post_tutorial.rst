@@ -75,6 +75,49 @@ Read the brand guide first. It says:
 
 ----
 
+Plan the layout first
+---------------------
+
+Designers often plan a layout quickly before they build it properly. Another
+student started this Riverbend post but did not read the brand guide. Fix their
+draft here first, then build your own version in Photoshop in the steps below.
+
+.. layoutlab:: Plan the Riverbend post
+   :id: gd05-riverbend
+   :format: square
+   :formats: square, portrait, story
+   :background: #FFF8E7
+   :palette: #2E7D32 Leaf green, #F9C80E Sunflower yellow, #5D4037 Soil brown, #FFF8E7 Cream, #FFFFFF White
+   :fonts: rounded, sans
+   :checks: hierarchy, alignment, contrast, safezone, readable, overlap, brand
+
+   --- task ---
+   1. **Square post:** fix every problem in the feedback. The heading must use a brand colour and a brand font.
+   2. Line up the heading, details and button with **Centre on post**. In Photoshop this is **Align horizontal centres**.
+   3. Keep the logo inside the 60 px margin (turn on **Margins**).
+   4. Click **Portrait**, then **Story**. Each one starts as a copy of your design. Move things until every check is green again.
+   5. On the Story, turn on **App buttons** to see what the app covers. Keep text and the logo out of the red safe zones.
+
+   Download your PNGs if you want to show your teacher your plan.
+
+   --- elements ---
+   picture | x=340 y=80 w=400 h=400 shape=circle
+   text | SPRING PLANTING DAY | x=540 y=470 size=80 weight=bold font=script color=#e53935 align=centre role=heading
+   text | Saturday 12 October, 10 am to 2 pm\nBring the family: free seedlings for kids! | x=540 y=620 size=36 font=sans color=#5D4037 align=centre
+   rect | x=330 y=800 w=420 h=110 color=#F9C80E radius=40
+   text | All welcome | x=550 y=826 size=44 weight=bold font=rounded color=#FFFFFF align=centre
+   logo | Riverbend | x=980 y=960 w=120 color=#2E7D32 role=logo
+
+   --- example ---
+   picture | x=340 y=90 w=400 h=400 shape=circle
+   text | SPRING PLANTING DAY | x=540 y=525 size=76 weight=bold font=rounded color=#2E7D32 align=centre role=heading
+   text | Saturday 12 October, 10 am to 2 pm\nBring the family: free seedlings for kids! | x=540 y=640 size=36 font=sans color=#5D4037 align=centre
+   rect | x=330 y=790 w=420 h=110 color=#F9C80E radius=40
+   text | All welcome | x=540 y=819 size=44 weight=bold font=rounded color=#5D4037 align=centre
+   logo | Riverbend | x=900 y=900 w=120 color=#2E7D32 role=logo
+
+----
+
 Step 1: New document
 --------------------
 

@@ -443,6 +443,47 @@ When you have written your answers, open the model answers to check.
 
 ----
 
+Activity: fix a messy poster
+----------------------------
+
+Now use the principles on a real layout. This Book Swap post was made in a hurry.
+The feedback under the canvas tells you which principles it breaks and why. Fix
+the post until every check is green.
+
+.. layoutlab:: Fix the Book Swap post
+   :id: gd01-book-swap
+   :format: square
+   :background: #ffffff
+   :checks: hierarchy, alignment, contrast, safezone, overlap
+
+   --- task ---
+   1. Click **Show me** next to a problem to see which part is wrong.
+   2. **Hierarchy:** make the heading much bigger than everything else. Bold helps too.
+   3. **Alignment:** line the text up. Try **Centre on post**, or drag until a pink guide appears.
+   4. **Contrast:** "Friday lunch" is white on yellow. Pick a dark colour.
+   5. **Space:** pull the text apart so nothing overlaps, and keep everything inside the dashed margin.
+
+   When you finish, write two sentences in your workbook: what was the worst
+   problem, and how did you fix it? Use the words **hierarchy** and **alignment**.
+
+   --- elements ---
+   circle | x=640 y=520 w=380 h=380 color=#facc15
+   text | Book Swap | x=95 y=150 size=60 weight=bold color=#1e293b role=heading
+   text | Bring a book, take a book | x=130 y=260 size=52 color=#1e293b
+   text | All years welcome! | x=420 y=290 size=36 color=#64748b
+   text | Friday lunch | x=720 y=650 size=40 color=#ffffff
+   text | In the library | x=20 y=990 size=36 color=#1e293b
+
+   --- example ---
+   circle | x=690 y=690 w=330 h=330 color=#facc15
+   text | BOOK SWAP | x=540 y=180 size=130 weight=bold color=#1e293b align=centre role=heading
+   text | Bring a book, take a book | x=540 y=400 size=52 color=#1e293b align=centre
+   text | All years welcome! | x=540 y=480 size=36 color=#475569 align=centre
+   text | In the library | x=540 y=560 size=36 color=#1e293b align=centre
+   text | Friday lunch | x=855 y=830 size=36 weight=bold color=#1e293b align=centre
+
+----
+
 The rule of thirds
 ------------------
 

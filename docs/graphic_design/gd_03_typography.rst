@@ -108,6 +108,45 @@ Rules for readable text
 
 ----
 
+Activity: fix the font chaos
+----------------------------
+
+This market post breaks almost every rule above. Use the panel on the right to
+change each piece of text's **font**, **size**, **bold** and **colour**. The
+feedback tells you which rule each part breaks.
+
+.. layoutlab:: Fix the Saturday Market post
+   :id: gd03-font-chaos
+   :format: square
+   :background: #fffbeb
+   :checks: hierarchy, readable, contrast, alignment, overlap, safezone
+
+   --- task ---
+   1. **Fonts:** choose one font for the heading and one plain font for everything else (two fonts in total).
+   2. **Hierarchy:** use only 2 or 3 sizes. The heading should be the biggest by far.
+   3. **Readable:** no text under 28 px, no small script text, and no long lines in ALL CAPITALS.
+   4. **Contrast:** "Free entry" is pale grey. Make it easy to read.
+   5. Show a classmate. Can they find the date in under 3 seconds?
+
+   Tip: to put text on two lines, press **Enter** in the Words box.
+
+   --- elements ---
+   text | Saturday Market | x=540 y=110 size=64 font=script color=#7c3aed align=centre role=heading
+   text | FRESH FOOD, PLANTS, CRAFTS AND LIVE MUSIC | x=540 y=330 size=40 font=display color=#1e293b align=centre
+   text | Saturday 9 May | x=540 y=470 size=56 weight=bold font=serif color=#0f172a align=centre
+   text | 8 am to 1 pm | x=540 y=560 size=40 font=mono color=#64748b align=centre
+   text | Town Hall car park | x=540 y=650 size=30 font=script color=#1e293b align=centre
+   text | Free entry | x=540 y=780 size=22 font=sans color=#cbd5e1 align=centre
+
+   --- example ---
+   text | Saturday\nMarket | x=540 y=110 size=130 weight=bold font=serif color=#7c3aed align=centre role=heading
+   text | Fresh food, plants, crafts and live music | x=540 y=470 size=40 font=sans color=#1e293b align=centre
+   text | Saturday 9 May, 8 am to 1 pm | x=540 y=590 size=48 weight=bold font=sans color=#0f172a align=centre
+   text | Town Hall car park | x=540 y=670 size=40 font=sans color=#1e293b align=centre
+   text | Free entry | x=540 y=800 size=48 weight=bold font=sans color=#7c3aed align=centre
+
+----
+
 Activity: font pairing
 ----------------------
 

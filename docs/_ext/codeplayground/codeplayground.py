@@ -43,7 +43,8 @@ starts after the last " | ", so a pattern can use ``|`` without spaces):
     changed: selector     the first match's text is different from the start
     text: selector=words  the first match's text contains the words
     css: pattern          the CSS matches a regular expression (any case)
-    js: pattern           the JavaScript matches a regular expression
+    js: pattern           the JavaScript matches a regular expression (case
+                          sensitive, like JavaScript itself)
     console: words        the console shows these words after the code runs
     noerrors: yes         the code was changed and then ran with no errors
 

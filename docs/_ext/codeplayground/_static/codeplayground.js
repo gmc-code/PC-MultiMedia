@@ -226,7 +226,8 @@
         }
       case "js":
         try {
-          return new RegExp(value, "i").test(stripJsComments(state.code.js || ""));
+          // JavaScript is case sensitive, so its checks are too.
+          return new RegExp(value).test(stripJsComments(state.code.js || ""));
         } catch (e) {
           return false;
         }

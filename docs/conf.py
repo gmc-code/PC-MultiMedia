@@ -60,6 +60,8 @@ extensions = [
     "checklist.checklist",
     "contrastchecker.contrastchecker",
     "framelab.framelab",
+    "litag.litag",
+    "layoutlab.layoutlab",
 ]
 
 

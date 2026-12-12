@@ -254,6 +254,6 @@ can come back to the list each lesson.
    It lasts 2 to 8 seconds and has at least 12 frames
    Everything on the brief's **Must include** list is in the GIF
    I used at least one principle of animation, and I can name it
-   All text stays on screen long enough to read aloud twice
+   All text stays on screen long enough to read (1 second, plus ¼ second for each word)
    The last frame leads smoothly back into the first
    I watched the exported GIF in a web browser, not just in Photoshop

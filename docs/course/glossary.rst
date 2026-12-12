@@ -132,12 +132,18 @@ Animation words
       drawing, so you can keep your spacing even.
 
    Persistence of vision
-      The way the eye and brain hold onto an image for a moment, so fast-changing
-      pictures seem to blend into movement.
+      An old idea that each picture "lingers" on the eye until the next one
+      arrives. Scientists now know this is **not** why animation works: the
+      brain works out the movement (see **beta movement**).
+
+   Beta movement
+      Seeing one object move when still pictures are shown quickly, one after
+      another, in slightly different places. The brain fills in the path. This
+      is the real reason animation looks like it moves.
 
    Shot size
       How much of the subject fills the frame: extreme long shot (ELS), long shot
-      (LS), mid shot (MS), close-up (CU) and extreme close-up (ECU).
+      (LS), medium shot (MS), close-up (CU) and extreme close-up (ECU).
 
    Spacing
       How far an object moves between one frame and the next. Small spacing looks
@@ -215,7 +221,10 @@ Graphic design words
 
    Elements of design
       The basic parts that every design is made from: line, shape, colour, texture,
-      space, form and typography.
+      space, form, value and typography.
+
+   Value
+      How light or dark something is.
 
    Emphasis
       Making one part of a design stand out as the focal point.
