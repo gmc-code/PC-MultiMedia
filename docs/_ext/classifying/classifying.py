@@ -1,3 +1,30 @@
+"""classifying - a Sphinx directive for sorting items into categories.
+
+Each line is an item and its category; students choose the category for each
+item from a drop-down list, then press Check.
+
+    .. classifying::
+
+       Item content text goes here: Category 1
+       Another item content statement: Category 2
+
+Options:
+    :bins:          comma-separated category names (2 to 6); by default the
+                    categories are collected from the items, A-Z
+    :instructions:  text above the activity
+    :theme:         white (default), light, dark, auto, ocean, forest,
+                    sunset or contrast
+    :sort:          true (default, items shuffled) or false
+    :nosort:        keep the items in the order written
+    :solution:      false / no / 0 / off hides the Solution button
+    :delimiter:, :sep:  what separates an item from its category, e.g. =>
+                    (default: the last colon)
+
+Info page with examples: docs/info/classifying.rst
+Browser files: _static/classifying.js and _static/classifying.css, added only to pages
+that use this directive.
+"""
+
 import html
 import random
 import re
@@ -7,8 +34,18 @@ from docutils import nodes
 from docutils.parsers.rst import directives
 from sphinx.util.docutils import SphinxDirective
 
+# white and light are this extension's own; the rest are the theme set shared
+# with cloze, flashcards, flashquiz, guessword and the other newer extensions.
+THEMES = ("white", "light", "dark", "auto", "ocean", "forest", "sunset", "contrast")
+
+
 class sorting_node(nodes.General, nodes.Element):
     pass
+
+def skip_node(self, node):
+    """Leave this interactive block out of non-HTML builds (PDF, text)."""
+    raise nodes.SkipNode
+
 
 def visit_sorting_html(self, node):
     pass
@@ -106,7 +143,7 @@ class classifyingDirective(SphinxDirective):
 
         # 3. Handle Sorting / Shuffling & Options
         chosen_theme = self.options.get('theme', 'white').strip().lower()
-        if chosen_theme not in ['light', 'white']:
+        if chosen_theme not in THEMES:
             chosen_theme = 'white'
 
         instructions_text = self.options.get(
@@ -131,7 +168,7 @@ class classifyingDirective(SphinxDirective):
         show_solution = solution_opt not in ['false', 'no', '0', 'off']
 
         # 4. Generate HTML Output
-        html_output = f'<div class="classifying-block {chosen_theme}">'
+        html_output = f'<div class="classifying-block theme-{chosen_theme}">'
         html_output += f'<div class="classifying-instructions">{html.escape(instructions_text)}</div>'
         html_output += f'<div class="classifying-container" data-shuffle="{shuffle_attr}">'
 
@@ -148,7 +185,7 @@ class classifyingDirective(SphinxDirective):
             for idx, bin_name in enumerate(bin_names):
                 html_output += f'<option value="{idx}">{html.escape(bin_name)}</option>'
 
-            html_output += f'''
+            html_output += '''
                     </select>
                 </div>
             </div>
@@ -171,17 +208,35 @@ class classifyingDirective(SphinxDirective):
         node += nodes.raw("", html_output, format="html")
         return [node]
 
+# ---------------------------------------------------------------- page assets
+# This extension's JavaScript and CSS are added only to pages that use it
+# (pages whose HTML contains one of these markers), so other pages stay light.
+_PAGE_MARKERS = ('classifying-block',)
+_PAGE_ASSETS = (
+    ("js", "classifying.js", dict()),
+    ("css", "classifying.css", dict()),
+)
+
+
+def _add_page_assets(app, pagename, templatename, context, doctree):
+    body = context.get("body") or ""
+    if any(marker in body for marker in _PAGE_MARKERS):
+        for kind, filename, kwargs in _PAGE_ASSETS:
+            if kind == "js":
+                app.add_js_file(filename, **kwargs)
+            else:
+                app.add_css_file(filename, **kwargs)
+
 
 def setup(app):
-    app.add_node(sorting_node, html=(visit_sorting_html, depart_sorting_html))
+    app.add_node(sorting_node, html=(visit_sorting_html, depart_sorting_html), latex=(skip_node, None), text=(skip_node, None))
     app.add_directive("classifying", classifyingDirective)
 
     static_path = Path(__file__).parent / "_static"
     if str(static_path) not in app.config.html_static_path:
         app.config.html_static_path.append(str(static_path))
 
-    app.add_js_file("classifying.js")
-    app.add_css_file("classifying.css")
+    app.connect("html-page-context", _add_page_assets)
 
     return {
         "version": "1.1",

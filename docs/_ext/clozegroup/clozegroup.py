@@ -1,3 +1,30 @@
+"""clozegroup - a Sphinx directive that groups cloze questions.
+
+Shows several cloze questions one at a time, with navigation, one score and
+progress for the whole group.
+
+    .. clozegroup::
+        :nav-position: both
+        :num-questions: 2
+
+            .. cloze:: python
+
+                def @@add@@(a, b):
+                    return a @@+@@ b
+
+Options (each also works with underscores, e.g. :nav_position:):
+    :nav-position:             top, bottom (default) or both - where the
+                               navigation buttons go
+    :show-instant-feedback:    show the "Instant Feedback" checkbox
+    :enable-instant-feedback:  start with that checkbox ticked
+    :shuffle-questions:        put the questions in a random order
+    :num-questions:            show only this many questions, chosen at random
+
+Info page with examples: docs/info/clozegroup.rst
+Browser files: _static/clozegroup.js and _static/clozegroup.css, added only to pages
+that use this directive.
+"""
+
 from pathlib import Path
 from docutils import nodes
 from docutils.parsers.rst import directives
@@ -22,6 +49,11 @@ def render_nav_bar():
         '      </div>\n'
         '    </div>\n'
     )
+
+
+def skip_node(self, node):
+    """Leave this interactive block out of non-HTML builds (PDF, text)."""
+    raise nodes.SkipNode
 
 
 def visit_clozegroup_html(self, node):
@@ -120,17 +152,35 @@ class ClozeGroupDirective(SphinxDirective):
         self.state.nested_parse(self.content, self.content_offset, node)
         return [node]
 
+# ---------------------------------------------------------------- page assets
+# This extension's JavaScript and CSS are added only to pages that use it
+# (pages whose HTML contains one of these markers), so other pages stay light.
+_PAGE_MARKERS = ('clozegroup-block',)
+_PAGE_ASSETS = (
+    ("js", "clozegroup.js", dict()),
+    ("css", "clozegroup.css", dict()),
+)
+
+
+def _add_page_assets(app, pagename, templatename, context, doctree):
+    body = context.get("body") or ""
+    if any(marker in body for marker in _PAGE_MARKERS):
+        for kind, filename, kwargs in _PAGE_ASSETS:
+            if kind == "js":
+                app.add_js_file(filename, **kwargs)
+            else:
+                app.add_css_file(filename, **kwargs)
+
 
 def setup(app):
-    app.add_node(clozegroup_node, html=(visit_clozegroup_html, depart_clozegroup_html))
+    app.add_node(clozegroup_node, html=(visit_clozegroup_html, depart_clozegroup_html), latex=(skip_node, None), text=(skip_node, None))
     app.add_directive("clozegroup", ClozeGroupDirective)
 
     static_path = Path(__file__).parent / "_static"
     if str(static_path) not in app.config.html_static_path:
         app.config.html_static_path.append(str(static_path))
 
-    app.add_js_file("clozegroup.js")
-    app.add_css_file("clozegroup.css")
+    app.connect("html-page-context", _add_page_assets)
 
     return {
         "version": "1.0",

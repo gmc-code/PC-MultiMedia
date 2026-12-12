@@ -1,3 +1,32 @@
+"""ordering - a Sphinx directive for putting lines (of code or text) in order.
+
+Students drag the lines into order (or tap a line, then tap where it goes, or
+use the arrow keys) and set each line's indentation, then press Check. The
+optional argument is a code language for highlighting.
+
+    .. ordering:: python
+
+        for i in range(3):
+            print(i)
+
+Options:
+    :no-solution:      hide the Show Solution button
+    :no-reorder:       keep the line order; only the indentation is set
+    :no-padding:       less space around each line
+    :no-indent:        no indentation buttons (for plain text)
+    :paragraph:        split paragraphs into sentences to put in order
+    :paragraphblocks:  put whole paragraphs in order
+    :show-code:        show the finished code after a 100% score
+    :keeprst:          render reStructuredText markup in the lines
+    :fixed:            line numbers locked in place, e.g. 1, 4-6
+    :theme:            white (default), light, dark, auto, ocean, forest,
+                       sunset or contrast
+
+Info page with examples: docs/info/ordering.rst
+Browser files: _static/ordering.js and _static/ordering.css, added only to pages
+that use this directive.
+"""
+
 import html
 import random
 import re
@@ -11,6 +40,11 @@ from sphinx.util import logging
 from sphinx.util.docutils import SphinxDirective
 
 logger = logging.getLogger(__name__)
+
+
+# white and light are this extension's own; the rest are the theme set shared
+# with cloze, flashcards, flashquiz, guessword and the other newer extensions.
+THEMES = ("white", "light", "dark", "auto", "ocean", "forest", "sunset", "contrast")
 
 
 def fixed_lines_option(argument):
@@ -37,6 +71,11 @@ def fixed_lines_option(argument):
 
 class ordering_node(nodes.General, nodes.Element):
     pass
+
+
+def skip_node(self, node):
+    """Leave this interactive block out of non-HTML builds (PDF, text)."""
+    raise nodes.SkipNode
 
 
 def visit_ordering_html(self, node):
@@ -124,7 +163,7 @@ class OrderingDirective(SphinxDirective):
 
         language = self.arguments[0] if self.arguments else "python"
         chosen_theme = self.options.get('theme', 'white').strip().lower()
-        if chosen_theme not in ['white', 'light']:
+        if chosen_theme not in THEMES:
             chosen_theme = 'white'
 
         hide_solution = 'no-solution' in self.options
@@ -330,7 +369,6 @@ class OrderingDirective(SphinxDirective):
 
             completed_container = nodes.container(
                 classes=['ordering-completed-code'])
-            completed_container['style'] = 'display: none;'
 
             heading = nodes.rubric(text="Complete text for copying",
                                    classes=['ordering-code-heading'])
@@ -341,18 +379,36 @@ class OrderingDirective(SphinxDirective):
 
         return [main_block_node]
 
+# ---------------------------------------------------------------- page assets
+# This extension's JavaScript and CSS are added only to pages that use it
+# (pages whose HTML contains one of these markers), so other pages stay light.
+_PAGE_MARKERS = ('ordering-container',)
+_PAGE_ASSETS = (
+    ("js", "ordering.js", dict()),
+    ("css", "ordering.css", dict()),
+)
+
+
+def _add_page_assets(app, pagename, templatename, context, doctree):
+    body = context.get("body") or ""
+    if any(marker in body for marker in _PAGE_MARKERS):
+        for kind, filename, kwargs in _PAGE_ASSETS:
+            if kind == "js":
+                app.add_js_file(filename, **kwargs)
+            else:
+                app.add_css_file(filename, **kwargs)
+
 
 def setup(app):
     app.add_node(ordering_node,
-                 html=(visit_ordering_html, depart_ordering_html))
+                 html=(visit_ordering_html, depart_ordering_html), latex=(skip_node, None), text=(skip_node, None))
     app.add_directive("ordering", OrderingDirective)
 
     static_path = Path(__file__).parent / "_static"
     if str(static_path) not in app.config.html_static_path:
         app.config.html_static_path.append(str(static_path))
 
-    app.add_js_file("ordering.js")
-    app.add_css_file("ordering.css")
+    app.connect("html-page-context", _add_page_assets)
     return {
         "version": "2.8",
         "parallel_read_safe": True,

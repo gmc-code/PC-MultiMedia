@@ -40,6 +40,11 @@ class activitygroup_part(nodes.General, nodes.Element):
     pass
 
 
+def skip_node(self, node):
+    """Leave this interactive block out of non-HTML builds (PDF, text)."""
+    raise nodes.SkipNode
+
+
 def visit_activitygroup_html(self, node):
     self.body.append(
         f'<div class="activitygroup-block" data-reveal="{node["reveal"]}">')
@@ -144,20 +149,38 @@ class ActivityGroupDirective(SphinxDirective):
 
         return [group]
 
+# ---------------------------------------------------------------- page assets
+# This extension's JavaScript and CSS are added only to pages that use it
+# (pages whose HTML contains one of these markers), so other pages stay light.
+_PAGE_MARKERS = ('activitygroup-block',)
+_PAGE_ASSETS = (
+    ("js", 'activitygroup.js', dict()),
+    ("css", 'activitygroup.css', dict()),
+)
+
+
+def _add_page_assets(app, pagename, templatename, context, doctree):
+    body = context.get("body") or ""
+    if any(marker in body for marker in _PAGE_MARKERS):
+        for kind, filename, kwargs in _PAGE_ASSETS:
+            if kind == "js":
+                app.add_js_file(filename, **kwargs)
+            else:
+                app.add_css_file(filename, **kwargs)
+
 
 def setup(app):
     app.add_node(activitygroup_node,
-                 html=(visit_activitygroup_html, depart_activitygroup_html))
+                 html=(visit_activitygroup_html, depart_activitygroup_html), latex=(skip_node, None), text=(skip_node, None))
     app.add_node(activitygroup_part,
-                 html=(visit_activitygroup_part_html, depart_activitygroup_part_html))
+                 html=(visit_activitygroup_part_html, depart_activitygroup_part_html), latex=(skip_node, None), text=(skip_node, None))
     app.add_directive('activitygroup', ActivityGroupDirective)
 
     static_path = Path(__file__).parent / '_static'
     if str(static_path) not in app.config.html_static_path:
         app.config.html_static_path.append(str(static_path))
 
-    app.add_js_file('activitygroup.js')
-    app.add_css_file('activitygroup.css')
+    app.connect("html-page-context", _add_page_assets)
     return {
         'version': '1.0',
         'parallel_read_safe': True,

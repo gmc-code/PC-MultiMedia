@@ -1,4 +1,29 @@
-import html
+"""multichoice - a Sphinx directive for multiple-choice and true/false questions.
+
+The question, then one line per choice: [x] for a right choice, [ ] for a
+wrong one, and feedback after the delimiter. Students choose, then press
+Check.
+
+    .. multichoice::
+
+        Question text goes here...
+
+        [x] Correct option text | Feedback message for correct answer.
+        [ ] Incorrect option text | Feedback message for incorrect answer.
+
+Options:
+    :delimiter:   the character between a choice and its feedback (default |)
+    :no-letters:  hide the A, B, C letters
+    :no-shuffle:  keep the choices in the order written
+    :torf:        a true/false question (True first, not shuffled)
+    :theme:       white (default), light, dark, auto, ocean, forest,
+                  sunset or contrast
+
+Info page with examples: docs/info/multichoice.rst
+Browser files: _static/multichoice.js and _static/multichoice.css, added only to pages
+that use this directive.
+"""
+
 import hashlib
 from pathlib import Path
 from docutils import nodes
@@ -10,6 +35,11 @@ from docutils.statemachine import StringList
 # ─────────────────────────────────────
 # Nodes
 # ─────────────────────────────────────
+# white and light are this extension's own; the rest are the theme set shared
+# with cloze, flashcards, flashquiz, guessword and the other newer extensions.
+THEMES = ("white", "light", "dark", "auto", "ocean", "forest", "sunset", "contrast")
+
+
 class multichoice_node(nodes.General, nodes.Element):
     pass
 
@@ -22,6 +52,11 @@ class choice_label_node(nodes.General, nodes.Element):
 # ─────────────────────────────────────
 # HTML Visitors
 # ─────────────────────────────────────
+def skip_node(self, node):
+    """Leave this interactive block out of non-HTML builds (PDF, text)."""
+    raise nodes.SkipNode
+
+
 def visit_multichoice_html(self, node):
     shuffle_attr = str(node.get("shuffle", False)).lower()
     letters_attr = str(node.get("letters", False)).lower()
@@ -70,7 +105,7 @@ class multichoiceDirective(SphinxDirective):
         "no-shuffle": directives.flag,
         "no-letters": directives.flag,
         "torf": directives.flag,  # True or False flag option
-        "theme": lambda argument: directives.choice(argument, ("white", "light")),
+        "theme": lambda argument: directives.choice(argument, THEMES),
         "delimiter": directives.unchanged,
     }
 
@@ -85,7 +120,7 @@ class multichoiceDirective(SphinxDirective):
         node["letters"] = "no-letters" not in self.options
 
         chosen_theme = self.options.get("theme", "white").strip().lower()
-        if chosen_theme not in ["white", "light"]:
+        if chosen_theme not in THEMES:
             chosen_theme = "white"
         node["theme"] = chosen_theme
 
@@ -230,11 +265,30 @@ class multichoiceDirective(SphinxDirective):
 
         return [node]
 
+# ---------------------------------------------------------------- page assets
+# This extension's JavaScript and CSS are added only to pages that use it
+# (pages whose HTML contains one of these markers), so other pages stay light.
+_PAGE_MARKERS = ('multichoice-block',)
+_PAGE_ASSETS = (
+    ("js", "multichoice.js", dict()),
+    ("css", "multichoice.css", dict()),
+)
+
+
+def _add_page_assets(app, pagename, templatename, context, doctree):
+    body = context.get("body") or ""
+    if any(marker in body for marker in _PAGE_MARKERS):
+        for kind, filename, kwargs in _PAGE_ASSETS:
+            if kind == "js":
+                app.add_js_file(filename, **kwargs)
+            else:
+                app.add_css_file(filename, **kwargs)
+
 
 def setup(app):
-    app.add_node(multichoice_node, html=(visit_multichoice_html, depart_multichoice_html))
-    app.add_node(choice_container_node, html=(visit_choice_container_html, depart_choice_container_html))
-    app.add_node(choice_label_node, html=(visit_choice_label_html, depart_choice_label_html))
+    app.add_node(multichoice_node, html=(visit_multichoice_html, depart_multichoice_html), latex=(skip_node, None), text=(skip_node, None))
+    app.add_node(choice_container_node, html=(visit_choice_container_html, depart_choice_container_html), latex=(skip_node, None), text=(skip_node, None))
+    app.add_node(choice_label_node, html=(visit_choice_label_html, depart_choice_label_html), latex=(skip_node, None), text=(skip_node, None))
 
     app.add_directive("multichoice", multichoiceDirective)
 
@@ -242,8 +296,7 @@ def setup(app):
     if str(static_path) not in app.config.html_static_path:
         app.config.html_static_path.append(str(static_path))
 
-    app.add_js_file("multichoice.js")
-    app.add_css_file("multichoice.css")
+    app.connect("html-page-context", _add_page_assets)
 
     return {
         "version": "4.4",

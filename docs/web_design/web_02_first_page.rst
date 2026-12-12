@@ -168,6 +168,44 @@ Your body might start like this:
      <p>I love basketball and <em>drawing comics</em>.</p>
    </body>
 
+Try it here first
+~~~~~~~~~~~~~~~~~
+
+You can practise in the playground below before you open VS Code. Type in the
+**HTML** box and watch the **Preview** change. The ticks show which parts of the
+task you have done. Your code is saved in this browser, so you can come back to
+it later.
+
+.. codeplayground:: About me
+   :editor-height: 260
+
+   --- task ---
+   Change the heading to your name. Then add two ``<h2>`` headings, each with a
+   paragraph underneath. Make one word **bold** with ``<strong>`` and one word
+   *italic* with ``<em>``.
+
+   --- html ---
+   <h1>Your name here</h1>
+
+   <h2>About me</h2>
+   <p>Write a sentence about yourself.</p>
+
+   --- checks ---
+   changed: h1 | The <h1> heading shows your name
+   count: h2 2 | There are at least two <h2> headings
+   count: p 2 | There are at least two paragraphs
+   html: strong | One word is in <strong>
+   html: em | One word is in <em>
+
+   --- solution-html ---
+   <h1>Sam Nguyen</h1>
+
+   <h2>About me</h2>
+   <p>I'm in Year 10 and I live in <strong>Melbourne</strong>.</p>
+
+   <h2>My interests</h2>
+   <p>I love basketball and <em>drawing comics</em>.</p>
+
 ----
 
 Debugging: find the mistakes
@@ -194,6 +232,36 @@ When a page looks wrong, check for these common bugs:
 
    Paste your code into the `W3C Markup Validator <https://validator.w3.org/#validate_by_input>`_
    to find errors automatically.
+
+Bug hunt
+~~~~~~~~
+
+This page has **three bugs**. Use the table above to find and fix them. The
+ticks turn green as each bug is fixed.
+
+.. codeplayground:: Fix the three bugs
+   :editor-height: 200
+
+   --- html ---
+   <hl>My favourite foods</hl>
+
+   <h2>Breakfast
+   <p>I like toast with jam.</p>
+
+   <pp>Lunch is usually a wrap.</pp>
+
+   --- checks ---
+   html: h1 | Bug 1 fixed: the main heading is an <h1> (number one, not letter L)
+   none: h2 p | Bug 2 fixed: the <h2> is closed, so the paragraph is not part of the heading
+   count: p 2 | Bug 3 fixed: both paragraphs use a real <p> tag
+
+   --- solution-html ---
+   <h1>My favourite foods</h1>
+
+   <h2>Breakfast</h2>
+   <p>I like toast with jam.</p>
+
+   <p>Lunch is usually a wrap.</p>
 
 ----
 

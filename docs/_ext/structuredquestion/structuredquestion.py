@@ -1,3 +1,37 @@
+"""structuredquestion - Sphinx directives for exam-style structured questions.
+
+A question with optional stimulus material and marked sub-questions. Students
+type answers, reveal the model answers and marking guidance, and mark
+themselves; the total score is kept.
+
+    .. structuredquestion:: Question Title
+        :total-marks: 8
+        :category: Subject Area
+
+        .. stimulus::
+            Optional context, scenario, or stimulus material for the question.
+
+        .. subquestion:: Sub-question Title
+            :marks: 2
+
+            Sub-question prompt goes here.
+
+            .. model-answer::
+                Model answer content goes here.
+
+            .. marking-guidance::
+                Marking guidance goes here.
+
+Directives and options:
+    structuredquestion  :total-marks: (number), :category: (badge text)
+    stimulus            the context or scenario
+    subquestion         :marks: (number)
+
+Info page with examples: docs/info/structuredquestion.rst
+Browser files: _static/structuredquestion.js and _static/structuredquestion.css, added only to pages
+that use this directive.
+"""
+
 import html
 from pathlib import Path
 
@@ -113,6 +147,11 @@ class MarkingGuidanceDirective(SphinxDirective):
 # ============================================================
 # HTML Render Functions
 # ============================================================
+
+
+def skip_node(self, node):
+    """Leave this interactive block out of non-HTML builds (PDF, text)."""
+    raise nodes.SkipNode
 
 
 def visit_sq_node(self, node):
@@ -254,13 +293,32 @@ def depart_marking_guidance_node(self, node):
 # Extension Setup
 # ============================================================
 
+# ---------------------------------------------------------------- page assets
+# This extension's JavaScript and CSS are added only to pages that use it
+# (pages whose HTML contains one of these markers), so other pages stay light.
+_PAGE_MARKERS = ('sq-container',)
+_PAGE_ASSETS = (
+    ("css", "structuredquestion.css", dict()),
+    ("js", "structuredquestion.js", dict()),
+)
+
+
+def _add_page_assets(app, pagename, templatename, context, doctree):
+    body = context.get("body") or ""
+    if any(marker in body for marker in _PAGE_MARKERS):
+        for kind, filename, kwargs in _PAGE_ASSETS:
+            if kind == "js":
+                app.add_js_file(filename, **kwargs)
+            else:
+                app.add_css_file(filename, **kwargs)
+
 
 def setup(app):
-    app.add_node(StructuredQuestionNode, html=(visit_sq_node, depart_sq_node))
-    app.add_node(StimulusNode, html=(visit_stimulus_node, depart_stimulus_node))
-    app.add_node(SubQuestionNode, html=(visit_subquestion_node, depart_subquestion_node))
-    app.add_node(ModelAnswerNode, html=(visit_model_answer_node, depart_model_answer_node))
-    app.add_node(MarkingGuidanceNode, html=(visit_marking_guidance_node, depart_marking_guidance_node))
+    app.add_node(StructuredQuestionNode, html=(visit_sq_node, depart_sq_node), latex=(skip_node, None), text=(skip_node, None))
+    app.add_node(StimulusNode, html=(visit_stimulus_node, depart_stimulus_node), latex=(skip_node, None), text=(skip_node, None))
+    app.add_node(SubQuestionNode, html=(visit_subquestion_node, depart_subquestion_node), latex=(skip_node, None), text=(skip_node, None))
+    app.add_node(ModelAnswerNode, html=(visit_model_answer_node, depart_model_answer_node), latex=(skip_node, None), text=(skip_node, None))
+    app.add_node(MarkingGuidanceNode, html=(visit_marking_guidance_node, depart_marking_guidance_node), latex=(skip_node, None), text=(skip_node, None))
 
     static_path = Path(__file__).parent / "_static"
     if str(static_path) not in app.config.html_static_path:
@@ -272,8 +330,7 @@ def setup(app):
     app.add_directive("model-answer", ModelAnswerDirective)
     app.add_directive("marking-guidance", MarkingGuidanceDirective)
 
-    app.add_css_file("structuredquestion.css")
-    app.add_js_file("structuredquestion.js")
+    app.connect("html-page-context", _add_page_assets)
 
     return {
         "version": "1.2",

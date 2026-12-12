@@ -54,6 +54,12 @@ extensions = [
     "structuredquestion.structuredquestion",
     "textselect.textselect",
     "wordsearch.wordsearch",
+    # added for the Year 10 course: live coding, saved checklists,
+    # colour contrast and animation timing
+    "codeplayground.codeplayground",
+    "checklist.checklist",
+    "contrastchecker.contrastchecker",
+    "framelab.framelab",
 ]
 
 
