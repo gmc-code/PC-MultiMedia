@@ -9,6 +9,27 @@ The box model
    * Control width and centre content on the page
    * Tell block elements and inline elements apart
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Everything is a box`_ and `Box sizing`_.
+      #. Do `Tutorial: profile cards`_.
+      #. Get every tick in `Practise in the playground`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Centre your page with a container (`Centring a page`_).
+      * Add a shadow to your cards with ``box-shadow``.
+      * Explain the difference between block and inline elements, with an example of each.
+
 ----
 
 Everything is a box

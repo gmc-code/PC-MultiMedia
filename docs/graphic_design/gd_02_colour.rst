@@ -9,6 +9,26 @@ Colour
    * Read and use hex colour codes
    * Choose colours that suit a purpose and audience
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `The colour wheel`_, `Colour schemes`_ and `Hex codes`_.
+      #. Check one text and background pair in `Can people read it? Colour contrast`_.
+      #. Do `Activity: build a brand palette`_ with hex codes.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Check **every** text and background pair in your palette, and change any colour that fails 4.5 : 1.
+      * Do `Activity: make a mood board`_. A mood board lifts your assessment planning to the top level of the rubric.
+
 ----
 
 The colour wheel
@@ -187,7 +207,7 @@ Can people read it? Colour contrast
 -----------------------------------
 
 A beautiful palette is no use if people cannot read the words. **Contrast** is
-how different the text colour is from the background colour, measured as a
+how different the text colour is from the background. We measure it as a
 **contrast ratio**:
 
 * **1 : 1** means no difference at all (white on white).
@@ -235,6 +255,43 @@ Activity: build a brand palette
 #. Use the contrast checker above to find **one pair** from your palette that is
    safe for text (at least 4.5 : 1). Write down the ratio.
 #. Explain in two sentences why your palette suits the brand and its audience.
+
+----
+
+Mood boards
+-----------
+
+A **mood board** is a page of pictures, colours, fonts and textures that shows
+the **feel** you want, before you design anything. Designers use one to agree on
+a look with the client. It also keeps every post in a set looking like it
+belongs together.
+
+A good mood board has:
+
+* 4 to 6 pictures that show the feel (they are for ideas, not the final design)
+* your colour palette as swatches, with hex codes
+* one or two fonts, with their names
+* three words that describe the feel, such as "calm, natural, fresh"
+* a note of who it is for (the audience)
+
+.. tip::
+
+   Make it in Photoshop (drop pictures onto a 1920 × 1080 canvas), in Canva or
+   on paper. The pictures are only for planning, but still write down where
+   each one came from. You may want to use one later.
+
+Activity: make a mood board
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Make a mood board for the brand palette you built above.
+
+#. Choose **three words** for the feel you want.
+#. Collect **4 to 6 pictures** that match those words.
+#. Add your **palette swatches** with their hex codes.
+#. Add **one or two fonts**, with their names.
+#. Write two sentences: who is the brand for, and how does your board suit them?
+   Use at least one design word, for example "The **warm** orange and yellow
+   feel friendly, which suits families with young children."
 
 ----
 

@@ -9,6 +9,26 @@ Your first web page
    * Use headings and paragraphs
    * Find and fix simple mistakes in HTML
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Tags and elements`_ and `The basic page structure`_.
+      #. Build the page in `Tutorial: build "About me"`_.
+      #. Fix all three bugs in `Bug hunt`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Add three tags from `More text tags`_ to your page.
+      * Paste your code into the W3C validator and fix every error it finds.
+
 ----
 
 Tags and elements

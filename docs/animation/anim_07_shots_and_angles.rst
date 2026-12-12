@@ -9,6 +9,26 @@ Shots, angles and framing for your GIF
    * Frame a picture so the audience looks in the right place
    * Label a storyboard with shot sizes, angles and timing
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Shot sizes`_ and `Camera angles`_.
+      #. Read `Labelling a storyboard`_. Label your own storyboard in the same way.
+      #. Do `Activity: shot spotting`_ for four shots.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do `Try it: a pan and a zoom`_ in Photoshop.
+      * Plan one **zoom in** and one **fade** for your assessment GIF, and say why each suits the mood.
+
 ----
 
 Thinking like a camera
@@ -117,8 +137,11 @@ using **Tween** (see :doc:`anim_05_tweening_banner`).
        move it left or right, then tween.
    * - **Zoom in**
      - The view moves closer, from a long shot to a close-up
-     - In the last keyframe use **Edit > Free Transform** to scale the layers
-       up (hold **Shift** to keep the proportions), then tween.
+     - Duplicate the layer a few times and make each copy a little bigger with
+       **Edit > Free Transform**. Show one size per frame, smallest first.
+       (Scaling changes a layer in **every** frame, so each size needs its own
+       layer, just like the three ball shapes in
+       :doc:`anim_04_bouncing_ball`.)
    * - **Tracking**
      - The camera follows a moving character
      - Keep the character still in the centre and move the background the
@@ -137,6 +160,46 @@ using **Tween** (see :doc:`anim_05_tweening_banner`).
 
    Fades and dissolves feel slow and gentle. Cuts feel quick and energetic. Pick
    the transition that suits the mood of your brief.
+
+Try it: a pan and a zoom
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+Practise both moves before you plan your assessment GIF.
+
+**A pan (about 2 seconds)**
+
+#. Make a new document, 1080 × 1080 pixels.
+#. Place a **wide** picture, such as a beach or a city skyline. If Photoshop
+   shrinks it to fit, use **Edit > Free Transform** and drag a corner until the
+   picture is as tall as the canvas. It should hang off the right edge. Press
+   **Enter**.
+#. Use the **Move tool** to line up the picture's left edge with the left edge
+   of the canvas.
+#. Open the Timeline and click **Create Frame Animation**.
+#. Click **Duplicate selected frame**. In frame 2, drag the picture **left**
+   until its right edge lines up with the canvas's right edge. Hold **Shift** as
+   you drag to keep it level.
+#. Click **frame 1**, then **Tween**: Frames to Add **18**, Layers **All
+   Layers**, tick **Position**. You now have 20 frames.
+#. Select all the frames, set the delay to **0.1** and press **Play**. The view
+   slides across the scene in 2 seconds.
+
+**A zoom (a quick zoom in)**
+
+Free Transform changes a layer in **every** frame, and Tween cannot change size.
+So a zoom needs one layer for each size, like the three ball shapes in
+:doc:`anim_04_bouncing_ball`.
+
+#. Duplicate the picture layer three times (**Ctrl + J**).
+#. Make each copy bigger than the last with **Edit > Free Transform**: about
+   120%, 140% and 160%. Keep the subject in the middle of the canvas.
+#. Make four frames. In each frame show **one** layer, from smallest to biggest.
+#. Set each delay to **0.1** and press **Play**.
+
+.. tip::
+
+   A zoom made like this moves in small jumps. That is fine for a quick, punchy
+   zoom. For a gentle zoom, add more sizes (for example 110%, 120%, 130% ...).
 
 ----
 

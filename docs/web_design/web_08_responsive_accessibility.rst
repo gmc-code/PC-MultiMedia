@@ -9,6 +9,28 @@ Responsive design and accessibility
    * Make images flexible
    * Check a page for accessibility problems
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `The three things you need`_.
+      #. Get every tick in `Practise in the playground`_.
+      #. Do `Tutorial: make your layout responsive`_, and check it at 375 px.
+      #. Go through the `Accessibility checklist`_ for your page.
+      #. Write and run five tests (`Writing a testing table`_).
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Check every colour pair on your site in `Check your colour contrast`_.
+      * Try to use your whole site with only the keyboard (Tab and Enter). Fix anything you cannot reach.
+
 ----
 
 Responsive design
@@ -237,6 +259,51 @@ Tutorial: make your layout responsive
    1280 px (a laptop).
 #. Run the accessibility checklist above. Fix at least **two** problems.
 #. Check your colours in the contrast checker above and record the ratios.
+
+----
+
+Writing a testing table
+-----------------------
+
+Testing means checking that your site works, **writing down the results** and
+fixing the problems. "I looked at it and it was fine" is not a test. Every test
+has four parts:
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 30 20 20
+
+   * - Test (what you do)
+     - Expected result
+     - Actual result
+     - Fixed?
+   * - View the page at 375 px in the device toolbar
+     - No sideways scrolling; text is readable
+     - The table was too wide
+     - Yes: added ``max-width: 100%``
+   * - Press **Tab** through the page
+     - Every link and button can be reached and shows a focus outline
+     - All reachable
+     - Not needed
+   * - Check the heading colour with the contrast checker
+     - At least 4.5 : 1
+     - 3.2 : 1
+     - Yes: darker blue, now 7.1 : 1
+
+A good test is **specific**: someone else could do exactly the same test and
+get the same answer. "Check the colours" is too vague. "Check the heading colour
+on the background with the contrast checker" is specific.
+
+**User testing.** Ask a classmate to do a task on your site, such as "Find the
+page about animation". Do not help them. Write down how long it took and where
+they got stuck.
+
+.. admonition:: Activity: test your fact page
+
+   Copy the table and write **five** tests for your fact page. Include the 375 px
+   view, the keyboard (**Tab**), the contrast of one text colour, every link,
+   and every image. Run each test, record the actual result and fix anything
+   that fails.
 
 ----
 

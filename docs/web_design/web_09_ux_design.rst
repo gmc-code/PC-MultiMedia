@@ -9,6 +9,26 @@ UX and UI design: planning a website
    * Draw a site map and wireframes
    * Compare and evaluate different design ideas
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `UX and UI`_ and `Design criteria`_.
+      #. Do `Activity: evaluate a real website`_.
+      #. Draw a `Site map`_ and one wireframe for your portfolio (`Wireframes`_).
+      #. Start your `Style guide`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Draw **two** different home page wireframes, and compare them (`Generating and comparing ideas`_).
+
 ----
 
 UX and UI
@@ -107,6 +127,61 @@ Wireframe rules
 
 You can draw wireframes on paper, or use a free tool such as **Figma**,
 **Canva** or **Whimsical** if your school allows it.
+
+----
+
+Style guide
+-----------
+
+A **style guide** lists the colours, fonts and styles a website uses, so every
+page looks like it belongs to the same site. It is part of your design folio for
+:doc:`web_11_portfolio_assessment`. When you build the site, the style guide
+turns straight into CSS (see **Colour variables** in :doc:`web_05_css_basics`).
+
+Here is an example for a portfolio site.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 22 33 45
+
+   * - Part
+     - Choice
+     - Notes
+   * - Text colour
+     - Navy ``#1d3557``
+     - 11.56 : 1 on the background. Passes.
+   * - Background
+     - Off-white ``#f1faee``
+     - Softer than pure white
+   * - Button
+     - White text on red ``#c1121f``
+     - 6.22 : 1. Passes. Rounded corners (30 px).
+   * - Links
+     - Blue ``#457b9d``, underlined
+     - 4.59 : 1 on white. Passes. Use on white boxes only.
+   * - Headings font
+     - Poppins, bold
+     - A friendly sans serif from Google Fonts
+   * - Body font
+     - Open Sans, 18 px
+     - Easy to read on a phone
+   * - Images
+     - Rounded corners (8 px)
+     - Every image has alt text
+   * - Spacing
+     - 16 px between items, 32 px between sections
+     - Same on every page
+
+.. admonition:: Activity: start your style guide
+
+   For your portfolio, choose and write down:
+
+   #. **Three to five colours**, each with its job (text, background, button,
+      links) and its hex code. Check each text colour against its background
+      with the contrast checker in :doc:`web_08_responsive_accessibility`.
+   #. **Two fonts**: one for headings and one for body text, with a size.
+   #. **A button style**: colours, corners and what happens on hover.
+   #. **One rule each** for images and spacing.
 
 ----
 

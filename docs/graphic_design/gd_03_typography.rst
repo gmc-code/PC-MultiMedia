@@ -8,6 +8,26 @@ Typography
    * Use spacing words: kerning, tracking and leading
    * Pair fonts and use hierarchy to make text easy to read
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Font groups`_ and `Rules for readable text`_.
+      #. Read `Know your audience`_ and do `Activity: describe your audience`_.
+      #. Do `Activity: fix the font chaos`_ in the layout lab.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do `Activity: font pairing`_, and explain why your pair works for its audience.
+      * Look at three posts made for different audiences, such as young children, teenagers and adults. Name the font group each one uses, and say why it suits that audience.
+
 ----
 
 Fonts and typefaces
@@ -105,6 +125,59 @@ Rules for readable text
    fonts that come with your computer or that have an open licence, such as
    `Google Fonts <https://fonts.google.com>`_ or Adobe Fonts through your school
    account.
+
+----
+
+Know your audience
+------------------
+
+Every design choice should suit the **audience**: the people the design is for.
+Before you choose fonts, colours or pictures, describe the audience in detail.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 60
+
+   * - Question
+     - Example: a skate park opening
+   * - Who are they?
+     - Teenagers aged 12 to 17 who skate or ride scooters
+   * - What do they like?
+     - Street style, bold colours, short videos
+   * - Where will they see it?
+     - Instagram and TikTok, on a phone
+   * - What do they need to know?
+     - The date, the place, and that it is free
+   * - What should they do next?
+     - Come on Saturday and bring a friend
+
+Then link each design choice to the audience with **because**:
+
+   "I used a bold display font for the heading **because** teenagers scroll
+   quickly, and a big, chunky heading makes them stop."
+
+.. classifying::
+   :delimiter: =>
+   :instructions: Which audience does each design suit best?
+
+   A round, playful font with bright red, yellow and blue => Young children
+   Cartoon animals and big friendly letters => Young children
+   A bold display font over a street-style skate photo => Teenagers
+   Short, punchy words and a graffiti-style heading => Teenagers
+   A clean sans serif font in navy and grey, with a chart and a logo => Business people
+   A plain layout with the company logo and a website link => Business people
+   Large, plain text with strong contrast and lots of space => Older people
+   Calm colours and a phone number in large, clear text => Older people
+
+Activity: describe your audience
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Choose a client from :doc:`gd_07_social_media_assessment` (or any club or
+business you know).
+
+#. Answer the five questions in the table above for its audience.
+#. Choose a heading font and a body font for its posts.
+#. Write **two** sentences that link a choice to the audience with "because".
 
 ----
 

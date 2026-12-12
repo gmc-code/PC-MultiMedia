@@ -11,6 +11,28 @@ Assessment: animated GIF
 
    **Hand in:** storyboard, ``.psd`` file, ``.gif`` file, reflection.
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Do all of these to pass.
+
+      #. Choose a brief and follow every rule in `Rules for all briefs`_.
+      #. Draw a storyboard with an opening, development and closure, and label the shot sizes, movement, text and timing.
+      #. Use layers and at least one tween so the movement is smooth, and make sure it loops.
+      #. Answer every question in `Reflection questions`_ using animation words.
+      #. Tick every box in the `Hand-in checklist`_.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      These lift your work towards the top of the rubric.
+
+      * Make **two** storyboard ideas and explain why you chose one.
+      * Use **two or more** principles of animation with skill, such as anticipation and slow in and slow out.
+      * In your reflection, judge your GIF against the brief and give specific improvements.
+
 ----
 
 Choose a design brief

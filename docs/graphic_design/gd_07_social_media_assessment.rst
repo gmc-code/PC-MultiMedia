@@ -12,6 +12,28 @@ Assessment: social media content
    **Hand in:** planning sheet, three finished posts (PNG or JPG), the PSD files,
    a mock-up showing the posts on a phone, and a written reflection.
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Do all of these to pass.
+
+      #. Choose a client and meet every item in `Requirements for all clients`_.
+      #. Describe your audience (age, interests, platform) and sketch three ideas.
+      #. Make three posts that clearly belong together, with one edited photo, using adjustment layers or masks.
+      #. Put the posts on a phone mock-up, show them to two people, and answer every question in `Reflection questions`_.
+      #. Tick every box in the `Hand-in checklist`_.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      These lift your work towards the top of the rubric.
+
+      * Make a mood board, and explain how it shaped your ideas.
+      * Use masks, layer styles and adjustments confidently, so the posts look professional.
+      * Judge your campaign against the brief, with specific evidence from your feedback.
+
 ----
 
 Choose a client

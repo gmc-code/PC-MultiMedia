@@ -30,6 +30,8 @@ New here? Start with :doc:`intro/Intro`.
     :caption: Help and support:
 
     course/glossary.rst
+    course/glossary_flashcards.rst
+    course/glossary_flashquiz.rst
     course/writing_evaluations.rst
 
 
@@ -49,3 +51,10 @@ New here? Start with :doc:`intro/Intro`.
     scenes/beach_scene.rst
     scenes/reef_scene.rst
     scenes/toyroom_scene.rst
+
+
+.. toctree::
+    :maxdepth: 1
+    :caption: Teacher notes:
+
+    teacher/teacher_index.rst

@@ -423,3 +423,67 @@ button.toggle-button .tb-icon {
     scroll-behavior: auto !important;
   }
 }
+
+/* Core and Extension paths at the top of each lesson. Side by side on wide
+   screens, stacked on phones. */
+.lesson-paths {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+@media (max-width: 768px) {
+    .lesson-paths {
+        grid-template-columns: 1fr;
+    }
+}
+.rst-content .lesson-paths .admonition {
+    margin-bottom: 0;
+}
+.rst-content .admonition.path-core {
+    background: #e8f5e9;
+}
+.rst-content .admonition.path-core .admonition-title {
+    background: #2e7d32;
+}
+.rst-content .admonition.path-extension {
+    background: #f3e5f5;
+}
+.rst-content .admonition.path-extension .admonition-title {
+    background: #6a1b9a;
+}
+.rst-content .admonition.path-core .admonition-title::before {
+    content: "\2713  ";
+}
+.rst-content .admonition.path-extension .admonition-title::before {
+    content: "\2605  ";
+}
+/* The theme's link blue is below 4.5 : 1 on the tinted boxes. */
+.rst-content .lesson-paths a {
+    color: #0b5394;
+}
+.rst-content .lesson-paths ul,
+.rst-content .lesson-paths ol {
+    margin-top: 0;
+}
+
+/* Phones: a table wider than the screen scrolls inside its own box, so the whole
+   page does not slide sideways. Smaller cell padding lets most tables fit. */
+@media (max-width: 768px) {
+    .wy-table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    .rst-content table.docutils td,
+    .rst-content table.docutils th {
+        padding: 6px 8px;
+    }
+    /* Long code words break onto the next line instead of pushing the page wider. */
+    .rst-content code.literal {
+        overflow-wrap: anywhere;
+    }
+    /* Sorting activities: the answer menu moves under the text when there is no room. */
+    .classifying-line {
+        flex-wrap: wrap;
+    }
+}

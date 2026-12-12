@@ -9,6 +9,26 @@ Telling a story in a GIF
    * Use **cause and effect**, **point of view** and **time** to make a GIF easy to follow
    * Choose colours, settings, props and text that send the right message
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Opening, development and closure`_ and `Cause and effect`_.
+      #. Put the story in order in `Put the story in order`_.
+      #. Fill in the table in `Activity: plan your story`_ for your assessment brief.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do `Activity: compare two story ideas`_. The top of the assessment rubric asks for two ideas and a reason for your choice.
+      * Use `Symbolic codes: colour, setting and props`_ to plan one colour or prop that hints at the message.
+
 ----
 
 Even a tiny animation tells a story
@@ -243,6 +263,77 @@ in this table in your planning document.
      -
    * - **Written codes:** what text appears, and for how long?
      -
+
+----
+
+Activity: compare two story ideas
+---------------------------------
+
+Your first idea is usually the most obvious one. Good designers make **two or
+more** ideas, compare them, then choose. The top level of the assessment rubric
+asks for two ideas and a clear reason for your choice.
+
+Here are two ideas for **Brief A: Local hero**, about a local beach.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 40 40
+
+   * - Part
+     - Idea 1: the surfer
+     - Idea 2: the turtle
+   * - Opening
+     - A surfer paddles out at sunrise.
+     - A baby turtle sits on the sand at night.
+   * - Development
+     - A big wave rises and the surfer stands up.
+     - It crawls to the sea as the sun comes up.
+   * - Closure
+     - The surfer rides to the shore. Text: the beach's name.
+     - It swims into the waves. Text: the beach's name and "Protect our
+       turtles".
+
+Now compare them with the same questions.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 52 24 24
+
+   * - Question
+     - Idea 1
+     - Idea 2
+   * - Does it include everything the brief must have?
+     - Yes
+     - Yes
+   * - Does it show what makes **this** place special?
+     - Not really: it could be any beach
+     - Yes: turtles nest here
+   * - Will the audience understand it in 2 to 8 seconds?
+     - Yes
+     - Yes
+   * - Does it use a principle of animation well?
+     - Slow in and slow out on the wave
+     - Slow in and slow out on the crawl; squash as it hits the water
+   * - Can I make it in the time I have?
+     - Yes
+     - Yes, if I keep the background simple
+
+.. admonition:: Model answer: which idea and why?
+   :class: dropdown
+
+   I chose idea 2, the turtle, because the brief asks for something that makes
+   our area special, and the turtles that nest on our beach do that. A surfer
+   could be at any beach in Australia. The turtle story also has a clear message
+   for people of all ages, and the crawl lets me use slow in and slow out.
+
+Your turn
+~~~~~~~~~
+
+#. Sketch **two** quick storyboards for your brief, four panels each. Make the
+   ideas really different, not the same story in new colours.
+#. Copy the comparison table and answer each question for both ideas.
+#. Write your reason. Start with: *I chose idea ... because ... It suits the
+   audience because ... I did not choose idea ... because ...*
 
 ----
 

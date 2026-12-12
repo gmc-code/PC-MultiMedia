@@ -6,11 +6,34 @@ Assessment: website portfolio
 
    **Type:** Portfolio
 
-   **You will:** design, build, test and evaluate a website of at least four linked
-   pages that shows off the work you made in Multimedia this semester.
+   **You will:** design, build, test and evaluate a website. It must have at least
+   four linked pages and show off the work you made in Multimedia this semester.
 
    **Hand in:** design folio (criteria, site map, wireframes, style guide), the
    zipped website folder, a testing table and an evaluation.
+
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Do all of these to pass.
+
+      #. Meet every item in `Requirements`_.
+      #. Hand in testable design criteria, a site map, wireframes and a style guide.
+      #. Use one external stylesheet with flexbox and a working media query, and add one JavaScript feature that works.
+      #. Test your site at 375 px and with a classmate, and record the results in your testing table.
+      #. Answer every question in `Evaluation questions`_, and tick every box in the `Hand-in checklist`_.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      These lift your work towards the top of the rubric.
+
+      * Compare two design ideas, and give clear reasons for your choice.
+      * Write clean, commented code that passes the W3C validator.
+      * Add two or more JavaScript features, each in its own function.
+      * Judge your site against every criterion, with evidence from testing.
 
 ----
 
@@ -71,9 +94,9 @@ Stage 1: Investigate and define
 
 #. Look at **three** designer portfolio websites. For each, note one UX strength,
    one UI strength and one weakness.
-#. Write at least **five design criteria** that are specific and testable (see
-   :doc:`web_09_ux_design`). Include at least one each for usability, appearance,
-   responsiveness and accessibility.
+#. Write at least **five design criteria**. Each one must be specific and
+   testable (see :doc:`web_09_ux_design`). Include at least one for each of:
+   usability, appearance, responsiveness and accessibility.
 
 Stage 2: Design
 ---------------

@@ -9,6 +9,26 @@ Tutorial: fixing photos
    * Select a subject and remove its background with a **layer mask**
    * Explain the difference between destructive and non-destructive editing
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Destructive and non-destructive editing`_.
+      #. Do `Part 1: Crop and straighten`_ and `Part 2: Adjustment layers`_.
+      #. Do `Activity: before and after`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do `Part 3: Cut out a subject`_ with a layer mask, and put the subject on a new background.
+      * Do `Part 4: Remove small distractions`_ on a layer of its own.
+
 .. admonition:: You need
 
    Two or three photos **you have taken yourself** on a phone or camera: one

@@ -195,6 +195,37 @@ Example
 
    <p><small>&copy; 2026 Sam Nguyen. All rights reserved.</small></p>
 
+.. codeplayground:: Try it: text
+   :open: html
+   :height: 360
+
+   --- task ---
+   Change the content or add your own lines, and watch the preview change.
+
+   --- html ---
+   <h1>Water</h1>
+   <p>The chemical formula for water is H<sub>2</sub>O.</p>
+   <p>Water boils at 100 &deg;C at sea level. <mark>Remember this for the test!</mark></p>
+
+   <h2>A famous quote</h2>
+   <blockquote>
+     <p>Water is the driving force of all nature.</p>
+     <footer>Leonardo da Vinci</footer>
+   </blockquote>
+
+   <p>The <abbr title="Bureau of Meteorology">BoM</abbr> issues flood warnings.</p>
+   <p>In the film <cite>Finding Nemo</cite>, Dory says <q>Just keep swimming</q>.</p>
+
+   <p>To make a paragraph, type <code>&lt;p&gt;</code>.</p>
+
+   <pre>
+     *
+    ***
+   *****
+   </pre>
+
+   <p><small>&copy; 2026 Sam Nguyen. All rights reserved.</small></p>
+
 ----
 
 Semantic page layout
@@ -275,6 +306,56 @@ Example
      </footer>
    </body>
 
+.. codeplayground:: Try it: semantic page layout
+   :open: html
+   :height: 360
+
+   --- task ---
+   Change the content or add your own lines, and watch the preview change.
+
+   --- html ---
+   <body>
+     <header>
+       <img src="images/logo.svg" alt="Sam Nguyen Design logo" width="60">
+       <nav>
+         <ul>
+           <li><a href="index.html">Home</a></li>
+           <li><a href="projects.html">Projects</a></li>
+           <li><a href="contact.html">Contact</a></li>
+         </ul>
+       </nav>
+     </header>
+
+     <main>
+       <section>
+         <h1>My projects</h1>
+
+         <article>
+           <h2>Bouncing ball animation</h2>
+           <figure>
+             <img src="images/work1.svg" alt="A red ball squashing as it hits the floor">
+             <figcaption>Made in Photoshop with 12 frames.</figcaption>
+           </figure>
+           <p>I used squash and stretch to make the ball feel bouncy.</p>
+         </article>
+       </section>
+
+       <aside>
+         <h2>Quick facts</h2>
+         <p>I have been animating for two years.</p>
+       </aside>
+
+       <details>
+         <summary>How long did this take?</summary>
+         <p>About three lessons, including the planning.</p>
+       </details>
+     </main>
+
+     <footer>
+       <p>&copy; 2026 Sam Nguyen</p>
+     </footer>
+   </body>
+
 ----
 
 Lists
@@ -307,6 +388,40 @@ Example
 
 .. code-block:: html
 
+   <h2>Top 3 animation films</h2>
+   <ol reversed>
+     <li>Toy Story</li>
+     <li>Spirited Away</li>
+     <li>Coraline</li>
+   </ol>
+
+   <h2>Packing list</h2>
+   <ul>
+     <li>Laptop
+       <ul>
+         <li>Charger</li>
+         <li>Mouse</li>
+       </ul>
+     </li>
+     <li>Sketchbook</li>
+   </ul>
+
+   <h2>Glossary</h2>
+   <dl>
+     <dt>Frame</dt>
+     <dd>One still picture in an animation.</dd>
+     <dt>Tween</dt>
+     <dd>The in-between frames that make movement smooth.</dd>
+   </dl>
+
+.. codeplayground:: Try it: lists
+   :open: html
+   :height: 360
+
+   --- task ---
+   Change the content or add your own lines, and watch the preview change.
+
+   --- html ---
    <h2>Top 3 animation films</h2>
    <ol reversed>
      <li>Toy Story</li>
@@ -383,6 +498,27 @@ Example
    <!-- A clickable picture: put the img inside the a -->
    <a href="gallery.html">
      <img src="images/thumb.jpg" alt="Open the gallery of my GIF animations">
+   </a>
+
+.. codeplayground:: Try it: links
+   :open: html
+   :height: 360
+
+   --- task ---
+   Change the content or add your own lines, and watch the preview change.
+
+   --- html ---
+   <nav>
+     <a href="#top">Back to top</a> |
+     <a href="gallery.html">Gallery</a> |
+     <a href="https://www.nfsa.gov.au" target="_blank">National Film and Sound Archive</a>
+   </nav>
+
+   <p>Download my <a href="files/storyboard.pdf" download>storyboard (PDF, 2 MB)</a>.</p>
+
+   <!-- A clickable picture: put the img inside the a -->
+   <a href="gallery.html">
+     <img src="images/work1.svg" alt="Open the gallery of my GIF animations">
    </a>
 
 ----
@@ -508,6 +644,43 @@ Example
      </tfoot>
    </table>
 
+.. codeplayground:: Try it: tables
+   :open: html
+   :height: 360
+
+   --- task ---
+   Change the content or add your own lines, and watch the preview change.
+
+   --- html ---
+   <table>
+     <caption>Project marks</caption>
+     <thead>
+       <tr>
+         <th scope="col">Project</th>
+         <th scope="col">Term 1</th>
+         <th scope="col">Term 2</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr>
+         <th scope="row">Animation</th>
+         <td>18</td>
+         <td>19</td>
+       </tr>
+       <tr>
+         <th scope="row">Poster</th>
+         <td colspan="2">Not yet marked</td>
+       </tr>
+     </tbody>
+     <tfoot>
+       <tr>
+         <th scope="row">Total</th>
+         <td>18</td>
+         <td>19</td>
+       </tr>
+     </tfoot>
+   </table>
+
 ----
 
 Forms
@@ -553,6 +726,50 @@ Example
 
 .. code-block:: html
 
+   <form>
+     <label for="name">Name</label>
+     <input type="text" id="name" name="name" required>
+
+     <label for="email">Email</label>
+     <input type="email" id="email" name="email" placeholder="sam@example.com">
+
+     <label for="year">Year level</label>
+     <select id="year" name="year">
+       <option>Year 9</option>
+       <option selected>Year 10</option>
+       <option>Year 11</option>
+     </select>
+
+     <fieldset>
+       <legend>Favourite unit</legend>
+       <input type="radio" id="anim" name="unit" value="animation">
+       <label for="anim">Animation</label>
+       <input type="radio" id="gd" name="unit" value="design">
+       <label for="gd">Graphic design</label>
+       <input type="radio" id="web" name="unit" value="web">
+       <label for="web">Web design</label>
+     </fieldset>
+
+     <label for="rating">Rate this course (1 to 10)</label>
+     <input type="range" id="rating" name="rating" min="1" max="10">
+
+     <input type="checkbox" id="news" name="news">
+     <label for="news">Send me the newsletter</label>
+
+     <label for="msg">Message</label>
+     <textarea id="msg" name="msg" rows="4"></textarea>
+
+     <button type="submit">Send</button>
+   </form>
+
+.. codeplayground:: Try it: forms
+   :open: html
+   :height: 360
+
+   --- task ---
+   Change the content or add your own lines, and watch the preview change.
+
+   --- html ---
    <form>
      <label for="name">Name</label>
      <input type="text" id="name" name="name" required>

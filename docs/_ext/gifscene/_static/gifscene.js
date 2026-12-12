@@ -83,6 +83,13 @@
     medium: { pieces: 1, speed: 1 },
     heavy: { pieces: 2.2, speed: 1.5 }
   };
+
+  // Wind levels: how many pieces, how fast, streak thickness (px) and whether sand blows.
+  var WIND = {
+    light: { pieces: 10, speed: 0.4, thick: 2, thickRange: 1, sand: false },
+    medium: { pieces: 26, speed: 0.7, thick: 2.5, thickRange: 2, sand: true },
+    heavy: { pieces: 88, speed: 1.5, thick: 3, thickRange: 3, sand: true }
+  };
   // choices in the effect button's panel
   var EFFECT_CHOICES = [
     { level: "off", label: "Off" },
@@ -722,17 +729,21 @@
     var count = Math.round(40 * level.pieces);
     var i, piece, time;
     if (effect === "wind") {
+      // Wind has its own settings: Light is a gentle breeze (a few thin, slow lines and no
+      // sand), Medium is in between, Heavy is a strong gust with sand.
+      var wind = WIND[this.intensity] || WIND.medium;
+      count = wind.pieces;
       for (i = 0; i < count; i++) {
-        var sand = i % 3 === 0;
+        var sand = wind.sand && i % 3 === 0;
         piece = el("span", "gs-piece gs-fx-wind " + (sand ? "gs-wind-sand" : "gs-wind-streak"));
-        // Big enough to see on a bright scene: grains 5-9 px, streaks 3-6 px thick.
-        var len = sand ? 5 + Math.random() * 4 : (80 + Math.random() * 160) * (0.8 + 0.2 * level.speed);
-        time = (sand ? 2.5 + Math.random() * 3 : 1.4 + Math.random() * 1.8) / level.speed;
+        // Grains are 5-9 px. Streaks are thin on Light and thicker as the wind gets stronger.
+        var len = sand ? 5 + Math.random() * 4 : (80 + Math.random() * 160) * (0.8 + 0.2 * wind.speed);
+        time = (sand ? 2.5 + Math.random() * 3 : 1.4 + Math.random() * 1.8) / wind.speed;
         piece.style.top = 4 + Math.random() * 92 + "%";
         piece.style.width = len + "px";
-        piece.style.height = (sand ? len : 3 + Math.random() * 3) + "px";
+        piece.style.height = (sand ? len : wind.thick + Math.random() * wind.thickRange) + "px";
         setTiming(piece, time);
-        piece.style.setProperty("--gs-lift", (Math.random() * 40 - 20) * level.speed + "px");
+        piece.style.setProperty("--gs-lift", (Math.random() * 40 - 20) * wind.speed + "px");
         piece.style.setProperty("--gs-o", (sand ? 0.85 : 0.75) + Math.random() * 0.15);
         this.effectLayer.appendChild(piece);
       }

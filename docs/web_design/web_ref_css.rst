@@ -290,6 +290,45 @@ Change one line to re-colour the whole site.
      background-color: var(--accent);
    }
 
+.. codeplayground:: Try it: colour variables
+   :open: css
+   :height: 260
+
+   --- task ---
+   Change --brand to another hex code. Every heading changes at once.
+
+   --- html ---
+   <h1>Riverbend Garden</h1>
+   <p>Spring Planting Day is on Saturday. Everyone is welcome.</p>
+   <a class="button" href="#">Find out more</a>
+
+   --- css ---
+   :root {
+     --brand: #2e7d32;
+     --accent: #f9c80e;
+     --text: #222222;
+     --background: #fffdf7;
+   }
+
+   body {
+     font-family: Arial, sans-serif;
+     color: var(--text);
+     background-color: var(--background);
+   }
+
+   h1, h2 {
+     color: var(--brand);
+   }
+
+   .button {
+     display: inline-block;
+     padding: 10px 20px;
+     color: var(--text);
+     text-decoration: none;
+     border-radius: 20px;
+     background-color: var(--accent);
+   }
+
 ----
 
 Units
@@ -391,6 +430,37 @@ Example: a heading style
      text-shadow: 3px 3px 0 #2e7d32;
    }
 
+.. codeplayground:: Try it: a heading style
+   :open: css
+   :height: 280
+
+   --- task ---
+   Change one number or colour at a time and watch the preview change.
+
+   --- html ---
+   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito&display=swap" rel="stylesheet">
+
+   <h1>Summer Fest</h1>
+   <p>Three days of music, food and art by the beach. Bring a hat, a water bottle
+   and a friend.</p>
+
+   --- css ---
+   body {
+     font-family: "Nunito", Arial, sans-serif;
+     font-size: 1.1rem;
+     line-height: 1.6;
+     color: #222;
+   }
+
+   h1 {
+     font-family: "Bebas Neue", Impact, sans-serif;
+     font-size: 4rem;
+     letter-spacing: 3px;
+     text-align: center;
+     color: #ffffff;
+     text-shadow: 3px 3px 0 #2e7d32;
+   }
+
 ----
 
 Backgrounds
@@ -436,6 +506,38 @@ Example: a hero banner
      background-image:
        linear-gradient(rgb(0 0 0 / 50%), rgb(0 0 0 / 50%)),
        url("images/beach.jpg");
+     background-size: cover;
+     background-position: center;
+     color: white;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+   }
+
+.. codeplayground:: Try it: a hero banner
+   :open: css
+   :height: 300
+
+   --- task ---
+   Change 50% to 20% in both places. Is the white text still easy to read?
+
+   --- html ---
+   <section class="hero">
+     <h1>Welcome to the beach</h1>
+   </section>
+
+   --- css ---
+   body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+   }
+
+   .hero {
+     height: 60vh;
+     /* a dark see-through layer on top of the photo so white text is readable */
+     background-image:
+       linear-gradient(rgb(0 0 0 / 50%), rgb(0 0 0 / 50%)),
+       url("images/photo.svg");
      background-size: cover;
      background-position: center;
      color: white;
@@ -534,6 +636,50 @@ Example: a card
      object-fit: cover;      /* crop the photo to fill the circle */
    }
 
+.. codeplayground:: Try it: a card
+   :open: css
+   :height: 520
+
+   --- task ---
+   Change one number or colour at a time and watch the preview change.
+
+   --- html ---
+   <div class="card">
+     <img src="images/photo.svg" alt="A beach at sunset">
+     <h2>My best photo</h2>
+     <p>I took this at Bells Beach in the summer holidays.</p>
+   </div>
+
+   <img class="avatar" src="images/profile.svg" alt="Sam smiling">
+
+   --- css ---
+   body {
+     font-family: Arial, sans-serif;
+     background-color: #f4f4f4;
+   }
+
+   .card {
+     width: 280px;
+     padding: 20px;
+     margin: 15px;
+     background-color: white;
+     border: 1px solid #ddd;
+     border-radius: 12px;
+     box-shadow: 0 4px 10px rgb(0 0 0 / 15%);
+   }
+
+   .card img {
+     width: 100%;
+     border-radius: 8px;
+   }
+
+   .avatar {
+     width: 120px;
+     height: 120px;
+     border-radius: 50%;     /* a circle */
+     object-fit: cover;      /* crop the photo to fill the circle */
+   }
+
 ----
 
 Display and position
@@ -586,6 +732,58 @@ Example: a sticky header and a badge
 
    .card {
      position: relative;      /* the badge is placed inside this card */
+   }
+
+   .badge {
+     position: absolute;
+     top: 10px;
+     right: 10px;
+     padding: 4px 10px;
+     background-color: #f9c80e;
+     border-radius: 20px;
+     font-size: 0.8rem;
+   }
+
+.. codeplayground:: Try it: a sticky header and a badge
+   :open: css
+   :height: 300
+
+   --- task ---
+   Change one number or colour at a time and watch the preview change.
+
+   --- html ---
+   <header>My portfolio</header>
+
+   <div class="card">
+     <span class="badge">New</span>
+     <h2>Bouncing ball GIF</h2>
+     <p>My first animation in Photoshop.</p>
+   </div>
+
+   <p>Scroll down inside this preview. The header stays at the top.</p>
+   <p>Line 1</p><p>Line 2</p><p>Line 3</p><p>Line 4</p><p>Line 5</p>
+   <p>Line 6</p><p>Line 7</p><p>Line 8</p><p>Line 9</p><p>Line 10</p>
+
+   --- css ---
+   body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+   }
+
+   header {
+     position: sticky;
+     top: 0;
+     z-index: 100;
+     padding: 15px;
+     color: white;
+     background-color: #1b5e20;
+   }
+
+   .card {
+     position: relative;      /* the badge is placed inside this card */
+     margin: 15px;
+     padding: 15px;
+     border: 1px solid #ddd;
    }
 
    .badge {
@@ -657,6 +855,49 @@ Example: header with logo left, menu right
      list-style: none;   /* removes the bullets */
    }
 
+.. codeplayground:: Try it: logo left, menu right
+   :open: css
+   :height: 200
+
+   --- task ---
+   Change space-between to center, then to flex-end. What moves?
+
+   --- html ---
+   <header>
+     <img src="images/logo.svg" alt="Sam's design logo" width="60">
+     <nav>
+       <ul>
+         <li><a href="#">Home</a></li>
+         <li><a href="#">Animation</a></li>
+         <li><a href="#">Design</a></li>
+       </ul>
+     </nav>
+   </header>
+
+   --- css ---
+   body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+   }
+
+   header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 10px 30px;
+     background-color: #1d3557;
+   }
+
+   nav ul {
+     display: flex;
+     gap: 25px;
+     list-style: none;   /* removes the bullets */
+   }
+
+   nav a {
+     color: white;
+   }
+
 Example: centre anything
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -667,6 +908,32 @@ Example: centre anything
      justify-content: center;   /* across */
      align-items: center;       /* down */
      height: 100vh;
+   }
+
+.. codeplayground:: Try it: centre anything
+   :open: css
+   :height: 240
+
+   --- task ---
+   Change one number or colour at a time and watch the preview change.
+
+   --- html ---
+   <div class="centre-box">
+     <p>I am in the middle.</p>
+   </div>
+
+   --- css ---
+   body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+   }
+
+   .centre-box {
+     display: flex;
+     justify-content: center;   /* across */
+     align-items: center;       /* down */
+     height: 100vh;
+     background-color: #e8f5e9;
    }
 
 ----
@@ -703,6 +970,45 @@ Example: a photo gallery
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: css
+
+   .gallery {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+     gap: 15px;
+   }
+
+   .gallery img {
+     width: 100%;
+     height: 200px;
+     object-fit: cover;
+     border-radius: 8px;
+   }
+
+   .gallery .wide {
+     grid-column: span 2;    /* a feature photo twice as wide */
+   }
+
+.. codeplayground:: Try it: a photo gallery
+   :open: css
+   :height: 520
+
+   --- task ---
+   Change 220px to 150px. More columns fit. Then remove the wide class from the first picture.
+
+   --- html ---
+   <div class="gallery">
+     <img class="wide" src="images/photo.svg" alt="A beach at sunset">
+     <img src="images/work1.svg" alt="Bouncing ball GIF">
+     <img src="images/work2.svg" alt="Riverbend garden post">
+     <img src="images/work3.svg" alt="Skate park banner">
+     <img src="images/pizza.svg" alt="A pizza with lots of toppings">
+     <img src="images/dog.svg" alt="Cartoon of a brown dog">
+   </div>
+
+   --- css ---
+   body {
+     font-family: Arial, sans-serif;
+   }
 
    .gallery {
      display: grid;
@@ -769,6 +1075,53 @@ Example: three columns on a laptop, one on a phone
      }
    }
 
+.. codeplayground:: Try it: three columns, then one
+   :open: css
+   :height: 360
+
+   --- task ---
+   The media queries use the width of the preview. Make your browser window narrower, or change 600px to 1200px, and watch the columns change.
+
+   --- html ---
+   <div class="cards">
+     <div class="card">One</div>
+     <div class="card">Two</div>
+     <div class="card">Three</div>
+     <div class="card">Four</div>
+     <div class="card">Five</div>
+     <div class="card">Six</div>
+   </div>
+
+   --- css ---
+   body {
+     font-family: Arial, sans-serif;
+   }
+
+   .card {
+     padding: 30px;
+     text-align: center;
+     background-color: #e3f2fd;
+     border-radius: 8px;
+   }
+
+   .cards {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 20px;
+   }
+
+   @media (max-width: 900px) {
+     .cards {
+       grid-template-columns: repeat(2, 1fr);
+     }
+   }
+
+   @media (max-width: 600px) {
+     .cards {
+       grid-template-columns: 1fr;
+     }
+   }
+
 ----
 
 Transitions, transforms and animation
@@ -809,6 +1162,39 @@ Example: a card that lifts on hover
      box-shadow: 0 12px 20px rgb(0 0 0 / 25%);
    }
 
+.. codeplayground:: Try it: a card that lifts on hover
+   :open: css
+   :height: 260
+
+   --- task ---
+   Change one number or colour at a time and watch the preview change.
+
+   --- html ---
+   <div class="card">
+     <h2>Hover over me</h2>
+     <p>I lift up and my shadow grows.</p>
+   </div>
+
+   --- css ---
+   body {
+     font-family: Arial, sans-serif;
+     padding: 30px;
+   }
+
+   .card {
+     width: 240px;
+     padding: 20px;
+     background-color: white;
+     border-radius: 12px;
+     box-shadow: 0 4px 10px rgb(0 0 0 / 15%);
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+   }
+
+   .card:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 12px 20px rgb(0 0 0 / 25%);
+   }
+
 Example: a button
 ~~~~~~~~~~~~~~~~~
 
@@ -832,13 +1218,81 @@ Example: a button
      background-color: #1b5e20;
    }
 
+.. codeplayground:: Try it: a button
+   :open: css
+   :height: 180
+
+   --- task ---
+   Change one number or colour at a time and watch the preview change.
+
+   --- html ---
+   <a class="button" href="#">Book now</a>
+
+   --- css ---
+   body {
+     font-family: Arial, sans-serif;
+     padding: 30px;
+   }
+
+   .button {
+     display: inline-block;
+     padding: 12px 28px;
+     background-color: #2e7d32;
+     color: white;
+     font-weight: bold;
+     text-decoration: none;
+     border: none;
+     border-radius: 30px;
+     cursor: pointer;
+     transition: background-color 0.2s;
+   }
+
+   .button:hover,
+   .button:focus {
+     background-color: #1b5e20;
+   }
+
 Example: a bouncing ball (keyframes)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Keyframes in CSS work just like key frames in your Photoshop animations: you
-set the start and end, and the browser does the in-between frames.
+Keyframes in CSS work like the key frames in your Photoshop animations. You set
+the start and the end, and the browser makes the frames in between.
 
 .. code-block:: css
+
+   .ball {
+     width: 60px;
+     height: 60px;
+     background-color: tomato;
+     border-radius: 50%;
+     animation: bounce 1s ease-in-out infinite alternate;
+   }
+
+   @keyframes bounce {
+     from { transform: translateY(0); }
+     to   { transform: translateY(-150px); }
+   }
+
+   /* Respect users who have turned off animation in their settings */
+   @media (prefers-reduced-motion: reduce) {
+     .ball { animation: none; }
+   }
+
+.. codeplayground:: Try it: a bouncing ball
+   :open: css
+   :height: 280
+
+   --- task ---
+   Change 1s to 0.4s, then change ease-in-out to linear. Which looks more like a real bounce? (If the ball does not move, your computer is set to reduce motion.)
+
+   --- html ---
+   <div class="ball"></div>
+
+   --- css ---
+   body {
+     padding-top: 170px;
+     padding-left: 40px;
+   }
 
    .ball {
      width: 60px;

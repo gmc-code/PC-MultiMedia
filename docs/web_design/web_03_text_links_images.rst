@@ -9,6 +9,26 @@ Links and images
    * Add images with useful alt text
    * Use relative file paths correctly
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Links`_, `File paths`_ and `Writing good alt text`_.
+      #. Do `Tutorial: a fact page with links and pictures`_.
+      #. Get every tick in `Practise in the playground`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Add a picture with a caption (`A picture with a caption`_).
+      * Resize a phone photo to 1200 pixels wide (`Image sizes for the web`_), and compare the two file sizes.
+
 ----
 
 Attributes

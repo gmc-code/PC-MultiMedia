@@ -8,6 +8,26 @@ The principles of animation
    * Spot the principles in animations you watch
    * Plan to use the principles in your own GIF
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `The 12 principles`_. Learn the ones marked ★ first.
+      #. Do `Try it: timing, spacing and squash`_ in the frame lab.
+      #. Fill in the table in `Activity: principle spotting`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * In the frame lab, make the ball look **heavy**, then **light**, by changing only the timing and spacing. Write one sentence on what you changed.
+      * Spot **all 12** principles in one cartoon, not just the starred ones.
+
 ----
 
 Where the principles come from

@@ -9,6 +9,26 @@ Tutorial: design a social media post
    * Line things up with guides and the align tools
    * Follow a client's brand guide
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Do `Sketch three ideas first`_, then `Plan the layout first`_ in the layout lab.
+      #. Follow Steps 1 to 10 and export the post.
+      #. Go through `Make it better: checklist`_ and fix anything that fails.
+      #. Do `Activity: test your post`_ with two people.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do the `Extension challenges`_: a Story version, a matching "one week to go" post, or an animated heading.
+
 ----
 
 Common social media sizes
@@ -72,6 +92,29 @@ Read the brand guide first. It says:
      - Headings: a bold rounded sans serif (such as **Nunito Black** or **Arial Rounded**). Body: a plain sans serif.
    * - Logo rules
      - Do not stretch, recolour or rotate the logo. Leave space around it.
+
+----
+
+Sketch three ideas first
+------------------------
+
+Designers sketch several ideas before they open Photoshop. **Thumbnail
+sketches** are small, rough and quick: two or three minutes each. Nobody marks
+the drawing. The point is to try different layouts fast.
+
+#. Draw three boxes about the size of a phone screen.
+#. In each box, sketch a **different** layout for the Riverbend post. Move the
+   picture, the heading and the details to new places each time.
+#. Number the hierarchy in each sketch: **1** for the first thing you see, **2**
+   for the next, then **3**.
+#. Circle your best idea. Write one sentence that says why, using a design
+   word.
+
+.. tip::
+
+   Make the ideas really different. "Picture at the top" and "picture filling
+   the background with the heading over it" are two ideas. The same layout in a
+   new colour is not.
 
 ----
 
@@ -243,6 +286,59 @@ Make it better: checklist
      - ☐
    * - Are things lined up?
      - ☐
+
+Get feedback
+------------
+
+After a while your eyes get used to your own design, so you stop seeing its
+problems. Someone from the audience will spot what you miss.
+
+Ask **open** questions that do not give away the answer.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 50 50
+
+   * - Ask this
+     - Not this
+   * - What is this post about?
+     - Do you like it?
+   * - What did you look at first?
+     - Is the heading big enough? (This tells them what to look for.)
+   * - What should you do after seeing it?
+     - Is it good?
+   * - What would you change?
+     - It's fine, isn't it?
+
+Write down what each person says, then decide what to change.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 45 35
+
+   * - Who
+     - What they said
+     - What I will change
+   * - Mia (Year 9)
+     - "I didn't see the date at first."
+     - Make the date bigger and bold.
+   * - Josh (Year 10)
+     - "It's about a garden day. I'd go."
+     - Nothing: the message is clear.
+
+Activity: test your post
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+#. Show your exported post on a phone to **two people**. Do not explain it
+   first.
+#. Ask the four questions in the "Ask this" column and record their answers in
+   a table.
+#. Make at least **one** improvement.
+#. Write one sentence about it, for example: "Two people did not notice the
+   date, so I made it bigger and bold, and now it is the second thing people
+   see."
+
+----
 
 Extension challenges
 --------------------

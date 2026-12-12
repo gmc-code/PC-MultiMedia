@@ -4,7 +4,7 @@ Graphic design revision
 
 Use this page to revise the whole unit.
 
-To check you are ready for the assessment, go to `Check every learning intention`_: a self-check, questions for every lesson, and exam-style questions with model answers.
+Ready for the assessment? Go to `Check every learning intention`_. It has a self-check, questions for every lesson and practice exam questions with model answers.
 
 Vocabulary flashcards
 ---------------------

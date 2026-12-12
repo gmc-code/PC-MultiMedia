@@ -10,6 +10,26 @@ Adding interactivity with JavaScript
    * Build a dark mode button and a clickable image gallery
    * Use the browser console to find and fix errors
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `The building blocks`_ and `Events`_.
+      #. Do `Tutorial 1: dark mode button`_.
+      #. Fix all three bugs in `Bug hunt`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do `Tutorial 2: a clickable gallery`_.
+      * Try the `Extension challenges`_: a back to top button, a time-of-day greeting, or a show/hide section.
+
 ----
 
 What JavaScript does

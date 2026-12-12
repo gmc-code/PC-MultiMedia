@@ -5,6 +5,10 @@ Glossary
 Key words for the course, explained in plain English. Use **Ctrl + F** to find a
 word on this page quickly.
 
+Study every word on this page with the :doc:`glossary_flashcards` (flip cards
+that remember what you know), or do a quick review with the
+:doc:`glossary_flashquiz` (one word at a time).
+
 .. tip::
 
    Using the right key words in your planning, reflections and evaluations shows

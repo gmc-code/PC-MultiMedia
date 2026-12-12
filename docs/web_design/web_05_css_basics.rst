@@ -9,6 +9,28 @@ CSS basics
    * Style text, colours and backgrounds
    * Use classes and ids to style particular elements
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `What CSS looks like`_ and `Linking a stylesheet`_.
+      #. Read `Classes and ids`_.
+      #. Do `Tutorial: style your fact page`_.
+      #. Get every tick in `Practise in the playground`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Add a font from **Google Fonts** (see the Google Fonts section below).
+      * Use `Hover and focus states`_ and `Colour variables`_ to make a button in your brand colours.
+      * Explain `The cascade`_ to a classmate, using Inspect to show a rule that lost.
+
 ----
 
 What CSS looks like

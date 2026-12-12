@@ -8,6 +8,24 @@ Tutorial: a bouncing ball
    * Show **squash and stretch**, **timing** and **slow in and slow out**
    * Move layers between frames to create movement
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Plan the bounce`_.
+      #. Do Steps 1 to 4 and export a ball that bounces with squash and stretch.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Try one or more of the `Extension challenges`_: a shadow, a bounce across the screen, losing height, or balls of different weights.
+
 The bouncing ball is the first exercise almost every animator learns. It looks
 simple, but it uses many of the principles of animation.
 

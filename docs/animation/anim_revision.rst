@@ -4,7 +4,7 @@ Animation revision
 
 Use this page to revise the whole animation unit.
 
-To check you are ready for the assessment, go to `Check every learning intention`_: a self-check, questions for every lesson, and exam-style questions with model answers.
+Ready for the assessment? Go to `Check every learning intention`_. It has a self-check, questions for every lesson and practice exam questions with model answers.
 
 Vocabulary flashcards
 ---------------------
@@ -692,7 +692,7 @@ Revise: :doc:`anim_07_shots_and_angles`
       :li:`7.2` How do you fake a **pan** across a wide beach in Photoshop?
 
       [x] Make the background layer wider than the canvas, move it sideways in the last keyframe, then tween | Yes.
-      [ ] Make the layer bigger in the last keyframe, then tween | That is a zoom.
+      [ ] Show bigger and bigger copies of the layer, one per frame | That is a zoom.
       [ ] Lower the opacity to 0% | That is a fade.
       [ ] Rotate the canvas | That does not slide the view.
 
@@ -700,7 +700,7 @@ Revise: :doc:`anim_07_shots_and_angles`
 
       :li:`7.2` How do you fake a **zoom in** on a character?
 
-      [x] Make the layer larger (Free Transform) in the last keyframe, then tween | Yes.
+      [x] Make copies of the layer at bigger and bigger sizes, and show one size per frame | Yes. Scaling changes a layer in every frame, so each size needs its own layer.
       [ ] Move the layer sideways | That is a pan.
       [ ] Change the layer to 50% opacity | That makes it see-through.
       [ ] Add more colours | That does not zoom.

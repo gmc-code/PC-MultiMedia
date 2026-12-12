@@ -9,6 +9,26 @@ How the web works
    * Explain why content, structure and presentation are kept separate
    * Set up a folder and code editor for web design
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `From your browser to a server and back`_ and `Three languages, three jobs`_.
+      #. Do `Set up your workspace`_: make the folder and open it in VS Code.
+      #. Try **Inspect** in `Developer tools`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Install Live Server (Step 3).
+      * Label every part of a URL from a site you use, using `Parts of a URL`_.
+
 ----
 
 From your browser to a server and back

@@ -9,6 +9,25 @@ Photoshop basics: layers and frames
    * Use the Timeline panel to turn layers into animation frames
    * Make your first looping GIF: a face that blinks
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Follow `Tutorial: a blinking face`_ to the end and save the PSD and the GIF.
+      #. Use `Try it: frames and delays`_ to see how frames and delays change the speed.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do the `Extension challenges`_: a half-closed blink, a double blink and a smile.
+      * Use the `Useful frame tricks`_ to tidy your Timeline.
+
 ----
 
 The Photoshop workspace

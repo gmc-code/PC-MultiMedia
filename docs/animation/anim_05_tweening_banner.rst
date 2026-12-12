@@ -9,6 +9,26 @@ Tutorial: tweening and an animated banner
    * Combine text and pictures in an animated banner
    * Export a GIF that is a sensible file size
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `What is tweening?`_ and `Tweens and easing`_.
+      #. Do `Tutorial part 1: a sliding skateboard`_ and `Tutorial part 2: fade in the text`_.
+      #. Export your GIF using `Exporting a GIF well`_. Check it is under 3 MB.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do the `Extension`_ tasks: a second line of text, a skateboard that rolls off, and a tweened glow.
+      * Use `How to make a GIF smaller`_ to halve your file size without making it look worse.
+
 ----
 
 What is tweening?

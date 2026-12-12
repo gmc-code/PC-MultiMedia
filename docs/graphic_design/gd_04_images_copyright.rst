@@ -9,6 +9,25 @@ Images, file types and copyright
    * Use other people's images legally and give credit
    * Think about the ethics of editing photos
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Raster and vector`_, `File types`_ and `Copyright`_.
+      #. Read `How to credit an image`_. Do `Activity: can I use this picture?`_ and `Activity: write the credits`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Find three images you could use legally: one of your own, one with a Creative Commons licence and one from a free stock site. Write a credit for each.
+      * Read `The ethics of editing photos`_ and give your opinion, with a reason, in the class discussion.
+
 ----
 
 Raster and vector
@@ -144,9 +163,9 @@ post for a client that is shared publicly does **not**.
 Moral rights
 ~~~~~~~~~~~~
 
-Creators in Australia also have **moral rights**: the right to be named as the
-creator, the right not to have someone else named as the creator, and the right
-not to have their work changed in a way that harms their reputation.
+Creators in Australia also have **moral rights**. They have the right to be
+named as the creator. Nobody else can be named as the creator. Nobody can change
+their work in a way that harms their reputation.
 
 ----
 
@@ -212,6 +231,51 @@ Remember **TASL**: **T**\ itle, **A**\ uthor, **S**\ ource, **L**\ icence.
    :class: no-copybutton
 
    "Sunrise at Bells Beach" by Jo Smith, from Flickr (link), licensed under CC BY 2.0
+
+Activity: can I use this picture?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Each picture is for a **school project or a free school poster**, unless it says
+otherwise. Can you use it?
+
+.. classifying::
+   :delimiter: =>
+   :instructions: Sort each picture. Use the table and the Creative Commons codes above.
+
+   A photo you took of your own dog => Yes, no credit needed
+   A drawing you made in art class => Yes, no credit needed
+   A photo marked CC0 => Yes, no credit needed
+   A photo from Unsplash or Pexels => Yes, with a credit
+   A photo licensed CC BY => Yes, with a credit
+   A CC BY-NC photo on a free school event poster => Yes, with a credit
+   A CC BY-NC photo in a paid advert for a café => No
+   A CC BY-ND photo that you want to recolour => No
+   A picture from a Google image search with no licence => No
+   A singer's photo copied from their Instagram => No
+
+.. note::
+
+   A **CC0** picture needs no credit, but crediting it is still good manners
+   and shows your teacher where it came from.
+
+Activity: write the credits
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Write a **TASL** credit for each picture.
+
+#. A photo called "Koala in a gum tree" by Ava Nguyen, found on Flickr, licensed
+   CC BY 2.0.
+#. A photo with no title by Liam Brown, from Unsplash.
+#. A photo of a sunset that you took yourself.
+
+.. admonition:: Model answers
+   :class: dropdown
+
+   #. "Koala in a gum tree" by Ava Nguyen, from Flickr (link), licensed under
+      CC BY 2.0
+   #. Photo by Liam Brown, from Unsplash (link), Unsplash Licence. (When there
+      is no title, start with "Photo by".)
+   #. "Sunset" by [your name], my own photo
 
 ----
 

@@ -8,6 +8,27 @@ Elements and principles of design
    * Explain the principles of design (the "recipe")
    * Use design words to judge a poster or social media post
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `The elements of design`_ and `The principles of design`_.
+      #. Analyse the balance of the four posters in `Analyse the balance: four posters`_. Check your answers against the models.
+      #. Do `Activity: fix a messy poster`_ in the layout lab.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Do both redesign sketches, and explain each change using a principle's name.
+      * Use `The rule of thirds`_ to plan a poster of your own.
+      * Lead the group in `Activity: design critique`_.
+
 ----
 
 Ingredients and recipe
@@ -177,9 +198,9 @@ In the **after** version:
   running track and ball on the right. The two sides are different but feel even.
 * **White space**: there are clear gaps between the heading, the date and place,
   and the reminders. The poster has room to breathe.
-* **Unity**: one font family and a small set of colours (green, yellow, navy and
-  one orange accent) are used everywhere, and the green bars at the top and bottom
-  tie it together.
+* **Unity**: the poster uses one font family and only a few colours (green,
+  yellow, navy and one orange accent). Green bars at the top and bottom tie it
+  together.
 * **Hierarchy**: the heading first, then the date and place, then the reminders.
 
 ----
@@ -278,7 +299,7 @@ When you have written your answers, open the model answers to check.
    * **Unbalanced.** It is top-heavy: the big dark orange block and all the content are in the top half.
    * **Heaviest part:** the orange heading block at the top. Nothing in the bottom half balances it.
    * **White space:** there is a lot, but it is all in one place (the bottom half), so it looks empty and unfinished rather than calm.
-   * **Improvement:** move the books and date down and make them larger, or add a picture of a character in the bottom half, so the weight is spread through the poster.
+   * **Improvement:** move the books and date down and make them bigger, or add a picture of a character in the bottom half. This spreads the weight through the poster.
 
 .. admonition:: Model answer: Poster D
    :class: dropdown
@@ -286,7 +307,7 @@ When you have written your answers, open the model answers to check.
    * **Neither: it is crowded.** The boxes are in a grid, so it is roughly symmetrical, but it is filled from edge to edge.
    * **Heaviest part:** everything feels heavy. Ten strong colours compete with each other, so no part stands out.
    * **White space:** not enough. There are almost no margins and no gaps between groups, so it is tiring to read.
-   * **Improvement:** choose the three or four most important activities, use one or two colours, add margins and space between groups, and make the date and place stand out.
+   * **Improvement:** choose the three or four most important activities and use only one or two colours. Add margins and space between the groups. Make the date and place stand out.
 
 .. classifying::
    :delimiter: =>
@@ -396,7 +417,7 @@ When you have written your answers, open the model answers to check.
    * **Repetition:** one font and one colour are used throughout, which is consistent, but because everything is the same, nothing is emphasised.
    * **Proximity:** fairly good. The description lines are together, and the phone number and reward are together at the bottom.
    * **Alignment:** good. Everything is centred.
-   * **Improvement:** make LOST CAT huge and bold at the top, make the picture much bigger, and make the phone number large and bold so people can read it from a distance.
+   * **Improvement:** make LOST CAT huge and bold at the top. Make the picture much bigger. Make the phone number large and bold so people can read it from far away.
 
 .. admonition:: Model answer: Poster F
    :class: dropdown

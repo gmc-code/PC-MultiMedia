@@ -8,6 +8,26 @@ Page layout: semantic HTML and flexbox
    * Use flexbox to place items in a row or column
    * Build a navigation bar and a row of cards
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Semantic elements`_ and `Flexbox`_.
+      #. Do `Tutorial: a navigation bar`_ and `Tutorial: a row of cards`_.
+      #. Get every tick in `Practise in the playground`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Answer the three questions at the end of the cards tutorial.
+      * Build the same cards with CSS grid (`Going further: CSS grid`_).
+
 ----
 
 Semantic elements

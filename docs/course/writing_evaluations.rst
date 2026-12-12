@@ -12,8 +12,8 @@ Writing reflections and evaluations
 
 Every assessment in this course ends with a written **reflection** or
 **evaluation**. **Evaluation** is one of the four things your teacher marks (see
-the :doc:`course_overview`), so good writing here can lift your grade, even if
-your GIF, posts or website are not perfect.
+the :doc:`course_overview`). Good writing here can lift your grade, even if your
+GIF, posts or website are not perfect.
 
 ----
 

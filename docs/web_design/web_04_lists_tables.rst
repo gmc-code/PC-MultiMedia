@@ -9,6 +9,26 @@ Lists, tables and media
    * Embed video and audio
    * Use a simple form
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Lists`_ and `Tables`_.
+      #. Do `Tutorial: add to your fact page`_.
+      #. Get every tick in `Practise in the playground`_.
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Add a video or audio clip (`Video and audio`_).
+      * Build `A simple form`_ with a label for every input.
+
 ----
 
 Lists

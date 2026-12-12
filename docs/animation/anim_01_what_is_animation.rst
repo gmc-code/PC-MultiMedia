@@ -9,6 +9,27 @@ What is animation?
    * Make a thaumatrope and a flip book to see how frames create movement
    * Name the main types of animation and give an example of each
 
+.. container:: lesson-paths
+
+   .. admonition:: Core path
+      :class: path-core
+
+      Everyone does these. They are the minimum you need for the assessment.
+
+      #. Read `Why does this work?`_ and `Frame rate`_.
+      #. Make at least one thaumatrope (`Activity: make thaumatropes`_).
+      #. Make the example flip book (`Activity: make a flip book`_).
+      #. Do the `Check your understanding`_ quiz.
+
+   .. admonition:: Extension path
+      :class: path-extension
+
+      Finished the core? Try these to stretch yourself.
+
+      * Design your own thaumatrope pair that tells a tiny joke or story.
+      * Make your own flip book, using the `In-betweening practice`_ to smooth it out.
+      * Explain the difference between **beta movement** and the **phi phenomenon** in your own words.
+
 ----
 
 Still pictures that move
@@ -264,9 +285,9 @@ Each ball takes 1.2 seconds to cross the screen. Only the frame rate changes.
 What is a GIF?
 ~~~~~~~~~~~~~~
 
-A **GIF** (Graphics Interchange Format) is an image file that can hold several
-frames, so it can play a short animation. It was first released in 1987 and is
-still used everywhere: in messages, on social media and on websites.
+A **GIF** (Graphics Interchange Format) is a picture file that can hold several
+frames, so it can play a short animation. It came out in 1987. It is still used
+everywhere: in messages, on social media and on websites.
 
 .. grid:: 1 2 2 2
    :gutter: 1
@@ -438,7 +459,9 @@ See: `<https://www.youtube.com/watch?v=8V_D1g4_ZGo>`_
 How a thaumatrope works
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-The word thaumatrope derives from the Ancient Greek words thaûma (θαῦμα, meaning "wonder" or "miracle") and trópos (τρόπος, meaning "a turn"), translating literally to "wonder turner".
+The word thaumatrope comes from two Ancient Greek words: thaûma (θαῦμα), meaning
+"wonder", and trópos (τρόπος), meaning "a turn". So a thaumatrope is a "wonder
+turner".
 
 A thaumatrope has a bird on one side and an empty cage on the other. Shown
 slowly, you see two separate pictures. Spun fast, your brain joins them and the
