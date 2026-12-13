@@ -224,6 +224,12 @@ Rubric
      - Full testing table; user feedback; problems fixed
      - Evaluation judges the site against every criterion with evidence and realistic improvements
 
+.. tip::
+
+   **See what each level looks like:** :doc:`web_11_examples` has a Developing,
+   a Proficient and an Advanced home page, with notes on why each earns its
+   level.
+
 ----
 
 Evaluation questions

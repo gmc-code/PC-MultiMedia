@@ -59,4 +59,5 @@ The kit has the pictures, templates and planning sheets you need for this unit.
    anim_06_telling_a_story
    anim_07_shots_and_angles
    anim_08_gif_assessment
+   anim_08_examples
    anim_revision

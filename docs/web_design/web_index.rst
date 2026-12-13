@@ -105,6 +105,7 @@ What you need
    web_09_ux_design
    web_10_javascript
    web_11_portfolio_assessment
+   web_11_examples
    web_revision
    web_ref_html
    web_ref_css

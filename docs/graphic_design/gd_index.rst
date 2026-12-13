@@ -58,4 +58,5 @@ templates and a planning sheet.
    gd_05_social_post_tutorial
    gd_06_photo_editing
    gd_07_social_media_assessment
+   gd_07_examples
    gd_revision

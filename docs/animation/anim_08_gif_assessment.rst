@@ -207,6 +207,11 @@ Rubric
      - Explains choices using animation words
      - Judges the work against the brief and gives specific improvements
 
+.. tip::
+
+   **See what each level looks like:** :doc:`anim_08_examples` has a Developing,
+   a Proficient and an Advanced GIF, with notes on why each earns its level.
+
 ----
 
 Reflection questions

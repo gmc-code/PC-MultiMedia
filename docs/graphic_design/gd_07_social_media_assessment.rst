@@ -170,6 +170,12 @@ Rubric
      - Uses feedback and design words to explain choices and improvements
      - Critically judges the campaign against the brief with specific evidence
 
+.. tip::
+
+   **See what each level looks like:** :doc:`gd_07_examples` has a Developing,
+   a Proficient and an Advanced set of posts, with notes on why each earns its
+   level.
+
 ----
 
 Reflection questions

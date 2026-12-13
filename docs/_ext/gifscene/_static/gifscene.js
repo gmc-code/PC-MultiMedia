@@ -84,11 +84,13 @@
     heavy: { pieces: 2.2, speed: 1.5 }
   };
 
-  // Wind levels: how many pieces, how fast, streak thickness (px) and whether sand blows.
+  // Wind levels: how many pieces, how fast, streak length and thickness (px, shortest or
+  // thinnest plus a random extra) and whether sand blows (off at every level, so the wind
+  // is lines only). Thin lines look best.
   var WIND = {
-    light: { pieces: 10, speed: 0.4, thick: 2, thickRange: 1, sand: false },
-    medium: { pieces: 26, speed: 0.7, thick: 2.5, thickRange: 2, sand: true },
-    heavy: { pieces: 88, speed: 1.5, thick: 3, thickRange: 3, sand: true }
+    light: { pieces: 10, speed: 0.3, len: 30, lenRange: 40, thick: 1, thickRange: 1, sand: false },
+    medium: { pieces: 17, speed: 0.55, len: 60, lenRange: 110, thick: 1, thickRange: 1, sand: false },
+    heavy: { pieces: 58, speed: 1.5, len: 80, lenRange: 160, thick: 1, thickRange: 1, sand: false }
   };
   // choices in the effect button's panel
   var EFFECT_CHOICES = [
@@ -671,7 +673,7 @@
   }
 
   // The effect: snow (falls), bubbles (rise), confetti (falls and spins) or wind (gusts of
-  // streaks and grains of sand blowing across from left to right).
+  // streaks blowing across from left to right).
   // Open or close the effect panel (open = true/false, or leave it out to switch).
   Scene.prototype.toggleEffectPanel = function (open) {
     if (open === undefined) open = this.effectPanel.hidden;
@@ -730,14 +732,14 @@
     var i, piece, time;
     if (effect === "wind") {
       // Wind has its own settings: Light is a gentle breeze (a few thin, slow lines and no
-      // sand), Medium is in between, Heavy is a strong gust with sand.
+      // sand), Medium is in between, Heavy is a strong gust.
       var wind = WIND[this.intensity] || WIND.medium;
       count = wind.pieces;
       for (i = 0; i < count; i++) {
         var sand = wind.sand && i % 3 === 0;
         piece = el("span", "gs-piece gs-fx-wind " + (sand ? "gs-wind-sand" : "gs-wind-streak"));
-        // Grains are 5-9 px. Streaks are thin on Light and thicker as the wind gets stronger.
-        var len = sand ? 5 + Math.random() * 4 : (80 + Math.random() * 160) * (0.8 + 0.2 * wind.speed);
+        // Grains are 5-9 px. Streaks are short on Light and longer as the wind gets stronger.
+        var len = sand ? 5 + Math.random() * 4 : wind.len + Math.random() * wind.lenRange;
         time = (sand ? 2.5 + Math.random() * 3 : 1.4 + Math.random() * 1.8) / wind.speed;
         piece.style.top = 4 + Math.random() * 92 + "%";
         piece.style.width = len + "px";

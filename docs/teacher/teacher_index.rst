@@ -104,6 +104,13 @@ Points that come up every time:
   to match the product is easy to spot: it has no changes and no rejected ideas.
 * **Credits.** Students forget them. Check for a credits list at the halfway
   point, not on the due date.
+* **Example work.** Each assessment has an example page with a Developing, a
+  Proficient and an Advanced sample, each with notes and a reflection extract:
+  :doc:`/animation/anim_08_examples`, :doc:`/graphic_design/gd_07_examples` and
+  :doc:`/web_design/web_11_examples`. The samples were made for the course, and
+  the pages say so. To swap in anonymised student work, replace the image file
+  (or the playground code) and update the notes under it. Get the student's
+  and parents' permission first.
 
 ----
 
