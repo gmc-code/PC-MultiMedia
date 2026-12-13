@@ -695,7 +695,9 @@
     restoredNote.hidden = !restored;
 
     mount.textContent = "";
-    mount.append(
+    // checkBox and solutionBox are null when the playground has no checks or no
+    // solution. append() would write those as the text "null", so leave them out.
+    mount.append(...[
       toolbar,
       restoredNote,
       editorArea,
@@ -708,7 +710,7 @@
       frameWrap,
       consoleBox,
       solutionBox
-    );
+    ].filter(Boolean));
 
     openTab(config.open && editors[config.open] ? config.open : tabs[0], false);
     updateChecks();
