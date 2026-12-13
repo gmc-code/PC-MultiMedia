@@ -17,7 +17,7 @@ UX and UI design: planning a website
       Everyone does these. They are the minimum you need for the assessment.
 
       #. Read `UX and UI`_ and `Design criteria`_.
-      #. Do `Activity: evaluate a real website`_.
+      #. Do `Activity: evaluate a real website`_ and `Activity: suggest two improvements`_.
       #. Draw a `Site map`_ and one wireframe for your portfolio (`Wireframes`_).
       #. Start your `Style guide`_.
       #. Do the `Check your understanding`_ quiz.
@@ -232,6 +232,130 @@ Choose a website you use (a game, a shop, a sport club, your school). Answer:
 #. **UI:** describe the colours, fonts and images. Do they suit the audience?
 #. Test it on a phone (or the device toolbar). What changes?
 #. Give **two** specific improvements.
+
+----
+
+Activity: suggest two improvements
+----------------------------------
+
+A client shows you their website and asks how to make it better. This is a very
+common exam question. Good answers look at the site through five lenses.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 45 35
+
+   * - Lens
+     - Ask yourself
+     - Example problem
+   * - **Usability**
+     - Can people do what they came for, quickly?
+     - The booking link is hidden at the bottom of a long page.
+   * - **Clarity**
+     - Is it obvious what the site is and what to do next?
+     - There is no clear heading, so visitors cannot tell what the business does.
+   * - **Functionality**
+     - Does everything work?
+     - A menu link goes to a page that does not exist.
+   * - **Aesthetics**
+     - Does it look good and suit the audience?
+     - Five different fonts and clashing colours look messy and untrustworthy.
+   * - **Accessibility**
+     - Can everyone use it, including people with low vision or a screen reader?
+     - Pale grey text on white is hard to read, and images have no alt text.
+
+**How to write each improvement** (a 2-mark answer has both parts):
+
+#. **State** the problem and the change: *"The text is pale grey on white. Change
+   it to dark navy."*
+#. **Explain** how the change helps users: *"This raises the contrast above 4.5 : 1,
+   so people with low vision, or anyone reading on a phone in the sun, can read
+   it."*
+
+**Your turn.** Press **Run** to see the music school's home page. Find at least
+**four** problems, then write up your **two** best improvements using the
+pattern above. If you like, fix them in the code too.
+
+.. codeplayground:: Westside Music Lessons
+   :editor-height: 300
+
+   --- task ---
+   Find four problems, one from each of at least three lenses. Write your two best
+   improvements as "state" plus "explain". Then fix them in the code. The checks
+   tick as you fix four of the problems.
+
+   --- html ---
+   <div class="top">westside music</div>
+   <p class="intro">We have been teaching since 1998 and our teachers have
+   lots of experience with all sorts of instruments and we teach all ages
+   from five and up on weekdays and on Saturday mornings at our studio.</p>
+   <img src="images/photo.svg" width="200">
+   <p class="small">Guitar, piano, drums, singing</p>
+   <a href="book.html">click here</a>
+
+   --- css ---
+   body { font-family: "Comic Sans MS", cursive; background: #ffff66; }
+   .top { font-size: 15px; color: #ff00ff; font-family: Impact, sans-serif; }
+   .intro { color: #bbbbbb; font-family: "Courier New", monospace; }
+   .small { font-size: 11px; color: #ff9900; }
+   a { color: #ffff00; }
+
+   --- checks ---
+   html: h1 | Clarity: the business name is a real <h1> heading
+   html: img[alt]:not([alt=""]) | Accessibility: the image has alt text
+   changed: a | Usability: the link says where it goes, not "click here"
+   css: \.intro\s*\{[^}]*color\s*:(?!\s*#bbb) | Accessibility: the intro text is no longer pale grey
+
+   --- solution-html ---
+   <header>
+     <h1>Westside Music Lessons</h1>
+     <a class="book" href="book.html">Book a trial lesson</a>
+   </header>
+   <p>Lessons for ages 5 and up, on weekdays and Saturday mornings.</p>
+   <img src="images/photo.svg" width="200" alt="Our studio">
+   <ul>
+     <li>Guitar</li>
+     <li>Piano</li>
+     <li>Drums</li>
+     <li>Singing</li>
+   </ul>
+
+   --- solution-css ---
+   body { font-family: Arial, sans-serif; background: #fffdf5; color: #1f2937; }
+   h1 { font-family: Georgia, serif; color: #6b21a8; }
+   .intro { color: #1f2937; }
+   .book {
+     display: inline-block;
+     background: #6b21a8;
+     color: #ffffff;
+     padding: 10px 18px;
+     border-radius: 6px;
+     text-decoration: none;
+     font-weight: bold;
+   }
+
+.. dropdown:: Problems a strong answer would find
+
+   * **Clarity:** the business name is a small plain ``div``, not an ``<h1>``
+     heading, so it does not stand out and search engines do not see it as the
+     page title.
+   * **Accessibility:** the grey and orange text and the yellow link have very
+     low contrast on the yellow background (the link is almost invisible). The
+     image has no alt text.
+   * **Usability:** "click here" does not say where the link goes. A clear call
+     to action such as **Book a trial lesson**, styled as a button near the top,
+     would get more bookings.
+   * **Aesthetics:** four different fonts, and colours that clash, make the site
+     look unprofessional. One heading font, one body font and a small colour
+     palette would look more trustworthy.
+   * **Clarity:** the long intro sentence is hard to read. Short sentences, or a
+     list of the instruments and class times, would be quicker to scan.
+
+   Model improvement: *"The link text 'click here' does not tell users where it
+   goes. I would change it to a large 'Book a trial lesson' button at the top of
+   the page, so parents can see straight away how to book, which should increase
+   bookings."*
+
 
 ----
 

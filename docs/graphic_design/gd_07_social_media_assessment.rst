@@ -9,8 +9,9 @@ Assessment: social media content
    **You will:** respond to a client brief by planning and designing a set of three
    social media posts that work together as a campaign.
 
-   **Hand in:** planning sheet, three finished posts (PNG or JPG), the PSD files,
-   a mock-up showing the posts on a phone, and a written reflection.
+   **Hand in:** design brief (with two personas and a colour palette), drafts,
+   three finished posts (JPG or PNG), the PSD files, a mock-up showing the posts
+   on a phone, and a written reflection.
 
 .. container:: lesson-paths
 
@@ -20,7 +21,8 @@ Assessment: social media content
       Do all of these to pass.
 
       #. Choose a client and meet every item in `Requirements for all clients`_.
-      #. Describe your audience (age, interests, platform) and sketch three ideas.
+      #. Write the `Design brief`_, including two personas and your colour palette.
+      #. Sketch three ideas, and keep your numbered drafts.
       #. Make three posts that clearly belong together, with one edited photo, using adjustment layers or masks.
       #. Put the posts on a phone mock-up, show them to two people, and answer every question in `Reflection questions`_.
       #. Tick every box in the `Hand-in checklist`_.
@@ -32,6 +34,7 @@ Assessment: social media content
 
       * Make a mood board, and explain how it shaped your ideas.
       * Use masks, layer styles and adjustments confidently, so the posts look professional.
+      * Justify each main design choice by the meaning it creates for your audience.
       * Judge your campaign against the brief, with specific evidence from your feedback.
 
 ----
@@ -89,6 +92,8 @@ Requirements for all clients
 * At least **two different sizes** (for example square and Story)
 * At least one photo you have **edited** using adjustment layers or a mask
 * Clear **hierarchy** and readable text at phone size
+* The right pixel sizes: square **1080 × 1080**, portrait **1080 × 1350**, Story
+  **1080 × 1920**
 * All images, fonts and icons used legally, with a credits list
 
 ----
@@ -105,6 +110,26 @@ Use ``social_media_planning_sheet.pdf`` from the student kit.
    thing that works (use design words) and one thing that does not.
 #. **Mood board:** collect colours, fonts and images that match the feel you want.
 
+Design brief
+~~~~~~~~~~~~
+
+Write a short design brief that shows you understand the client. Use these
+headings:
+
+#. **Client:** who they are, in one or two sentences.
+#. **What the client wants:** a summary of the brief in your own words.
+#. **Objective:** what the posts must achieve. Are they **selling** a product or
+   service, **informing** people, or **promoting** an event? What should viewers
+   do next?
+#. **Target audience:** describe the audience, then write **two personas** (made-up
+   people who stand for real viewers). See :ref:`gd03-personas` for how to write
+   one. If you can, run a short survey of real people from the audience.
+#. **Overall style:** will the three posts share one design or use a matching
+   set of layouts? How does the style fit the client's brand and existing posts?
+   Where did your ideas come from (name two or three inspiration posts)?
+#. **Colour palette:** four to six swatches with hex codes, and one sentence on
+   why the palette suits the brand and the audience.
+
 Step 2: Generate ideas
 ----------------------
 
@@ -117,10 +142,21 @@ Step 3: Plan
 Choose your best idea and draw a more detailed mock-up for **each** of the three
 posts. Write the exact text for each post and your hex colours and fonts.
 
+**Keep your drafts.** Make one or two draft versions of your first post before
+the final. Save each one with a number (``post1_draft1.psd``, ``post1_draft2.psd``)
+and write a line about what you changed and why. Your drafts are the evidence of
+your **creative process**, which is marked in the rubric.
+
 Step 4: Produce
 ---------------
 
 Make the posts in Photoshop. Use guides, named layers and non-destructive editing.
+
+* Use, and **combine**, a range of tools: for example a selection and a layer
+  mask, adjustment layers, type with a layer style, shapes and the brush. Keep a
+  list of the tools you used and what each one did, for your reflection.
+* Export each post at full size with **File > Export > Export As** as JPG
+  (quality 80 or more) or PNG. Keep the PSD files with all their layers.
 
 Step 5: Mock-up and test
 ------------------------
@@ -149,21 +185,31 @@ Rubric
      - Developing
      - Proficient
      - Advanced
-   * - **Planning** (investigation, sketches, plan)
-     - Little planning
-     - Some research; one idea sketched
-     - Clear audience analysis; three sketched ideas; detailed plan
-     - Insightful research and mood board; ideas developed with clear reasons
+   * - **Planning** (design brief, personas, palette, sketches)
+     - Little planning; brief missing or very brief
+     - Brief describes the client and audience in general terms; one idea sketched
+     - Clear brief and objectives; two detailed personas; palette matches the posts; three sketched ideas
+     - Thorough brief showing a strong understanding of the client's needs; insightful research and mood board
+   * - **Creative process** (drafts and revisions)
+     - One version only
+     - One or two small changes from the first idea
+     - Numbered drafts with clear notes on what changed and why
+     - Several rounds of reflection and revision; the final is clearly better than the first idea
    * - **Production** (Photoshop skills)
      - Posts are incomplete or messy
      - Posts are complete; some alignment or quality issues
-     - Neat, well-aligned posts at correct sizes; edited photo; non-destructive work
-     - Polished, professional finish; confident use of masks, styles and adjustments
+     - Neat, well-aligned posts at correct sizes; edited photo; non-destructive work; a range of tools
+     - Polished, professional finish; combines many tools (five or more) in original ways
    * - **Communication** (design principles, audience)
      - Message is unclear
      - Message is clear; some use of design principles
-     - Strong hierarchy, contrast and repetition; suits the audience
+     - Strong hierarchy, contrast and repetition; suits the audience; on brand
      - Creative, consistent campaign that would work for the real client
+   * - **Justification** (why your choices work)
+     - No reasons given
+     - Names some choices with brief reasons
+     - Explains how colour, images, fonts and layout create meaning for the audience
+     - Detailed, insightful reasons using design words, linked to the brief and personas
    * - **Evaluation** (testing and reflection)
      - Little or no reflection
      - Describes the posts
@@ -182,7 +228,7 @@ Reflection questions
 --------------------
 
 .. structuredquestion:: Social media reflection
-   :total-marks: 12
+   :total-marks: 15
 
    .. subquestion:: Who is your target audience, and how did you design your posts to suit them?
       :marks: 3
@@ -200,6 +246,17 @@ Reflection questions
 
          Names two principles correctly (such as repetition and hierarchy) and
          gives specific examples from the posts and the effect on the viewer.
+
+   .. subquestion:: Choose two media elements in your posts (such as a colour, an image, a font or the layout). For each, explain the meaning it creates and why it suits your audience.
+      :marks: 3
+
+      .. model-answer::
+
+         Two elements, each linked to a meaning and the audience, for example
+         "The leafy green and warm cream suggest nature and calm, which suits
+         teenagers who want a relaxed weekend activity" and "A low-angle photo of
+         a volunteer holding a giant pumpkin makes the work look fun and
+         rewarding."
 
    .. subquestion:: What feedback did you get, and what did you change because of it?
       :marks: 3
@@ -230,7 +287,9 @@ Tick each item as you finish it. Your ticks are saved in this browser.
    :done: Everything is ticked. Check the file names, then hand in your work.
 
    ## Hand in
-   Planning sheet with audience, research and mood board
+   Design brief with objective, two personas, style notes and colour palette
+   Planning sheet with research and mood board
+   Numbered drafts with notes on what changed
    Three or more thumbnail sketches and a detailed plan
    Three finished posts (PNG or JPG) at the correct sizes
    PSD files with named layers

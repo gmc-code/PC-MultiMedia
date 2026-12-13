@@ -7,6 +7,7 @@ Elements and principles of design
    * Name the elements of design (the "ingredients")
    * Explain the principles of design (the "recipe")
    * Use design words to judge a poster or social media post
+   * Identify symbolic, technical and written codes in an advertisement
 
 .. container:: lesson-paths
 
@@ -18,6 +19,7 @@ Elements and principles of design
       #. Read `The elements of design`_ and `The principles of design`_.
       #. Analyse the balance of the four posters in `Analyse the balance: four posters`_. Check your answers against the models.
       #. Do `Activity: fix a messy poster`_ in the layout lab.
+      #. Read `Reading an advertisement: media codes`_ and do `Activity: analyse an ad`_.
       #. Do the `Check your understanding`_ quiz.
 
    .. admonition:: Extension path
@@ -28,6 +30,7 @@ Elements and principles of design
       * Do both redesign sketches, and explain each change using a principle's name.
       * Use `The rule of thirds`_ to plan a poster of your own.
       * Lead the group in `Activity: design critique`_.
+      * Read `Campaigns across many media`_. Choose a real campaign and explain one benefit and one disadvantage of its use of many media.
 
 ----
 
@@ -519,6 +522,106 @@ grid.
 
    The tree is on a vertical third line and the horizon is on a horizontal third
    line.
+
+----
+
+Reading an advertisement: media codes
+-------------------------------------
+
+Advertisers choose every detail of an ad to create meaning. These choices are
+called **media codes**. You met them for animation in
+:doc:`/animation/anim_06_telling_a_story`. They work the same way in posters,
+posts and videos.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 18 42 40
+
+   * - Type of code
+     - What it is
+     - Examples in an ad
+   * - **Symbolic**
+     - What is in the picture, and what it stands for
+     - Setting, props, costume, colour, facial expression and body language.
+       Together, everything placed in the frame is called the **mise en scène**
+       (French for "put in the scene").
+   * - **Technical**
+     - How the picture or video is made
+     - Camera shot size and angle, lighting, focus, editing, audio and special
+       effects
+   * - **Written**
+     - The words and graphics
+     - The headline, slogan, typography (fonts), logo, price and call to action
+
+**Conventions** are the usual ways a type of media is made, which audiences
+expect. Ads usually show the product clearly, put the logo near a corner and end
+with a call to action. Films start or end with a credit sequence. A convention is
+not one choice; it is a pattern that many ads share.
+
+How to analyse a code
+~~~~~~~~~~~~~~~~~~~~~
+
+Use three steps: **name** the code, **describe** what you see, and **explain** why
+it was used (its effect on the audience).
+
+   *"A **technical code** is the low camera angle. The runner is shot from below
+   against the sky, which makes her look powerful, so the audience links the
+   shoes with strength and winning."*
+
+.. classifying::
+   :delimiter: =>
+   :bins: Symbolic, Technical, Written
+   :instructions: Is each one a symbolic, technical or written code?
+
+   A family laughing around a picnic table => Symbolic
+   The product glowing in a warm golden colour => Symbolic
+   A footballer wearing the team jersey => Symbolic
+   An extreme close-up of melting cheese => Technical
+   Soft lighting from the side => Technical
+   Upbeat music under the video => Technical
+   The slogan in big bold capitals => Written
+   "Order now" in a bright button => Written
+
+Activity: analyse an ad
+~~~~~~~~~~~~~~~~~~~~~~~
+
+Find a print or online ad for food, sport or technology (your teacher may give you
+one).
+
+#. Who is the **target audience**? What clues tell you?
+#. Choose **three** codes, at least one of each type. For each, name it, describe
+   it and explain why it was used.
+#. Name one **convention** of advertising the ad follows.
+
+Campaigns across many media
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A big campaign rarely uses just one ad. A road-safety or health campaign might use
+posters at bus stops, short videos during sport broadcasts, animated posts on
+social media and ads on the radio, all with the same message and look.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 50 50
+
+   * - Benefits of using many media
+     - Disadvantages
+   * - **Reaches more people**, because different audiences use different media
+       (teenagers on social media, drivers on the radio).
+     - **Costs more** money and time, because each medium needs its own version.
+   * - **Repetition** across media helps people remember the message.
+     - The message must be **adapted** for each medium (a radio ad has no
+       pictures), and it can get weaker or inconsistent.
+   * - Each medium does something well: video shows emotion, posters stay up
+       for weeks, social posts can be shared.
+     - It is **harder to measure** which part of the campaign actually worked.
+
+.. tip::
+
+   In an exam, "explain a benefit" needs two parts: the benefit **and** why it
+   happens. "It reaches more people" is half an answer. "It reaches more people,
+   because teenagers who never listen to the radio will still see the social
+   media posts" is a full answer.
 
 ----
 

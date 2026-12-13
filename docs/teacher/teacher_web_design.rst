@@ -476,9 +476,10 @@ Common misconceptions
 
 **Timing.** Six periods.
 
-* **Period 1:** design criteria, site map, wireframes and style guide. Approve
-  the folio before students start building.
-* **Periods 2 to 4:** build. Check at the end of period 2 that all four pages
+* **Period 1:** design criteria, site map, wireframes and style guide (plus the
+  design brief document for Option B). Approve the folio before students start
+  building. Option B may need an extra period for the brief.
+* **Periods 2 to 4:** build. Check at the end of period 2 that all the pages
   exist and link to each other, even if they are empty.
 * **Period 5:** testing table, including the 375 px check and testing by a
   classmate.
@@ -489,10 +490,16 @@ Requirements check
 
 Use this list when you mark. It matches the requirements on the task page.
 
-* At least **4 pages**: ``index.html``, About, Animation and Graphic design.
+* **Option A:** at least **4 pages**: ``index.html``, About, Animation and
+  Graphic design. **Option B:** at least **3 pages** that suit the client, plus
+  the design brief document (client, audience, purpose and user activities,
+  features, colour scheme with reasons, labelled layout sketch).
 * Semantic elements, headings in order, a list and a table or form.
 * The **same navigation** on every page, and every link works.
-* Media: pictures with alt text and a caption, plus a video or audio clip.
+* Media: pictures with alt text, plus a video or audio clip. Option A shows the
+  student's GIFs and posts with captions; Option B includes at least one animated
+  GIF.
+* If the template was used, at least six visible changes from it.
 * **One external stylesheet** with a flexbox layout.
 * At least one **media query**. The site works at 375 px with no sideways
   scrolling.

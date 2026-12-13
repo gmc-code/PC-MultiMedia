@@ -36,7 +36,7 @@ The course has three units. Each semester runs the same three units.
      - A set of **social media posts** for a client
    * - :doc:`Web design (HTML and CSS) </web_design/web_index>`
      - 8 weeks
-     - A **portfolio website** with several linked pages
+     - A **website** with several linked pages: a portfolio, or a site for a client
 
 Every unit follows the same pattern:
 

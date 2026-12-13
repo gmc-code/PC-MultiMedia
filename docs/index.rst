@@ -33,6 +33,7 @@ New here? Start with :doc:`intro/Intro`.
     course/glossary_flashcards.rst
     course/glossary_flashquiz.rst
     course/writing_evaluations.rst
+    course/exam_preparation.rst
 
 
 .. toctree::

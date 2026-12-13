@@ -86,9 +86,13 @@ Ask students to write their key answers in their workbook as well.
 Marking the assessments
 -----------------------
 
-All three tasks use the same four criteria (planning and design, production,
-communication, evaluation) and the same four levels (beginning, developing,
-proficient, advanced). The rubrics are on the assessment pages:
+All three tasks use the same four levels (beginning, developing, proficient,
+advanced) and are built on the same core criteria (planning and design,
+production, communication, evaluation). The social media task adds two more:
+**creative process** (numbered drafts and revisions) and **justification** (how
+the design choices create meaning). The website task offers two briefs: a
+personal portfolio (Option A) or a client website with a design brief document
+(Option B). The rubrics are on the assessment pages:
 
 * :doc:`/animation/anim_08_gif_assessment`
 * :doc:`/graphic_design/gd_07_social_media_assessment`
@@ -111,6 +115,47 @@ Points that come up every time:
   the pages say so. To swap in anonymised student work, replace the image file
   (or the playground code) and update the notes under it. Get the student's
   and parents' permission first.
+
+----
+
+Preparing for the written exam
+------------------------------
+
+:doc:`/course/exam_preparation` describes the usual format (multiple choice,
+short answer, and sketching a page from HTML and CSS), explains the command
+words, and has practice questions with model answers. The table shows where each
+common exam topic is taught, so you can set targeted revision.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 38 62
+
+   * - Exam topic
+     - Taught in
+   * - Inline, internal and external CSS; justifying a choice
+     - :doc:`/web_design/web_05_css_basics` (Three places to put CSS)
+   * - Sketching a page from code
+     - :doc:`/web_design/web_04_lists_tables` (Activity: read the code, sketch
+       the page) and the sketch practice on the exam page
+   * - Suggesting improvements to a website
+     - :doc:`/web_design/web_09_ux_design` (Activity: suggest two improvements)
+   * - Symbolic, technical and written codes; conventions; campaigns
+     - :doc:`/graphic_design/gd_01_elements_principles` and
+       :doc:`/animation/anim_06_telling_a_story`
+   * - Target audience, personas and surveys
+     - :doc:`/graphic_design/gd_03_typography`
+   * - GIFs and video on social media
+     - :doc:`/animation/anim_01_what_is_animation`
+   * - File types in the animation process; file management
+     - :doc:`/animation/anim_03_photoshop_timeline` and
+       :doc:`/graphic_design/gd_04_images_copyright`
+   * - Photoshop tools, panels and colour swatches
+     - :doc:`/animation/anim_03_photoshop_timeline` and
+       :doc:`/graphic_design/gd_06_photo_editing`
+
+The sketch questions reward exact placement. Give students a few minutes of
+"sketch, then run" practice with any playground on the site: they predict the
+page on paper, then press **Run** and mark their own sketch.
 
 ----
 

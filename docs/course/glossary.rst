@@ -23,6 +23,50 @@ General design words
 .. glossary::
    :sorted:
 
+   Campaign
+      A set of ads or posts with the same message and look, often spread across
+      many media such as posters, radio, video and social media.
+
+   Convention
+      A usual way that a type of media is made, which audiences expect. For
+      example, most ads end with the logo and a call to action.
+
+   File management
+      Naming, saving, versioning and organising files in clear folders so the
+      right file can always be found.
+
+   Media codes
+      The choices a media maker uses to create meaning. There are **symbolic**,
+      **technical** and **written** codes.
+
+   Mise en scène
+      Everything placed in the frame: the setting, props, costume, lighting and
+      the people and how they stand. French for "put in the scene".
+
+   Persona
+      A made-up person who stands for a typical member of the target audience,
+      with a name, age, interests, habits and needs.
+
+   Survey
+      A short set of questions asked of real people to collect information about
+      what the audience likes and needs.
+
+   Symbolic code
+      Something in a picture that stands for an idea or feeling, such as a
+      colour, a prop, a setting or a facial expression.
+
+   Target audience
+      The particular group of people a product or message is aimed at, described
+      by age, interests and habits.
+
+   Technical code
+      How a picture or video is made, such as the camera shot, angle, lighting,
+      editing, sound and special effects.
+
+   Written code
+      The words and graphics in a media product, such as the headline, slogan,
+      fonts, logo and call to action.
+
    Audience
       The people a product is made for. For example, "students aged 12 to 18 who
       use Instagram". Every design choice should suit the audience.
@@ -185,6 +229,19 @@ Graphic design words
 .. glossary::
    :sorted:
 
+   Raster image
+      A picture made of a grid of pixels, such as a photo. It goes blurry or
+      blocky when it is made much bigger. JPG, PNG, GIF and PSD are raster.
+
+   Selection
+      An area of a picture marked with "marching ants" so only that part is
+      changed, copied or masked. Made with tools such as the Lasso and Quick
+      Selection.
+
+   Vector image
+      A picture made of points, lines and curves worked out with maths. It stays
+      sharp at any size. SVG and AI are vector.
+
    Alignment
       Lining things up along an edge or centre line so the design looks neat and
       organised.
@@ -304,6 +361,18 @@ Web design words
 
 .. glossary::
    :sorted:
+
+   External CSS
+      CSS kept in a separate .css file and linked to every page with a
+      ``<link>`` tag. One file styles the whole site.
+
+   Inline CSS
+      CSS written inside one element's ``style`` attribute. It styles that one
+      element only.
+
+   Internal CSS
+      CSS written inside a ``<style>`` element in the head of one page. It styles
+      that page only.
 
    Accessibility
       Making websites that everyone can use, including people who use screen

@@ -319,8 +319,9 @@ Common misconceptions
 7. Assessment: social media content
 -----------------------------------
 
-**Timing.** Four periods. Approve planning sheets in period 1 before students
-start producing. Period 4: mock-up on a phone, testing and the reflection.
+**Timing.** Four periods. Approve the design brief (with two personas and the
+colour palette) and planning sheets in period 1 before students start
+producing. Period 4: mock-up on a phone, testing and the reflection.
 
 Checking against the requirements
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -330,6 +331,11 @@ Checking against the requirements
 * At least one photo edited with adjustment layers or a mask.
 * Clear hierarchy and text readable at phone size.
 * All images, fonts and icons used legally, with a credits list.
+* A design brief with an objective, two personas, style notes and a palette.
+* Numbered drafts with notes, for the **creative process** criterion. A single
+  final file with no drafts cannot score above Beginning on that row.
+* For **justification**, look for reasons tied to the audience ("green suggests
+  nature, which suits...") rather than a list of what was used.
 
 Common problems
 ~~~~~~~~~~~~~~~

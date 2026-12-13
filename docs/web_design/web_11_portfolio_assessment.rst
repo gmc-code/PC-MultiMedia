@@ -6,10 +6,12 @@ Assessment: website portfolio
 
    **Type:** Portfolio
 
-   **You will:** design, build, test and evaluate a website. It must have at least
-   four linked pages and show off the work you made in Multimedia this semester.
+   **You will:** design, build, test and evaluate a multi-page website: either a
+   portfolio of the work you made in Multimedia this semester (Option A), or a
+   website for a client (Option B).
 
-   **Hand in:** design folio (criteria, site map, wireframes, style guide), the
+   **Hand in:** design folio (design brief for Option B, criteria, site map,
+   wireframes, style guide), the
    zipped website folder, a testing table and an evaluation.
 
 .. container:: lesson-paths
@@ -20,7 +22,7 @@ Assessment: website portfolio
       Do all of these to pass.
 
       #. Meet every item in `Requirements`_.
-      #. Hand in testable design criteria, a site map, wireframes and a style guide.
+      #. Hand in testable design criteria, a site map, wireframes and a style guide (and, for Option B, the `Design brief document (Option B)`_).
       #. Use one external stylesheet with flexbox and a working media query, and add one JavaScript feature that works.
       #. Test your site at 375 px and with a classmate, and record the results in your testing table.
       #. Answer every question in `Evaluation questions`_, and tick every box in the `Hand-in checklist`_.
@@ -40,13 +42,64 @@ Assessment: website portfolio
 The brief
 ---------
 
-**Client:** you, as a young multimedia designer.
+Your teacher will tell you which option your class is doing.
 
-**Purpose:** a portfolio website that you could show to a future employer,
-course or client. It presents your animation and graphic design work and tells
-visitors who you are.
+.. tab-set::
 
-**Audience:** teachers, employers and people looking for a designer.
+   .. tab-item:: Option A: your portfolio
+
+      **Client:** you, as a young multimedia designer.
+
+      **Purpose:** a portfolio website that you could show to a future employer,
+      course or client. It presents your animation and graphic design work and
+      tells visitors who you are.
+
+      **Audience:** teachers, employers and people looking for a designer.
+
+   .. tab-item:: Option B: a client website
+
+      Choose **one** client. Each wants a website that advertises what they
+      offer and gets visitors to take action.
+
+      **Northside Bike Kitchen** is a community workshop where people learn to
+      fix their own bikes. It runs repair nights, sells second-hand bikes and
+      needs volunteers. It wants a friendly site with the workshop times, a
+      bikes-for-sale page and a short how-to video. Most visitors are students and
+      young adults on their phones.
+
+      **Tidewater Kayak Tours** runs guided sunrise and sunset paddles for
+      beginners and families. It wants a site that shows the tours and prices,
+      answers safety questions and makes booking easy. It also wants photos and a
+      map that make people want to go.
+
+      **Little Notes Music School** teaches piano, guitar and singing to children
+      aged 5 to 12. Parents are the main visitors. They want to see the teachers,
+      the class times and the fees, and to feel the school is safe and fun. The
+      school also wants a page of free practice tips.
+
+      Or describe your own local business or club (check it with your teacher).
+
+Design brief document (Option B)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Before you design anything, write a one or two page **design brief** that shows
+you understand the client. Use these headings:
+
+#. **The client:** who they are and what they offer, in your own words.
+#. **Target audience:** who will use the site (for example parents, students,
+   tourists or businesses), with their age, needs and devices.
+#. **Purpose and user activities:** what the site must achieve, and what users
+   should be able to *do* on it, such as "book a tour" or "find the class times".
+#. **Features:** the content and features the client asked for (video, map,
+   price list, gallery, contact form) and one extra feature you suggest.
+#. **Colour scheme:** your palette with hex codes, and **why** it suits the client
+   and audience (see :doc:`/graphic_design/gd_02_colour`).
+#. **Layout sketch:** a labelled sketch of the home page that names the semantic
+   elements (``header``, ``nav``, ``main``, ``section``, ``footer``) and shows
+   where the logo, menu, images and text go.
+
+A strong brief is specific. "The audience is everyone" earns little credit;
+"parents aged 30 to 45 who check the site on their phone after work" earns a lot.
 
 Requirements
 ~~~~~~~~~~~~
@@ -58,8 +111,10 @@ Requirements
    * - Area
      - Must have
    * - **Pages**
-     - At least 4 pages: **Home** (``index.html``), **About**, **Animation**,
-       **Graphic design**. Optional: Contact, Web, Blog.
+     - **Option A:** at least 4 pages: **Home** (``index.html``), **About**,
+       **Animation**, **Graphic design**. Optional: Contact, Web, Blog.
+       **Option B:** at least 3 pages that suit the client, such as **Home**,
+       **Services** (or **Tours**, **Classes**) and **Contact**.
    * - **HTML**
      - Correct page structure on every page; semantic elements (``header``,
        ``nav``, ``main``, ``footer``); headings in order; at least one list and
@@ -67,8 +122,10 @@ Requirements
    * - **Navigation**
      - The same menu on every page. All links work.
    * - **Media**
-     - Your GIFs and social media posts, each with alt text and a caption. At
-       least one video or audio file, or embed.
+     - **Option A:** your GIFs and social media posts, each with alt text and a
+       caption. **Option B:** relevant, good-quality images and at least one
+       animated GIF. **Both:** at least one video or audio file, or embed, and
+       links to other pages or sites where they help the user.
    * - **CSS**
      - One external stylesheet linked to every page; a consistent colour scheme
        and font pairing; box model spacing; flexbox layout
@@ -92,8 +149,10 @@ Requirements
 Stage 1: Investigate and define
 -------------------------------
 
-#. Look at **three** designer portfolio websites. For each, note one UX strength,
-   one UI strength and one weakness.
+#. Look at **three** websites like the one you are making (designer portfolios
+   for Option A, or similar businesses for Option B). For each, note one UX
+   strength, one UI strength and one weakness.
+#. **Option B:** write your `Design brief document (Option B)`_.
 #. Write at least **five design criteria**. Each one must be specific and
    testable (see :doc:`web_09_ux_design`). Include at least one for each of:
    usability, appearance, responsiveness and accessibility.
@@ -198,10 +257,10 @@ Rubric
      - Developing
      - Proficient
      - Advanced
-   * - **Design** (criteria, site map, wireframes, style guide)
+   * - **Design** (design brief, criteria, site map, wireframes, style guide)
      - Little planning
-     - Some wireframes; criteria are vague
-     - Testable criteria; complete site map, wireframes and style guide; two ideas compared
+     - Some wireframes; brief or criteria are vague
+     - Brief matches the client's needs; testable criteria; complete site map, wireframes and style guide; two ideas compared
      - Thorough, professional design folio; ideas critically compared with clear reasons
    * - **HTML and structure**
      - Several pages broken or missing
@@ -287,6 +346,7 @@ Tick each item as you finish it. Your ticks are saved in this browser.
    :done: Everything is ticked. Zip your folder and hand it in.
 
    ## Hand in
+   Design brief document (Option B only)
    Design criteria (at least five, testable)
    Site map and wireframes (two home page ideas compared)
    Style guide with hex codes and contrast ratios
@@ -298,6 +358,7 @@ Tick each item as you finish it. Your ticks are saved in this browser.
    Every page has ``<!DOCTYPE html>``, ``lang``, ``<title>`` and the viewport tag
    The HTML validator shows no errors on any page
    The same menu is on every page, and every link works
+   If I started from the template, I changed at least six things (colours, fonts, layout, images, header, footer)
    File and folder names are lowercase with no spaces
    Every image has alt text, and no image is bigger than it needs to be
    The site works at 375 px wide with no sideways scrolling

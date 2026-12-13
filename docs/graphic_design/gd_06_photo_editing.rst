@@ -115,6 +115,47 @@ the pixels.
 Part 3: Cut out a subject
 -------------------------
 
+Selection tools at a glance
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A **selection** (the "marching ants") marks the part of a picture you want to
+change, copy or mask. Photoshop has several selection tools, each best for a
+different job. Tools that share a toolbar slot have a small triangle: hold the
+mouse down on the tool to see the others.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 12 58
+
+   * - Tool
+     - Key
+     - Best for
+   * - **Rectangular / Elliptical Marquee**
+     - M
+     - Boxes, circles and straight-edged shapes
+   * - **Lasso**
+     - L
+     - Drawing a rough selection freehand around something
+   * - **Polygonal Lasso**
+     - L
+     - Straight-sided objects, such as a building or a book: click from corner
+       to corner
+   * - **Magnetic Lasso**
+     - L
+     - Objects with a clear edge against the background; the line snaps to the edge
+   * - **Object Selection**
+     - W
+     - Drag a box around an object and Photoshop finds its edges
+   * - **Quick Selection**
+     - W
+     - Paint over an area and the selection grows to similar colours and edges
+   * - **Magic Wand**
+     - W
+     - Clicking one flat colour, such as a plain blue sky
+
+Hold **Shift** to add to a selection and **Alt** to take away from it.
+**Ctrl + D** removes the selection.
+
 Step 1: Select the subject
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 

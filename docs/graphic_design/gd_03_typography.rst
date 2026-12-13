@@ -17,6 +17,7 @@ Typography
 
       #. Read `Font groups`_ and `Rules for readable text`_.
       #. Read `Know your audience`_ and do `Activity: describe your audience`_.
+      #. Read `Personas`_ and `Surveys`_, then write two personas for your client.
       #. Do `Activity: fix the font chaos`_ in the layout lab.
       #. Do the `Check your understanding`_ quiz.
 
@@ -26,6 +27,7 @@ Typography
       Finished the core? Try these to stretch yourself.
 
       * Do `Activity: font pairing`_, and explain why your pair works for its audience.
+      * Do the survey in `Activity: personas and a survey`_ and use the results in your design brief.
       * Look at three posts made for different audiences, such as young children, teenagers and adults. Name the font group each one uses, and say why it suits that audience.
 
 ----
@@ -178,6 +180,68 @@ business you know).
 #. Answer the five questions in the table above for its audience.
 #. Choose a heading font and a body font for its posts.
 #. Write **two** sentences that link a choice to the audience with "because".
+
+.. _gd03-personas:
+
+Personas
+~~~~~~~~
+
+An audience is a big group of people, which is hard to design for. Designers make
+it real by inventing **personas**: made-up people who stand for typical members of
+the audience. You then ask, "Would Mia stop scrolling for this?"
+
+.. list-table:: Example persona for the skate park opening
+   :header-rows: 1
+   :widths: 32 68
+
+   * - Detail
+     - Persona: Mia
+   * - Name and age
+     - Mia, 14
+   * - School or work
+     - Year 9 student
+   * - Money to spend
+     - About $20 a week from a part-time job
+   * - Technology
+     - Has her own phone; uses Instagram and TikTok every day; skips anything slow
+   * - Interests
+     - Skating with friends, street art, music videos
+   * - What she needs
+     - To know it is free, when it starts and whether her friends are going
+
+A persona is most useful when it includes **needs** and **habits**, not only age.
+Mia skips anything slow, so the post needs a short, bold message she can read in
+two seconds.
+
+Surveys
+~~~~~~~
+
+Personas should come from **real information**, not guesses. A quick survey of
+people in the audience tells you what they actually like.
+
+* **Why survey?** You collect real data about the audience's interests and
+  preferences, instead of guessing.
+* **How results improve a design:** they show which colours, messages, images and
+  styles appeal most, and which platform people really use. For example, if most
+  people say they would come for the free food, put the free food in the heading.
+* **Good survey questions** are short and easy to answer: multiple choice, a
+  rating from 1 to 5, or "pick your favourite" from two draft designs. Add one
+  open question, such as "What would make you come?"
+* **Respect privacy.** Do not ask for names, addresses or anything personal. Tell
+  people what the answers are for, and keep them anonymous.
+
+Activity: personas and a survey
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For your social media client:
+
+#. Write **five** survey questions for people in the audience. Include at least
+   one rating question and one that compares two draft designs.
+#. Ask at least five people and tally the answers.
+#. Write **two** personas, using the table above. Make them different from each
+   other (for example a student and a parent).
+#. Write one sentence for each persona that starts: "So my posts should..."
+
 
 ----
 

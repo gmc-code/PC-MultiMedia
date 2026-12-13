@@ -8,6 +8,7 @@ What is animation?
    * Describe how animation has changed over time
    * Make a thaumatrope and a flip book to see how frames create movement
    * Name the main types of animation and give an example of each
+   * Explain why GIFs and short videos work well on social media
 
 .. container:: lesson-paths
 
@@ -16,7 +17,7 @@ What is animation?
 
       Everyone does these. They are the minimum you need for the assessment.
 
-      #. Read `Why does this work?`_ and `Frame rate`_.
+      #. Read `Why does this work?`_, `Frame rate`_ and `GIFs and video on social media`_.
       #. Make at least one thaumatrope (`Activity: make thaumatropes`_).
       #. Make the example flip book (`Activity: make a flip book`_).
       #. Do the `Check your understanding`_ quiz.
@@ -312,6 +313,29 @@ everywhere: in messages, on social media and on websites.
 
 The star GIF has 6 frames with a delay of 0.12 seconds each, so one loop lasts
 6 × 0.12 = **0.72 seconds**.
+
+GIFs and video on social media
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Businesses use short videos and GIFs on social media because moving pictures grab
+attention far better than still ones.
+
+* **Movement stops the scroll.** Our eyes are drawn to anything that moves, so an
+  animated post is noticed in a busy feed.
+* **They play by themselves.** A GIF starts and loops without anyone pressing play,
+  and it has no sound, so it still works for people scrolling with the sound off.
+* **They are short.** A few seconds suits people who scroll quickly, and the loop
+  lets them see it again.
+* **They show, not tell.** A video can show a product being used, or a GIF can show
+  a before-and-after, in less time than it takes to read a caption.
+* **They are easy to share.** Funny or useful GIFs and clips get shared and
+  reacted to, and every share shows the brand to new people for free.
+* **They show feeling.** Reaction GIFs express a mood instantly, which makes a
+  brand seem friendly and human.
+
+When you explain this in an exam, link each point to the **audience** and to what
+the business wants (more sales, more followers, more people at an event).
+
 
 ----
 

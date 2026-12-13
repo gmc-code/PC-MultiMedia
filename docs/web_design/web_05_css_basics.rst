@@ -16,7 +16,7 @@ CSS basics
 
       Everyone does these. They are the minimum you need for the assessment.
 
-      #. Read `What CSS looks like`_ and `Linking a stylesheet`_.
+      #. Read `What CSS looks like`_, `Linking a stylesheet`_ and `Three places to put CSS`_.
       #. Read `Classes and ids`_.
       #. Do `Tutorial: style your fact page`_.
       #. Get every tick in `Practise in the playground`_.
@@ -81,6 +81,127 @@ Put your CSS in its own file, such as ``style.css``. Then link it inside the
    </head>
 
 Now one CSS file can style your whole website.
+
+Three places to put CSS
+~~~~~~~~~~~~~~~~~~~~~~~
+
+A linked file is the best place for CSS, but it is not the only place. There are
+**three** ways to add CSS to a page, and you need to know all three.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 16 44 40
+
+   * - Method
+     - Where the CSS goes
+     - Example
+   * - **Inline**
+     - Inside one element, in a ``style`` attribute
+     - ``<p style="color: red;">Sale today</p>``
+   * - **Internal**
+     - Inside a ``<style>`` element in the ``<head>`` of one page
+     - ``<style> p { color: red; } </style>``
+   * - **External**
+     - In a separate ``.css`` file, linked from the ``<head>`` of every page
+     - ``<link rel="stylesheet" href="style.css">``
+
+Here is the same red paragraph done all three ways:
+
+.. code-block:: html
+
+   <!-- Inline: styles this one paragraph only -->
+   <p style="color: red;">Sale today</p>
+
+   <!-- Internal: styles every paragraph on this page -->
+   <head>
+     <style>
+       p { color: red; }
+     </style>
+   </head>
+
+   <!-- External: styles every paragraph on every page that links style.css -->
+   <head>
+     <link rel="stylesheet" href="style.css">
+   </head>
+
+Advantages and disadvantages
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 16 42 42
+
+   * - Method
+     - Advantage
+     - Disadvantage
+   * - **Inline**
+     - Quick for testing one change on one element. It beats other rules, so
+       it is easy to see the result.
+     - You must repeat it on every element, so a site-wide change means editing
+       hundreds of tags. It mixes content and presentation.
+   * - **Internal**
+     - Everything for a one-page site is in one file, which is handy for a
+       single page or a quick demo.
+     - The styles only work on that page. A second page needs its own copy, and
+       the copies soon stop matching.
+   * - **External**
+     - One file styles **every** page. Change one line and the whole site
+       updates. Pages stay consistent, the HTML stays tidy, and the browser saves
+       (caches) the file, so later pages load faster.
+     - Pages look plain if the CSS file is missing, renamed or the link path is
+       wrong. The browser needs one extra file to download the first time.
+
+.. tip::
+
+   **Which should I use?** Use an **external** stylesheet for any site with more
+   than one page. It is the professional choice, and the website assessment
+   requires it. Use internal CSS only for a one-page demo, and inline CSS only to
+   test something quickly.
+
+.. classifying::
+   :delimiter: =>
+   :bins: Inline, Internal, External
+   :instructions: Which method is being described?
+
+   A style attribute inside one tag => Inline
+   Styles one element and nothing else => Inline
+   A <style> element in the head of the page => Internal
+   Styles one page, but not the other pages of the site => Internal
+   A separate .css file joined with a <link> tag => External
+   Change one line and every page of the site updates => External
+
+.. structuredquestion:: Choosing a CSS method
+   :total-marks: 4
+
+   .. subquestion:: State one advantage and one disadvantage of using external CSS.
+      :marks: 2
+
+      .. model-answer::
+
+         Advantage: one stylesheet controls every page, so a change (such as a new
+         heading colour) only has to be made once. Disadvantage: if the CSS file is
+         missing or the link path is wrong, the pages show with no styling.
+
+      .. marking-guidance::
+
+         1 mark for a correct advantage; 1 mark for a correct disadvantage. Each
+         must say *why*, not just name a feature.
+
+   .. subquestion:: A netball club wants a 12-page website where every page has the same colours and fonts. Justify whether internal or external CSS should be used.
+      :marks: 2
+
+      .. model-answer::
+
+         External CSS should be used. All 12 pages can link to one stylesheet, so
+         every page looks the same, and a change such as a new club colour is made
+         once instead of 12 times. With internal CSS each page would need its own
+         copy, which is slow to update and easy to get out of step.
+
+      .. marking-guidance::
+
+         1 mark for choosing external CSS with a reason; 1 mark for explaining why
+         internal CSS would be worse for 12 pages.
+
 
 ----
 

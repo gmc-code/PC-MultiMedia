@@ -28,6 +28,7 @@ Lists, tables and media
 
       * Add a video or audio clip (`Video and audio`_).
       * Build `A simple form`_ with a label for every input.
+      * Do `Activity: read the code, sketch the page`_, then swap codes with a partner.
 
 ----
 
@@ -339,6 +340,81 @@ More form controls:
    <input type="color" id="colour">
 
 Radio buttons with the same ``name`` let the user pick only **one**.
+
+----
+
+Activity: read the code, sketch the page
+----------------------------------------
+
+Web designers can picture a page just by reading its HTML. Exams often test this:
+you are given some code and asked to **sketch** the page it makes.
+
+**How to sketch a page from code**
+
+#. Draw a box for the browser window. Write the ``<title>`` text on a tab at the top.
+#. Work down the ``<body>`` one element at a time. Things appear in the same
+   order as the code.
+#. Make ``<h1>`` the biggest and boldest text, ``<h2>`` a bit smaller, and
+   ``<p>`` normal size.
+#. Draw a dot for each ``<li>`` in a ``<ul>``, and a number for each one in an
+   ``<ol>``.
+#. Draw a ``<table>`` as a grid, with the ``<th>`` cells in bold.
+#. Underline links and label them "blue link". Draw images as a box with a cross
+   and write the file name or alt text in it.
+#. Label anything you cannot draw, such as colours: "red text", "navy background".
+
+**Your turn.** Read the code below. Sketch the page on paper **before** you press
+**Run**. Then run it and mark your sketch: one tick for each element that is in the
+right place and the right size.
+
+.. codeplayground:: Sketch it first
+   :editor-height: 330
+
+   --- task ---
+   Sketch the page on paper first. Then press **Run** and compare. Did you get the
+   order, the heading sizes, the bullets, the table and the link right?
+
+   --- html ---
+   <h1>Harbour Swim School</h1>
+   <p>Learn to swim in our warm indoor pool.</p>
+
+   <h2>Classes</h2>
+   <ul>
+     <li>Babies and toddlers</li>
+     <li>Kids learn to swim</li>
+     <li>Adult lessons</li>
+   </ul>
+
+   <h2>Timetable</h2>
+   <table border="1">
+     <tr><th>Class</th><th>Day</th><th>Time</th></tr>
+     <tr><td>Kids</td><td>Tuesday</td><td>4 pm</td></tr>
+     <tr><td>Adults</td><td>Thursday</td><td>7 pm</td></tr>
+   </table>
+
+   <p><a href="contact.html">Book a free trial lesson</a></p>
+
+.. dropdown:: What a full-mark sketch shows
+
+   * The big heading **Harbour Swim School** at the top, with the sentence under it.
+   * A smaller heading **Classes**, then three lines with a bullet point each.
+   * A smaller heading **Timetable**, then a grid of 3 columns and 3 rows, with
+     **Class**, **Day** and **Time** in bold on the top row.
+   * The words **Book a free trial lesson** underlined as a link at the bottom.
+
+   Common mistakes: putting the list items side by side (they stack), drawing
+   the ``<th>`` row the same as the others (it is bold), and forgetting that
+   headings, paragraphs, lists and tables each start on a new line, while a link
+   sits inside the line of text around it.
+
+.. admonition:: What happens to broken code?
+   :class: hint
+
+   Browsers try hard to show *something*. If a closing tag is missing, the
+   browser guesses where the element ends, so text can come out bold or huge by
+   mistake. If a tag is spelt wrong, such as ``<hl>``, the browser ignores the
+   tag and shows the text as plain words. In a sketch question, look for these
+   mistakes and show their effect.
 
 ----
 

@@ -9,9 +9,9 @@ designing and building your own portfolio website.
 
 .. admonition:: Assessment task
 
-   **Website portfolio.** Plan, build and test a website of at least four linked
-   pages that shows off your work from this course. See
-   :doc:`web_11_portfolio_assessment`.
+   **Website.** Plan, build and test a multi-page website: either a portfolio
+   that shows off your work from this course, or a website for a client with a
+   design brief. See :doc:`web_11_portfolio_assessment`.
 
 .. tip::
 

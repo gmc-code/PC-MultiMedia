@@ -8,6 +8,7 @@ Photoshop basics: layers and frames
    * Use layers to keep parts of a picture separate
    * Use the Timeline panel to turn layers into animation frames
    * Make your first looping GIF: a face that blinks
+   * Choose the right file type at each step, and manage your files
 
 .. container:: lesson-paths
 
@@ -18,6 +19,7 @@ Photoshop basics: layers and frames
 
       #. Follow `Tutorial: a blinking face`_ to the end and save the PSD and the GIF.
       #. Use `Try it: frames and delays`_ to see how frames and delays change the speed.
+      #. Read `File types and file management`_ and set up your project folder.
       #. Do the `Check your understanding`_ quiz.
 
    .. admonition:: Extension path
@@ -56,6 +58,11 @@ The Photoshop workspace
 .. tip::
 
    If your panels get messy, choose **Window > Workspace > Reset Essentials**.
+
+   At the bottom of the toolbar are two colour squares. The top one is the
+   **foreground** colour (what the brush and type use) and the one behind it is
+   the **background** colour. Press **D** to reset them to black and white, and
+   **X** to swap them.
 
 ----
 
@@ -251,6 +258,56 @@ Useful frame tricks
    * - Trace over the last frame
      - Lower the old layer's **Opacity** to about 30% so you can see it under
        your new drawing. Set it back to 100% when you are finished.
+
+----
+
+File types and file management
+------------------------------
+
+Making an animation uses several file types, each at a different step.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 40 48
+
+   * - Type
+     - What it is
+     - When you use it while making an animation
+   * - **PSD**
+     - Photoshop's own file. Keeps every layer, frame and setting.
+     - Your **working file**. Save it often, so you can go back and edit any
+       frame.
+   * - **PNG**
+     - A picture with lossless compression and an optional see-through
+       background.
+     - **Parts** you bring in, such as a character with no background, or a
+       single frame exported for your storyboard or folio.
+   * - **JPG**
+     - A photo with lossy compression (small file, no transparency).
+     - **Photo backgrounds** and reference pictures. Not for parts that need a
+       see-through background.
+   * - **GIF**
+     - A picture that can hold many frames and loop, with up to 256 colours.
+     - The **finished animation** you export to share on a website or social
+       media.
+
+File management
+~~~~~~~~~~~~~~~
+
+**File management** means saving, naming and organising your files so you (and
+others) can always find the right one.
+
+* **One folder per project**, with subfolders such as ``planning``, ``parts``,
+  ``working`` and ``final``.
+* **Clear names**: ``ball_bounce_v3.psd`` tells you what it is and which version.
+  ``Untitled-1.psd`` tells you nothing.
+* **Versions**: save a new numbered version before a big change, so a mistake
+  cannot wreck all your work.
+* **Back up** to the school cloud drive at the end of every lesson.
+
+Why it matters: you lose less work, you can hand in the right file on time, you
+can show your drafts as evidence of your process, and anyone working with you
+can find things.
 
 ----
 
