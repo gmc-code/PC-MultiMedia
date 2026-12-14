@@ -138,6 +138,60 @@ between cultures, so always think about your audience.
    weddings and celebrations. Do not assume your audience reads colour the same
    way you do.
 
+.. dropdown:: More colours and what they can suggest
+
+   Lighter and darker versions of a colour can send quite different messages.
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 22 78
+
+      * - Colour
+        - Often linked with
+      * - Dark red
+        - Richness, luxury, refined taste
+      * - Hot pink
+        - Excitement, playfulness, the tropics
+      * - Light pink
+        - Romance, sweetness, softness, youth
+      * - Amber / gold
+        - Autumn, tradition, history, richness
+      * - Brown
+        - Earthy, natural, wholesome, warm (think chocolate, coffee and bread)
+      * - Light green
+        - Calm, soothing, refreshing, young
+      * - Teal
+        - Serene, sophisticated, cool, water
+      * - Light blue
+        - Calm, patient, cool, peaceful
+      * - Light purple
+        - Romantic, sentimental, nostalgic
+      * - Dark grey
+        - Conservative, classic, serious, authority
+      * - Light grey
+        - Neutral, practical, calm
+      * - Ivory / cream
+        - Classic, soft, comforting, natural
+      * - Silver
+        - Sleek, modern, high-tech
+      * - Metallic gold
+        - Expensive, valuable, prestigious
+
+   Real metallic inks cannot be shown on a screen. Online, gold and silver are
+   suggested with gradients and highlights.
+
+Activity: set a mood with colour
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In Photoshop, open a simple scene (or draw one with shapes: a sky, the ground, a
+house and a tree). Make **three copies** of it and recolour each one to create a
+different mood: for example **happy**, **calm** and **scary**. Use the tables
+above to choose your colours. Under each version, write which colours you used
+and why.
+
+In film this is called **colour grading**: see
+:doc:`/animation/anim_codes_in_depth`.
+
 ----
 
 Screen colour and print colour

@@ -109,6 +109,34 @@ Three languages, three jobs
    * Search engines can understand well-structured HTML.
    * Code is easier to read, fix and share with a team.
 
+Another way to remember it: HTML is the **bones** of a page, CSS is the **skin**
+and JavaScript is the **brains**.
+
+.. classifying::
+   :delimiter: =>
+   :bins: HTML, CSS, JavaScript
+   :instructions: Which language mainly does each job on a website?
+
+   A heading => HTML
+   A paragraph => HTML
+   A list => HTML
+   An embedded video => HTML
+   The boxes where you type your login details => HTML
+   Coloured text => CSS
+   Changing the font => CSS
+   Centring text => CSS
+   A button that changes colour when you hover over it => CSS
+   Checking a payment form before it is sent => JavaScript
+   A dark mode switch => JavaScript
+   A slideshow that changes picture every few seconds => JavaScript
+
+.. note::
+
+   Some jobs can be done more than one way. A "next page" button is an HTML link,
+   styled to look like a button with CSS. Alignment and colour can be written
+   inside an HTML tag as an **inline style**, but that is still CSS. You will
+   learn the three places to put CSS in :doc:`web_05_css_basics`.
+
 ----
 
 Set up your workspace

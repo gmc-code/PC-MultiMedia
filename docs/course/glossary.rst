@@ -122,6 +122,54 @@ General design words
       How to credit a Creative Commons work: **T**\ itle, **A**\ uthor,
       **S**\ ource (where you found it) and **L**\ icence.
 
+   Antagonist
+      The character or force that stands in the way of the main character (the protagonist).
+
+   Brand
+      A name, logo, colours, tagline or a mix of these that identifies a company and its products.
+
+   Connotation
+      The deeper, cultural meaning of a code. A red rose connotes love. Compare with denotation.
+
+   Denotation
+      The literal meaning of a code: what is actually there. A red rose denotes a red flower.
+
+   Diegetic sound
+      Sound from inside the story world that the characters can hear, such as dialogue or a car radio.
+
+   Ethos
+      Persuading through trust and character, for example using an expert, a celebrity or a brand's values.
+
+   Foley
+      Everyday sounds such as footsteps and rustling clothes, recorded in a studio to match the action.
+
+   Logos
+      Persuading through logic, using facts, numbers and statistics.
+
+   Low-key lighting
+      Dark lighting with strong shadows, which suggests mystery, threat or danger.
+
+   Non-diegetic sound
+      Sound added from outside the story world that the characters cannot hear, such as background music or a voice-over.
+
+   Pathos
+      Persuading through emotion, such as sympathy, fear or excitement.
+
+   Protagonist
+      The main character of a story, who usually drives the action.
+
+   Representation
+      How people, places and ideas are shown in the media. Media texts are constructed, not windows on the world.
+
+   Stereotype
+      A simple, fixed and often unfair idea about a group of people.
+
+   Story arc
+      The shape of a story: exposition, conflict, rising action, climax, falling action and resolution.
+
+   Weasel words
+      Words such as "helps", "may" or "up to" that make a claim sound strong while promising very little.
+
 ----
 
 Animation words

@@ -336,6 +336,32 @@ attention far better than still ones.
 When you explain this in an exam, link each point to the **audience** and to what
 the business wants (more sales, more followers, more people at an event).
 
+Why is the GIF still around?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The GIF was invented in **1987** by **Steve Wilhite**, a software writer at the
+company CompuServe, who wanted a way to share images, including simple
+animations, in very small files. In 2012 "GIF" was named a **word of the year**
+by Oxford Dictionaries. Some people say "jif", some say "gif": both are used.
+
+By modern standards GIF is an old, limited format:
+
+* only **256 colours** (8-bit), so photos look grainy
+* no **semi-transparency**: a pixel is either fully see-through or not
+* files can be **larger** than a short MP4 video of the same clip
+
+So why has it lasted?
+
+* **Every browser and app supports it**, and has for decades. Newer formats such
+  as animated PNG (APNG) took years to work everywhere.
+* **Web pages could not easily play video** until HTML5 arrived in 2014, so GIFs
+  were the simplest way to show movement.
+* **GIFs are easy to make** in Photoshop, free websites and phone apps.
+
+Many "GIFs" you see on social media and sites such as GIPHY are actually short,
+silent **MP4** or **WebM** videos that loop. They can use millions of colours and
+are smaller, but people still call them GIFs.
+
 
 ----
 

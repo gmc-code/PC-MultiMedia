@@ -5,6 +5,8 @@ UX and UI design: planning a website
 .. admonition:: Learning intentions
 
    * Explain the difference between UX and UI
+   * Identify a website's purpose, and judge it by its functionality,
+     accessibility, usability and aesthetics
    * Write design criteria for a website
    * Draw a site map and wireframes
    * Compare and evaluate different design ideas
@@ -16,7 +18,9 @@ UX and UI design: planning a website
 
       Everyone does these. They are the minimum you need for the assessment.
 
-      #. Read `UX and UI`_ and `Design criteria`_.
+      #. Read `UX and UI`_, `What is a website for?`_ and `Four ways to judge a website`_.
+      #. Do `Activity: score five websites`_.
+      #. Read `Stages of building a website`_ and `Design criteria`_.
       #. Do `Activity: evaluate a real website`_ and `Activity: suggest two improvements`_.
       #. Draw a `Site map`_ and one wireframe for your portfolio (`Wireframes`_).
       #. Start your `Style guide`_.
@@ -66,6 +70,253 @@ Good UX habits
 
 ----
 
+What is a website for?
+----------------------
+
+Almost every website has one of four main **purposes**.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 18 52 30
+
+   * - Purpose
+     - What the site does
+     - Examples
+   * - **Inform**
+     - Gives specific information when you need it.
+     - The Australian Taxation Office, a weather site, a bus timetable
+   * - **Persuade**
+     - Tries to convince you to buy, vote, donate or change your mind.
+     - Online shops, political parties, charities and campaign groups
+   * - **Educate**
+     - Teaches skills or knowledge you can use in the future.
+     - Tutorials, online courses, this website
+   * - **Entertain**
+     - Is there for fun.
+     - Games, streaming and video sites
+
+Some sites mix purposes. A road safety site might have games (entertain), but the
+real reason for the games is to teach road rules (educate). Usually the **main**
+purpose is clear. A site also has a purpose for its **creator** (to make money,
+win votes, build a brand) that may be different from its purpose for the **user**.
+
+.. classifying::
+   :delimiter: =>
+   :bins: Inform, Persuade, Educate, Entertain
+   :instructions: What is the main purpose of each website?
+
+   A public transport timetable => Inform
+   A hospital's opening hours and contact page => Inform
+   A charity site asking you to donate => Persuade
+   A candidate's election website => Persuade
+   A free online coding course => Educate
+   A site of maths lessons with worked examples => Educate
+   A browser game site => Entertain
+   A site of funny animal videos => Entertain
+
+----
+
+Four ways to judge a website
+----------------------------
+
+When you evaluate a website (yours or someone else's), look at it through four
+criteria.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 18 46 36
+
+   * - Criterion
+     - What it means
+     - Signs of a problem
+   * - **Functionality**
+     - Everything the site can **do** works correctly: links go to the right
+       pages, the shopping cart adds up, videos play, images open, forms send.
+     - A link gives an **error 404** (the page does not exist), the total is
+       wrong, a video will not play.
+   * - **Accessibility**
+     - **Everyone** can use it, including people with a disability, people with
+       English as a second language and people with low tech skills. About 1 in 5
+       Australians has a disability.
+     - Images without alt text, tiny or low-contrast text, no keyboard
+       navigation, videos without captions.
+   * - **Usability**
+     - People can do what they came for **easily**. The site follows the
+       conventions users expect.
+     - The menu is hidden or in a different place on every page, it takes many
+       clicks to find anything.
+   * - **Aesthetics**
+     - How the site **looks**. People stay longer and come back to sites they
+       like the look of. Aesthetics is subjective (a matter of opinion).
+     - Clashing colours, too many fonts, a busy background behind text.
+
+Website conventions
+~~~~~~~~~~~~~~~~~~~
+
+Users expect websites to work in certain ways. Following these **conventions**
+makes a site easier to use, because people already know where to look.
+
+* A **navigation bar** across the top, the same on every page
+* The **logo** at the top left, linking back to the home page
+* A **search bar** near the top
+* **Underlined** text means a link (and only links are underlined)
+* Buttons change colour when you **hover** over them, so you know they can be
+  clicked
+* A clear **content hierarchy**: headings and subheadings show what matters most
+* **Images and video** to support the text
+* Contact details and links in the **footer** at the bottom
+
+Making a site accessible
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+#. **Alt text on images**, so screen readers (software that reads the screen
+   aloud or sends it to a Braille display) can describe them.
+#. **Text that can be enlarged** without breaking the layout.
+#. **High contrast** between text and background. Avoid thin fonts, and avoid
+   pairs such as green on red.
+#. **Keyboard navigation**: everything works without a mouse.
+#. **Accessible video and audio**: captions for people who are deaf or hard of
+   hearing, and audio description for people who are blind.
+
+See :doc:`web_08_responsive_accessibility` for how to build these.
+
+Activity: score five websites
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Choose **five** websites with different purposes (a shop, a news site, a game, a
+government site, a sports club). Copy this table and score each site from
+**1 (low)** to **5 (high)** for each criterion. It is your opinion, so give a
+reason for every low score.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 14 14 14 14 14
+
+   * - Criterion
+     - Site 1
+     - Site 2
+     - Site 3
+     - Site 4
+     - Site 5
+   * - Functionality
+     -
+     -
+     -
+     -
+     -
+   * - Accessibility
+     -
+     -
+     -
+     -
+     -
+   * - Usability
+     -
+     -
+     -
+     -
+     -
+   * - Aesthetics
+     -
+     -
+     -
+     -
+     -
+   * - Special features (online store, blog, chat, social media links)
+     -
+     -
+     -
+     -
+     -
+   * - **Total**
+     -
+     -
+     -
+     -
+     -
+
+Then choose the site you like best. Take a screenshot of its home page and list
+**four things you like** and **two things you dislike**. For example: *"It is easy
+to find the section I want. The team colours match the brand. I dislike that the
+logo is small and some sections are too big while others are too small."*
+
+.. dropdown:: Good and bad features to look for
+
+   .. list-table::
+      :header-rows: 1
+      :widths: 50 50
+
+      * - Good
+        - Bad
+      * - The background never gets in the way of the text
+        - Busy, distracting backgrounds behind text
+      * - Text is big enough to read, with a clear hierarchy
+        - Text that is too small, or long paragraphs in capitals, bold or italics
+      * - Columns of text are narrow enough to read easily on screen
+        - Text that stretches all the way across a wide screen
+      * - Navigation is easy, consistent and shows which page you are on
+        - Links that do not say where they go ("click here"), or dead links
+      * - Links are underlined and their colours match the design
+        - Underlined text that is **not** a link
+      * - Every image has alt text and loads quickly
+        - Huge images that take forever to load, or missing images
+      * - Graphics are meaningful, and animations stop by themselves
+        - Meaningless graphics and animations that never stop
+      * - One clear focal point on each page
+        - No focal point, or too many competing for attention
+      * - A large site has a search or a site map
+        - Spelling mistakes and information that is out of date
+
+----
+
+Stages of building a website
+----------------------------
+
+.. ordering:: text
+   :no-indent:
+
+   Plan and analyse: decide the purpose and the audience
+   Design: write a design brief, draw a site map and wireframes, choose colours and fonts
+   Collect content: research information, images and links from reliable sources
+   Build: write the HTML and CSS, linking every page to the home page and each other
+   Test and revise: check links, spelling, accuracy and layout on different devices
+   Maintain: update content regularly and show when it was last updated
+
+.. tip::
+
+   Testing is not a single step at the end. Test **while** you build, after every
+   new page or feature, and fix problems straight away.
+
+Writing a design brief
+~~~~~~~~~~~~~~~~~~~~~~
+
+A **design brief** is a clear statement of what you intend to build. Write it
+before you start, in three short paragraphs. It is a plan, not an advertisement.
+
+#. **The site:** its name, its **purpose** (inform, persuade, educate or entertain)
+   and its **topic**.
+#. **The audience:** who they are, what they need to know or do, and what they like
+   or dislike.
+#. **Special requirements:** anything that must be included, such as the client's
+   colours, logo or particular pages, and any permissions you need (for example
+   to use someone's photos).
+
+.. admonition:: Example design brief
+   :class: dropdown
+
+   *"Bayside Juniors" will be a website that informs families about our local
+   junior football club and persuades new players to join. It will cover teams,
+   training times, how to register and upcoming events.*
+
+   *The audience is parents of children aged 6 to 14, most of whom will visit on a
+   phone. They need to find training times and the registration link quickly.
+   They prefer clear, friendly language and photos of real players.*
+
+   *The club wants its navy and gold colours and its logo on every page. We must
+   get permission from families before using any photos of players.*
+
+----
+
 Design criteria
 ---------------
 
@@ -93,7 +344,10 @@ end. Good criteria are specific and can be tested.
 Site map
 --------
 
-A **site map** shows every page and how they link.
+A **site map** is a model of a website's content. It shows every page and how
+they link, so it helps you plan the navigation, and helps users and search
+engines find their way around. It can be drawn as a diagram (like a family
+tree), or written as a list of pages organised by topic.
 
 .. figure:: images/site_map.svg
    :width: 80%

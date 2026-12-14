@@ -41,6 +41,23 @@ study that remembers what you know, use the :doc:`glossary_flashcards`.
    Thinking and writing about your own work: what went well, what you learned, and what you would do differently next time. | Reflection
    How to credit a Creative Commons work: T\ itle, A\ uthor, S\ ource (where you found it) and L\ icence. | TASL
 
+   The character or force that stands in the way of the main character (the protagonist). | Antagonist
+   A name, logo, colours, tagline or a mix of these that identifies a company and its products. | Brand
+   The deeper, cultural meaning of a code. A red rose connotes love. Compare with denotation. | Connotation
+   The literal meaning of a code: what is actually there. A red rose denotes a red flower. | Denotation
+   Sound from inside the story world that the characters can hear, such as dialogue or a car radio. | Diegetic sound
+   Persuading through trust and character, for example using an expert, a celebrity or a brand's values. | Ethos
+   Everyday sounds such as footsteps and rustling clothes, recorded in a studio to match the action. | Foley
+   Persuading through logic, using facts, numbers and statistics. | Logos
+   Dark lighting with strong shadows, which suggests mystery, threat or danger. | Low-key lighting
+   Sound added from outside the story world that the characters cannot hear, such as background music or a voice-over. | Non-diegetic sound
+   Persuading through emotion, such as sympathy, fear or excitement. | Pathos
+   The main character of a story, who usually drives the action. | Protagonist
+   How people, places and ideas are shown in the media. Media texts are constructed, not windows on the world. | Representation
+   A simple, fixed and often unfair idea about a group of people. | Stereotype
+   The shape of a story: exposition, conflict, rising action, climax, falling action and resolution. | Story arc
+   Words such as "helps", "may" or "up to" that make a claim sound strong while promising very little. | Weasel words
+
    # Animation words
    An image file that holds several frames which play one after another and can loop forever. _____ is short for Graphics Interchange Format. | Animated GIF
    A series of still pictures shown quickly, one after another, so they seem to move. | Animation

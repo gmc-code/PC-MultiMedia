@@ -27,8 +27,10 @@ Four-week plan
      - Learn
      - Make
    * - 1
-     - :doc:`gd_01_elements_principles` and :doc:`gd_02_colour`
-     - Poster critique; colour palette for a brand
+     - :doc:`gd_00_what_is_graphic_design`, :doc:`gd_01_elements_principles`,
+       :doc:`gd_01b_advertising_persuasion` and :doc:`gd_02_colour`
+     - Brand research; poster critique; persuasion hunt; colour palette for a
+       brand
    * - 2
      - :doc:`gd_03_typography` and :doc:`gd_04_images_copyright`
      - Font pairing; find and credit Creative Commons images
@@ -51,7 +53,9 @@ templates and a planning sheet.
    :maxdepth: 1
    :caption: Graphic design pages
 
+   gd_00_what_is_graphic_design
    gd_01_elements_principles
+   gd_01b_advertising_persuasion
    gd_02_colour
    gd_03_typography
    gd_04_images_copyright

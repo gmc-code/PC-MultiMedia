@@ -104,6 +104,51 @@ Spacing words
 
 In Photoshop you change these in the **Character** panel (**Window > Character**).
 
+Print words you should know
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. list-table::
+   :header-rows: 1
+   :widths: 22 78
+
+   * - Word
+     - Meaning
+   * - **Copy**
+     - The written text that will appear in a design.
+   * - **Body text**
+     - The main paragraphs of text, as opposed to headings and captions.
+   * - **Typesetting**
+     - Arranging and laying out the copy on the page.
+   * - **Masthead**
+     - The title of a magazine or newspaper on its cover. It is usually the most
+       distinctive piece of type, and designers experiment with its font, size,
+       weight and letter spacing until it looks just right.
+   * - **Hierarchy**
+     - Using size, weight and position so the most important text is read first.
+
+Typography is a **media code**: the font alone tells the audience a lot before
+they read a single word. The best typography invites people to keep reading
+without drawing attention to itself.
+
+Activity: a font for every occasion
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Fonts change how people feel about a design more than almost any other single
+choice. In Photoshop or Word, type your school's name seven times, then change
+each line to a font that suits the situation.
+
+#. A **cursive** (script) font
+#. A **soft, light** font
+#. A **creative or unusual** font
+#. A font you would use in an **email to the principal** (different from the one
+   above)
+#. A **symbols** font (such as Wingdings or Webdings)
+#. A font that is **hard to read**
+#. A font for your **birthday party invitation**
+
+Underneath, explain which **font group** each one belongs to and why it suits (or
+does not suit) its situation.
+
 ----
 
 Rules for readable text

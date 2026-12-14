@@ -26,6 +26,9 @@ Four-week plan
    * - Week
      - Learn
      - Make
+   * - Head start
+     - :doc:`anim_00_photoshop_start`
+     - Shark in the pool; a collage of your favourite things
    * - 1
      - :doc:`anim_01_what_is_animation` and :doc:`anim_02_principles`
      - Flip book or sticky-note animation
@@ -33,7 +36,8 @@ Four-week plan
      - :doc:`anim_03_photoshop_timeline`
      - Blinking eyes GIF, then :doc:`anim_04_bouncing_ball`
    * - 3
-     - :doc:`anim_05_tweening_banner`, :doc:`anim_06_telling_a_story` and
+     - :doc:`anim_05_tweening_banner`, :doc:`anim_codes_in_depth`,
+       :doc:`anim_06_telling_a_story`, :doc:`anim_narrative_in_depth` and
        :doc:`anim_07_shots_and_angles`
      - Animated banner; plan your story and start the assessment storyboard
    * - 4
@@ -51,12 +55,15 @@ The kit has the pictures, templates and planning sheets you need for this unit.
    :maxdepth: 1
    :caption: Animation pages
 
+   anim_00_photoshop_start
    anim_01_what_is_animation
    anim_02_principles
    anim_03_photoshop_timeline
    anim_04_bouncing_ball
    anim_05_tweening_banner
+   anim_codes_in_depth
    anim_06_telling_a_story
+   anim_narrative_in_depth
    anim_07_shots_and_angles
    anim_08_gif_assessment
    anim_08_examples

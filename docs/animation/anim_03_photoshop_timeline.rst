@@ -309,6 +309,65 @@ Why it matters: you lose less work, you can hand in the right file on time, you
 can show your drafts as evidence of your process, and anyone working with you
 can find things.
 
+Compressing and zipping files
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Compression** makes a file smaller. A smaller file uploads, downloads and
+loads on a web page faster, uses less storage and fits under email and upload
+limits.
+
+* **Image compression** happens when you export. JPG uses **lossy** compression:
+  it throws away detail you are unlikely to notice. PNG and GIF use **lossless**
+  compression: nothing is lost, but the files can be bigger.
+* A **zip** file (``.zip``) squashes one or more files, or a whole folder, into a
+  single smaller file. Nothing is lost, and unzipping gives back the originals.
+  Zipping is the easiest way to hand in a project that has many files, such as a
+  website. On Windows, right-click the folder and choose **Compress to ZIP file**
+  (or **Send to > Compressed (zipped) folder**).
+
+Activity: compare file types
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Make a comparison table of **four** image file types from this list: JPG, PNG,
+GIF, SVG, TIFF, PSD. For each one, give:
+
+* its pros and cons
+* what it is suitable for
+* whether web browsers can show it
+* whether it is **raster** or **vector**
+* whether it uses **lossy** or **lossless** compression
+
+Then define these words in your own words: raster, vector, lossy, lossless. See
+:doc:`/graphic_design/gd_04_images_copyright` for help.
+
+----
+
+Extra tutorial: animated sketch effect
+--------------------------------------
+
+This GIF makes a photo look like it is being drawn by hand, with lines that
+"boil" and wiggle. It is a great way to practise layers and frames.
+
+#. Open a photo of an object with a **plain background**. If it is very large,
+   resize it with **Image > Image Size**.
+#. **Unlock** the photo layer (click the padlock) and set its **opacity** to
+   about 50% so you can trace over it. Add a white background layer underneath.
+#. Make a **new layer**. With the **Brush** tool (small, hard brush, dark colour),
+   roughly trace the main outlines of the object.
+#. Make another new layer, **hide** the first drawing (click its eye) and trace the
+   object again. Do not try to make it identical: small differences make the
+   lines wiggle.
+#. Repeat until you have about **10 drawing layers**.
+#. Optional: cut out the photo with the **Magic Wand** (select the background,
+   then **Select > Inverse** and **Add a mask**) and set its opacity back to 100%,
+   so the drawing can turn into the real photo at the end.
+#. Open the **Timeline** and choose **Create Frame Animation**. Make one frame per
+   drawing layer, showing only that drawing in each frame.
+#. Set the frame delay to about **0.1 seconds**, and the last frame (the photo) to
+   about 1 second. Press **play**.
+#. Export with **File > Export > Save for Web (Legacy)**, choose **GIF** and set
+   looping to **Forever**.
+
 ----
 
 Check your understanding
