@@ -9,6 +9,16 @@ Your first web page
    * Use headings and paragraphs
    * Find and fix simple mistakes in HTML
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Tag`: a keyword in angle brackets, such as <p>
+   * :term:`Element`: an opening tag, its content and its closing tag
+   * :term:`Attribute`: extra information in an opening tag, such as href="..."
+   * :term:`HTML`: the language for a page's content and structure
+   * :term:`Debugging`: finding and fixing mistakes in code
+   * :term:`Validator`: a tool that checks code for mistakes
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

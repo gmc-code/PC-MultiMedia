@@ -10,7 +10,6 @@ New here? Start with :doc:`intro/Intro`.
 .. toctree::
     :maxdepth: 1
     :caption: Table of Contents:
-    :numbered:
 
     intro/Intro.rst
 
@@ -54,8 +53,9 @@ New here? Start with :doc:`intro/Intro`.
     scenes/toyroom_scene.rst
 
 
-.. toctree::
-    :maxdepth: 1
-    :caption: Teacher notes:
+.. .. toctree::
+..     :maxdepth: 1
+..     :caption: Teacher notes:
+..     :hidden:
 
-    .. teacher/teacher_index.rst
+..     teacher/teacher_index.rst

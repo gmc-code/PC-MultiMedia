@@ -9,6 +9,18 @@ Elements and principles of design
    * Use design words to judge a poster or social media post
    * Identify symbolic, technical and written codes in an advertisement
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Elements of design`: the "ingredients": line, shape, colour and more
+   * :term:`Principles of design`: the "recipe": how the elements are arranged
+   * :term:`Hierarchy`: showing the most important thing first
+   * :term:`Alignment`: lining things up along an edge or centre line
+   * :term:`Proximity`: putting related things close together
+   * :term:`Repetition`: reusing colours, fonts or shapes to tie a design together
+   * :term:`Rule of thirds`: place important things on a 3 × 3 grid
+   * :term:`Media codes`: the choices a media maker uses to create meaning
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

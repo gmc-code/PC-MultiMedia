@@ -10,6 +10,17 @@ Photoshop basics: layers and frames
    * Make your first looping GIF: a face that blinks
    * Choose the right file type at each step, and manage your files
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Layer`: a see-through sheet that holds one part of an image
+   * :term:`Timeline`: the Photoshop panel that shows your frames in order
+   * :term:`Frame`: one still picture in an animation
+   * :term:`Delay`: how long a frame stays on screen
+   * :term:`Loop`: an animation that plays again from the start
+   * :term:`Animated GIF`: an image file whose frames play in a loop
+   * :term:`File management`: naming, saving and organising files so you can find them
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

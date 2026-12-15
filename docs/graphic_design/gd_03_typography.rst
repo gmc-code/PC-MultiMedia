@@ -8,6 +8,18 @@ Typography
    * Use spacing words: kerning, tracking and leading
    * Pair fonts and use hierarchy to make text easy to read
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Typography`: the style and arrangement of text
+   * :term:`Serif`: a font with small "feet" on the letters
+   * :term:`Sans serif`: a font without "feet"
+   * :term:`Kerning`: the space between two particular letters
+   * :term:`Tracking`: the even space between all the letters
+   * :term:`Leading`: the space between lines of text
+   * :term:`Font pairing`: two fonts that work well together
+   * :term:`Hierarchy`: showing the most important thing first
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

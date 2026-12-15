@@ -9,6 +9,16 @@ Images, file types and copyright
    * Use other people's images legally and give credit
    * Think about the ethics of editing photos
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Raster image`: a picture made of pixels; it blurs when enlarged
+   * :term:`Vector image`: a picture made of lines and curves; it stays sharp at any size
+   * :term:`Resolution`: how many pixels an image has
+   * :term:`Copyright`: a creator's legal right to control how their work is used
+   * :term:`Creative Commons`: licences that let you reuse work if you follow the rules
+   * :term:`TASL`: Title, Author, Source, Licence: how to credit a CC work
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

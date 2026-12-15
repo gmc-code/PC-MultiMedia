@@ -11,6 +11,18 @@ Media codes and conventions in depth
      sound, special effects and colour create meaning for an audience
    * Write an analysis that names a code, describes it and explains its effect
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Media codes`: the choices a media maker uses to create meaning
+   * :term:`Convention`: a usual way a type of media is made
+   * :term:`Denotation`: the literal meaning of a code
+   * :term:`Connotation`: the deeper, cultural meaning of a code
+   * :term:`Mise en scène`: everything placed in the frame
+   * :term:`Diegetic sound`: sound the characters can hear
+   * :term:`Non-diegetic sound`: sound added that the characters cannot hear
+   * :term:`Low-key lighting`: dark lighting with strong shadows
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

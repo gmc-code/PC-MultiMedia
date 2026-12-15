@@ -12,6 +12,18 @@ Narrative and media conventions in depth
      sequences, hyperlinking, mounting and framing
    * Explain what **representation** and **stereotypes** are
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Story`: every event, in the order it happened
+   * :term:`Plot`: the events in the order the audience sees them
+   * :term:`Story arc`: the shape of a story, from exposition to resolution
+   * :term:`Protagonist`: the main character
+   * :term:`Cause and effect`: one event leads to the next
+   * :term:`Point of view`: whose eyes the audience sees the story through
+   * :term:`Representation`: how people, places and ideas are shown in the media
+   * :term:`Stereotype`: a simple, fixed and often unfair idea about a group
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

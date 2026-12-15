@@ -9,6 +9,17 @@ CSS basics
    * Style text, colours and backgrounds
    * Use classes and ids to style particular elements
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`CSS`: the language for how a page looks
+   * :term:`External CSS`: CSS in a separate .css file linked to every page
+   * :term:`Selector`: the part of a CSS rule that chooses what to style
+   * :term:`Property`: the thing you are changing, such as color
+   * :term:`Class`: a name for a group of elements, styled with .name
+   * :term:`ID`: a unique name for one element, styled with #name
+   * :term:`Debugging`: finding and fixing mistakes in code
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

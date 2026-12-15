@@ -9,6 +9,17 @@ How the web works
    * Explain why content, structure and presentation are kept separate
    * Set up a folder and code editor for web design
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Browser`: the program you use to view websites
+   * :term:`Server`: a computer that sends website files to your browser
+   * :term:`URL`: a web address
+   * :term:`HTML`: the language for a page's content and structure
+   * :term:`CSS`: the language for how a page looks
+   * :term:`JavaScript`: the language that makes pages interactive
+   * :term:`Code editor`: a program for writing code, such as VS Code
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

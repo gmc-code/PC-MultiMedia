@@ -9,6 +9,16 @@ Tutorial: tweening and an animated banner
    * Combine text and pictures in an animated banner
    * Export a GIF that is a sensible file size
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Tween`: an in-between frame that Photoshop can make for you
+   * :term:`Keyframe`: a frame that shows the start or end of a movement
+   * :term:`Opacity`: how see-through a layer is
+   * :term:`Frame`: one still picture in an animation
+   * :term:`Animated GIF`: an image file whose frames play in a loop
+   * :term:`Loop`: an animation that plays again from the start
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

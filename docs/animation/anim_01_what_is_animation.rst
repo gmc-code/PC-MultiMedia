@@ -10,6 +10,17 @@ What is animation?
    * Name the main types of animation and give an example of each
    * Explain why GIFs and short videos work well on social media
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Animation`: still pictures shown quickly so they seem to move
+   * :term:`Frame`: one still picture in an animation
+   * :term:`Frame rate`: how many frames are shown each second (fps)
+   * :term:`Beta movement`: the brain fills in movement between still pictures
+   * :term:`Persistence of vision`: an old, wrong idea about why animation works
+   * :term:`Thaumatrope`: a spinning disc that joins two pictures into one
+   * :term:`Animated GIF`: an image file whose frames play in a loop
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

@@ -8,6 +8,13 @@ Page layout: semantic HTML and flexbox
    * Use flexbox to place items in a row or column
    * Build a navigation bar and a row of cards
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Semantic HTML`: tags that describe meaning, such as <nav>
+   * :term:`Flexbox`: a CSS tool that puts boxes in a row or column
+   * :term:`Class`: a name for a group of elements, styled with .name
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

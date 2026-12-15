@@ -9,6 +9,16 @@ Head start: getting going in Photoshop
    * Select, cut out, move and resize parts of a picture using layers
    * Make a collage with no blank space and save it in the right file type
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Raster image`: a picture made of pixels; it blurs when enlarged
+   * :term:`Vector image`: a picture made of lines and curves; it stays sharp at any size
+   * :term:`Layer`: a see-through sheet that holds one part of an image
+   * :term:`Selection`: an area marked with "marching ants" so only that part changes
+   * :term:`Mask`: hides parts of a layer without deleting them
+   * :term:`Non-destructive editing`: editing you can undo or change later
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

@@ -9,6 +9,17 @@ Shots, angles and framing for your GIF
    * Frame a picture so the audience looks in the right place
    * Label a storyboard with shot sizes, angles and timing
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Shot size`: how much of the subject fills the frame
+   * :term:`Camera angle`: how high or low the camera is
+   * :term:`Pan`: the camera turns left or right
+   * :term:`Zoom`: the subject seems to get closer or further away
+   * :term:`Transition`: how one shot moves to the next (cut, fade, wipe)
+   * :term:`Rule of thirds`: place important things on a 3 × 3 grid
+   * :term:`Storyboard`: sketches that plan each part of an animation
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

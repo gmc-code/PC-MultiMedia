@@ -9,6 +9,15 @@ Links and images
    * Add images with useful alt text
    * Use relative file paths correctly
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Attribute`: extra information in an opening tag, such as href="..."
+   * :term:`Hyperlink`: clickable text or an image that goes to another page
+   * :term:`File path`: the address of a file, such as images/dog.jpg
+   * :term:`Alt text`: a short description of an image for screen readers
+   * :term:`URL`: a web address
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

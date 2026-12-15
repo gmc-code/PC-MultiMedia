@@ -8,6 +8,17 @@ The principles of animation
    * Spot the principles in animations you watch
    * Plan to use the principles in your own GIF
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Squash and stretch`: squashing and stretching to show weight and speed
+   * :term:`Anticipation`: a small movement that gets ready for the main action
+   * :term:`Easing`: speeding up and slowing down gradually
+   * :term:`Arc`: most natural movement follows a curved path
+   * :term:`Follow through`: loose parts keep moving after the body stops
+   * :term:`Timing`: the number of frames and delays used for an action
+   * :term:`Spacing`: how far an object moves between frames
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

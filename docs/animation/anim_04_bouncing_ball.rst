@@ -8,6 +8,17 @@ Tutorial: a bouncing ball
    * Show **squash and stretch**, **timing** and **slow in and slow out**
    * Move layers between frames to create movement
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Pose to pose`: draw the key positions first, then fill in between
+   * :term:`Squash and stretch`: squashing and stretching to show weight and speed
+   * :term:`Timing`: the number of frames and delays used for an action
+   * :term:`Spacing`: how far an object moves between frames
+   * :term:`Easing`: speeding up and slowing down gradually
+   * :term:`Frame`: one still picture in an animation
+   * :term:`Delay`: how long a frame stays on screen
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

@@ -10,6 +10,16 @@ Writing reflections and evaluations
    * Back up your judgements with evidence
    * Turn a weak answer into a strong one
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Describe`: say what something is like
+   * :term:`Explain`: say how or why, giving reasons
+   * :term:`Evaluate`: judge how well something works, using evidence
+   * :term:`Evidence`: facts or examples that back up a judgement
+   * :term:`Reflection`: writing about what went well and what you would change
+   * :term:`Criteria`: the rules used to judge whether a design is successful
+
 Every assessment in this course ends with a written **reflection** or
 **evaluation**. **Evaluation** is one of the four things your teacher marks (see
 the :doc:`course_overview`). Good writing here can lift your grade, even if your

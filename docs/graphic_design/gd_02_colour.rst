@@ -9,6 +9,18 @@ Colour
    * Read and use hex colour codes
    * Choose colours that suit a purpose and audience
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Colour wheel`: a circle that shows how colours relate
+   * :term:`Complementary colours`: colours opposite each other on the wheel
+   * :term:`Analogous colours`: colours next to each other on the wheel
+   * :term:`RGB`: the colours of light that screens use
+   * :term:`CMYK`: the ink colours used for printing
+   * :term:`Hex code`: a colour written as # and six digits, such as #1F3B63
+   * :term:`Contrast ratio`: how readable text is on its background
+   * :term:`Mood board`: a collage that shows the look and feel of a design
+
 .. container:: lesson-paths
 
    .. admonition:: Core path
@@ -59,8 +71,9 @@ Words about colour
 ~~~~~~~~~~~~~~~~~~
 
 * **Hue**: the name of the colour (red, blue, green).
-* **Tint**: a hue with white added (pink is a tint of red).
-* **Shade**: a hue with black added (maroon is a shade of red).
+* :term:`Tint`: a hue with white added, so it is lighter (pink is a tint of red).
+* :term:`Shade`: a hue with black added, so it is darker (maroon is a shade of red).
+* :term:`Tone`: a hue with grey added, so it is duller (dusty rose is a tone of red).
 * **Saturation**: how bright and strong (saturated) or dull and grey the colour is.
 * **Warm colours**: reds, oranges, yellows. They feel energetic and seem to come
   forward.
@@ -92,7 +105,7 @@ or grey).
      - Three colours **evenly spaced** around the wheel (red, yellow, blue)
      - Lively, playful
    * - **Monochromatic**
-     - Tints and shades of **one** hue
+     - Tints, shades and tones of **one** hue
      - Simple, elegant
 
 .. figure:: images/colour_schemes.svg
@@ -384,7 +397,7 @@ Check your understanding
       [x] tint | Yes.
       [ ] shade | A shade has black added.
       [ ] hue | Hue is the colour name.
-      [ ] tone | Not the word we used.
+      [ ] tone | A tone has grey added.
 
    .. multichoice::
 

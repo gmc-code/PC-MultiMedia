@@ -9,6 +9,17 @@ Tutorial: design a social media post
    * Line things up with guides and the align tools
    * Follow a client's brand guide
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Brand guide`: rules for a brand's logo, colours and fonts
+   * :term:`Clipping mask`: shows a layer only inside the shape of the layer below
+   * :term:`Layer`: a see-through sheet that holds one part of an image
+   * :term:`Alignment`: lining things up along an edge or centre line
+   * :term:`Call to action`: words that tell the audience what to do next
+   * :term:`Hierarchy`: showing the most important thing first
+   * :term:`Feedback`: comments from others, used to improve your work
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

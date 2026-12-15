@@ -9,6 +9,15 @@ Responsive design and accessibility
    * Make images flexible
    * Check a page for accessibility problems
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Responsive design`: a website that works on any screen size
+   * :term:`Media query`: a CSS rule for certain screen sizes
+   * :term:`Accessibility`: making websites that everyone can use
+   * :term:`Alt text`: a short description of an image for screen readers
+   * :term:`Contrast ratio`: how readable text is on its background
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

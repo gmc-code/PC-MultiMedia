@@ -10,6 +10,18 @@ Adding interactivity with JavaScript
    * Build a dark mode button and a clickable image gallery
    * Use the browser console to find and fix errors
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`JavaScript`: the language that makes pages interactive
+   * :term:`Variable`: a named container that stores a value
+   * :term:`Function`: a named block of code you can use again
+   * :term:`Event`: an action on a page, such as a click
+   * :term:`DOM`: the browser's model of the page, which JavaScript can change
+   * :term:`Property`: the thing you are changing, such as color
+   * :term:`Method`: an action an object can do
+   * :term:`Console`: the developer tools panel that shows JavaScript errors
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

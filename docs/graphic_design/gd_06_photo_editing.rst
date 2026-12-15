@@ -9,6 +9,15 @@ Tutorial: fixing photos
    * Select a subject and remove its background with a **layer mask**
    * Explain the difference between destructive and non-destructive editing
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Non-destructive editing`: editing you can undo or change later
+   * :term:`Adjustment layer`: changes colour or brightness without changing pixels
+   * :term:`Mask`: hides parts of a layer without deleting them
+   * :term:`Selection`: an area marked with "marching ants" so only that part changes
+   * :term:`Layer`: a see-through sheet that holds one part of an image
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

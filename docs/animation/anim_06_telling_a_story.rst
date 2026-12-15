@@ -9,6 +9,16 @@ Telling a story in a GIF
    * Use **cause and effect**, **point of view** and **time** to make a GIF easy to follow
    * Choose colours, settings, props and text that send the right message
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Media codes`: the choices a media maker uses to create meaning
+   * :term:`Convention`: a usual way a type of media is made
+   * :term:`Symbolic code`: something that stands for an idea or feeling
+   * :term:`Written code`: the words in a media product
+   * :term:`Cause and effect`: one event leads to the next
+   * :term:`Point of view`: whose eyes the audience sees the story through
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

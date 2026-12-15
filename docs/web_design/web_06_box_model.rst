@@ -9,6 +9,16 @@ The box model
    * Control width and centre content on the page
    * Tell block elements and inline elements apart
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Box model`: content, padding, border and margin around every element
+   * :term:`Padding`: space inside an element, around its content
+   * :term:`Margin`: space outside an element's border
+   * :term:`Block element`: starts on a new line and fills the width
+   * :term:`Inline element`: sits inside a line of text
+   * :term:`Element`: an opening tag, its content and its closing tag
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

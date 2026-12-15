@@ -17,8 +17,8 @@ that remember what you know), or do a quick review with the
 
 ----
 
-General design words
---------------------
+General design and media words
+------------------------------
 
 .. glossary::
    :sorted:
@@ -32,8 +32,8 @@ General design words
       example, most ads end with the logo and a call to action.
 
    File management
-      Naming, saving, versioning and organising files in clear folders so the
-      right file can always be found.
+      The practice of naming, saving, versioning and organising files in clear
+      folders so the right file can always be found.
 
    Media codes
       The choices a media maker uses to create meaning. There are **symbolic**,
@@ -52,24 +52,26 @@ General design words
       what the audience likes and needs.
 
    Symbolic code
-      Something in a picture that stands for an idea or feeling, such as a
-      colour, a prop, a setting or a facial expression.
+      A type of media code: something in a picture or video that stands for an
+      idea or feeling, such as a colour, a prop, a setting or a facial
+      expression.
 
    Target audience
-      The particular group of people a product or message is aimed at, described
-      by age, interests and habits.
+      The specific group of people a product or message is designed for,
+      described by age, interests and habits (for example, "students aged 12 to
+      18 who use Instagram").
 
    Technical code
-      How a picture or video is made, such as the camera shot, angle, lighting,
-      editing, sound and special effects.
+      A type of media code that covers how a picture or video is made, such as
+      the camera shot, angle, lighting, editing, sound and special effects.
 
    Written code
-      The words and graphics in a media product, such as the headline, slogan,
-      fonts, logo and call to action.
+      A type of media code: the written language in a media product, such as the
+      headline, slogan, captions, fonts and call to action.
 
    Audience
-      The people a product is made for. For example, "students aged 12 to 18 who
-      use Instagram". Every design choice should suit the audience.
+      The people who view, read or use a media product. Every design choice
+      should suit the audience.
 
    Client
       The person or organisation you are designing for. They give you the
@@ -82,7 +84,8 @@ General design words
 
    Creative Commons
       Licences that let creators share their work for others to use, as long as
-      the rules are followed. Most need you to give credit. Short form: CC.
+      the rules are followed. All CC licences require you to give credit. Short
+      form: CC.
 
    Criteria
       The rules used to judge whether a design is successful. Good criteria are
@@ -98,29 +101,29 @@ General design words
 
    Evaluate
       To judge how well something works, using evidence, and to suggest
-      improvements. See :doc:`writing_evaluations`.
+      improvements.
 
    Feedback
       Comments from other people about your work, used to improve it.
 
    Iteration
-      Making a version, testing it, then improving it and repeating. Each new
-      version is an iteration.
+      One round of a repeating cycle: make a version, test it, then improve it.
+      Each new version is an iteration.
 
    Mock-up
       A realistic picture of how a finished design will look, such as a post shown
       on a phone screen.
 
    Purpose
-      What a product is for: to inform, persuade, entertain or teach.
+      The reason a product is made: to inform, persuade, entertain or teach.
 
    Reflection
-      Thinking and writing about your own work: what went well, what you
-      learned, and what you would do differently next time.
+      A piece of writing where you think about your own work: what went well,
+      what you learned, and what you would do differently next time.
 
    TASL
-      How to credit a Creative Commons work: **T**\ itle, **A**\ uthor,
-      **S**\ ource (where you found it) and **L**\ icence.
+      An acronym for crediting a Creative Commons work:
+      **T**\ itle, **A**\ uthor, **S**\ ource (where you found it) and **L**\ icence.
 
    Antagonist
       The character or force that stands in the way of the main character (the protagonist).
@@ -129,37 +132,45 @@ General design words
       A name, logo, colours, tagline or a mix of these that identifies a company and its products.
 
    Connotation
-      The deeper, cultural meaning of a code. A red rose connotes love. Compare with denotation.
+      The deeper, cultural meaning of a code. For example, a red rose suggests love.
 
    Denotation
-      The literal meaning of a code: what is actually there. A red rose denotes a red flower.
+      The literal meaning of a code: what is actually there. For example, a red rose is literally a red flower.
 
    Diegetic sound
       Sound from inside the story world that the characters can hear, such as dialogue or a car radio.
 
    Ethos
-      Persuading through trust and character, for example using an expert, a celebrity or a brand's values.
+      A persuasive technique that builds trust by showing credibility or
+      expertise, for example featuring a qualified expert, a celebrity the
+      audience admires, or a brand's values.
 
    Foley
-      Everyday sounds such as footsteps and rustling clothes, recorded in a studio to match the action.
+      A technique for making everyday sound effects, such as footsteps or
+      rustling clothes, using props in a studio and recording them in time with
+      the action on screen.
 
    Logos
-      Persuading through logic, using facts, numbers and statistics.
+      A persuasive technique that appeals to logic, using facts, numbers and
+      statistics (not the plural of a brand logo).
 
    Low-key lighting
-      Dark lighting with strong shadows, which suggests mystery, threat or danger.
+      A lighting technique that keeps most of the frame dark, with strong
+      shadows, to suggest mystery, threat or danger.
 
    Non-diegetic sound
       Sound added from outside the story world that the characters cannot hear, such as background music or a voice-over.
 
    Pathos
-      Persuading through emotion, such as sympathy, fear or excitement.
+      A persuasive technique that appeals to emotion, such as sympathy, fear or
+      excitement.
 
    Protagonist
       The main character of a story, who usually drives the action.
 
    Representation
-      How people, places and ideas are shown in the media. Media texts are constructed, not windows on the world.
+      A key media concept: how people, places and ideas are shown in the media.
+      Media texts are constructed, not windows on the world.
 
    Stereotype
       A simple, fixed and often unfair idea about a group of people.
@@ -168,7 +179,41 @@ General design words
       The shape of a story: exposition, conflict, rising action, climax, falling action and resolution.
 
    Weasel words
-      Words such as "helps", "may" or "up to" that make a claim sound strong while promising very little.
+      A persuasive technique that uses vague terms such as "helps", "may" or "up
+      to" to make a claim sound strong while promising very little.
+
+   Story
+      Every event in a narrative, in the order it happened, including events the
+      audience only hears about or works out.
+
+   Plot
+      The events of a narrative in the order the audience actually sees them.
+
+   Cause and effect
+      A narrative convention: one event (the cause) leads to another (the
+      effect), which helps the audience follow the story.
+
+   Point of view
+      A narrative convention: whose eyes the audience sees the story through, or
+      whose side of the story is told.
+
+   Rule of thirds
+      A composition guideline that splits the frame into a 3 × 3 grid and places
+      the important parts on the lines or where they cross.
+
+   Mood board
+      A planning tool: a collage of colours, images, fonts and textures that
+      shows the look and feel of a design.
+
+   Describe
+      A question word: say what something is like, giving its main features.
+
+   Explain
+      A question word: say how or why something happens, giving reasons.
+
+   Evidence
+      Facts, examples or results that back up a judgement, such as feedback,
+      test results or a quote from the brief.
 
 ----
 
@@ -187,87 +232,112 @@ Animation words
       to move.
 
    Anticipation
-      A small movement that gets the audience ready for the main action, such as
-      a character crouching before a jump.
+      An animation technique where a small movement gets the audience ready for
+      the main action, such as a character crouching before a jump.
 
    Arc
-      A curved path. Most natural movements follow an arc, not a straight line.
+      An animation principle: most natural movements follow a curved path, not a straight line.
 
    Camera angle
-      How high or low the "camera" is when it looks at the subject: high angle,
-      eye level, low angle, bird's-eye view or worm's-eye view.
+      A technical code that shows how high or low the "camera" is when it looks
+      at the subject, such as high angle, eye level, low angle, bird's-eye view
+      or worm's-eye view.
 
    Delay
-      How long a frame stays on screen before the next one, set under each frame
-      in the Photoshop Timeline. For example, 0.1 seconds.
+      A Photoshop Timeline setting for how long a frame stays on screen before
+      the next one, such as 0.1 seconds. It is set under each frame.
 
    Easing
-      Speeding up and slowing down gradually, instead of moving at one constant
-      speed. Also called **slow in and slow out**.
+      An animation technique where an object speeds up and slows down gradually,
+      instead of moving at one constant speed. Also called **slow in and slow
+      out**.
 
    Follow through
-      Parts that keep moving after the main body stops, such as hair or a tail.
+      An animation technique where loose parts, such as hair or a tail, keep
+      moving after the main body stops.
 
    Frame
       One still picture in an animation.
 
    Frame rate
-      How many frames are shown each second, written as fps (frames per second).
-      More frames per second looks smoother.
+      The speed of an animation: how many frames are shown each second, written
+      as fps (frames per second). A higher frame rate looks smoother.
 
    Keyframe
       An important frame that shows the start or end of a movement. The frames in
       between are tweens.
 
    Loop
-      When an animation goes back to the start and plays again. A smooth loop has
-      a last frame that leads back into the first.
+      A playback setting where an animation goes back to the start and plays
+      again. A smooth loop has a last frame that leads back into the first.
 
    Onion skin
-      Showing faded copies of the frames before (and after) the one you are
-      drawing, so you can keep your spacing even.
+      A drawing technique (and Photoshop Timeline setting) that shows faded
+      copies of the frames before (and after) the one you are drawing, so you
+      can keep your spacing even.
 
    Persistence of vision
       An old idea that each picture "lingers" on the eye until the next one
       arrives. Scientists now know this is **not** why animation works: the
-      brain works out the movement (see **beta movement**).
+      brain works out the movement.
 
    Beta movement
-      Seeing one object move when still pictures are shown quickly, one after
-      another, in slightly different places. The brain fills in the path. This
-      is the real reason animation looks like it moves.
+      An optical illusion where one object seems to move when still pictures are
+      shown quickly, one after another, in slightly different places. The brain
+      fills in the path. This is the real reason animation looks like it moves.
 
    Shot size
-      How much of the subject fills the frame: extreme long shot (ELS), long shot
-      (LS), medium shot (MS), close-up (CU) and extreme close-up (ECU).
+      A technical code that shows how much of the subject fills the frame, such
+      as extreme long shot (ELS), long shot (LS), medium shot (MS), close-up
+      (CU) and extreme close-up (ECU).
 
    Spacing
-      How far an object moves between one frame and the next. Small spacing looks
-      slow; large spacing looks fast.
+      An animation principle: how far an object moves between one frame and the
+      next. Small spacing looks slow; large spacing looks fast.
 
    Squash and stretch
-      Making an object squash flat when it hits something and stretch when it
-      moves fast, to make it look soft or bouncy.
+      An animation technique that makes an object squash flat when it hits
+      something and stretch when it moves fast, to make it look soft or bouncy.
 
    Storyboard
       A set of sketches, like a comic strip, that plans what happens in each part
       of an animation.
 
    Thaumatrope
-      An old optical toy: a disc with a picture on each side that seem to join
-      into one picture when the disc spins fast.
+      An old optical toy: a disc with two pictures, one on each side, that seem
+      to join into one picture when the disc spins fast.
 
    Timeline
       The panel in Photoshop that shows the frames of an animation in order, with
       the delay under each frame.
 
    Timing
-      The number of frames, and the delays, used for an action. Timing shows how
-      fast, heavy or light something is.
+      An animation principle: the number of frames, and the delays, used for an
+      action. Timing shows how fast, heavy or light something is.
 
    Tween
       A frame in between two keyframes. Photoshop can make tweens for position,
       opacity and effects. Short for "in-between".
+
+   Pose to pose
+      An animation technique where you draw the key positions first, then fill
+      in the frames between them.
+
+   Opacity
+      A layer setting that controls how see-through a layer is, from 0%
+      (invisible) to 100% (solid). Animating it makes a fade.
+
+   Pan
+      A camera movement where the camera turns left or right from one spot, to
+      follow action or show a wide scene.
+
+   Zoom
+      A camera effect where the subject seems to get closer or further away
+      because the picture is made bigger or smaller.
+
+   Transition
+      An editing technique for moving from one shot to the next, such as a cut,
+      fade or wipe.
 
 ----
 
@@ -279,7 +349,7 @@ Graphic design words
 
    Raster image
       A picture made of a grid of pixels, such as a photo. It goes blurry or
-      blocky when it is made much bigger. JPG, PNG, GIF and PSD are raster.
+      blocky when it is made much bigger. JPG, PNG and GIF are raster formats.
 
    Selection
       An area of a picture marked with "marching ants" so only that part is
@@ -288,19 +358,20 @@ Graphic design words
 
    Vector image
       A picture made of points, lines and curves worked out with maths. It stays
-      sharp at any size. SVG and AI are vector.
+      sharp at any size. SVG and AI are vector formats.
 
    Alignment
-      Lining things up along an edge or centre line so the design looks neat and
-      organised.
+      A principle of design: lining things up along an edge or centre line so
+      the design looks neat and organised.
 
    Analogous colours
-      Colours next to each other on the colour wheel, such as blue, blue-green and
-      green. They look calm and natural together.
+      A colour scheme that uses colours next to each other on the colour wheel,
+      such as blue, blue-green and green. They look calm and natural together.
 
    Balance
-      How the visual "weight" of elements is spread across a design. It can be
-      symmetrical (the same on both sides) or asymmetrical.
+      A principle of design: how the visual "weight" of elements is spread
+      across a design. It can be symmetrical (the same on both sides) or
+      asymmetrical (different on each side, but still feeling even).
 
    Brand guide
       Rules for how a brand looks: its logo, colours (hex codes) and fonts.
@@ -310,19 +381,19 @@ Graphic design words
       **Order now**.
 
    CMYK
-      Cyan, magenta, yellow and black (K): the ink colours used for printing.
+      Cyan, magenta, yellow and key (black): the ink colours used for printing.
 
    Colour wheel
       A circle of colours that shows how colours relate to each other.
 
    Complementary colours
-      Colours opposite each other on the colour wheel, such as blue and orange.
-      They stand out strongly against each other.
+      A colour scheme that uses colours opposite each other on the colour wheel,
+      such as blue and orange. They stand out strongly against each other.
 
    Contrast
-      Making things different (in size, colour, weight or shape) so they stand out.
-      For text, contrast also means how different the text colour is from its
-      background, measured as a **contrast ratio**.
+      A principle of design: making things different (in size, colour, weight or
+      shape) so they stand out. For text, contrast also means how different the
+      text colour is from its background, measured as a **contrast ratio**.
 
    Contrast ratio
       A number that shows how readable text is on its background, from 1 : 1 (no
@@ -333,52 +404,70 @@ Graphic design words
       space, form, value and typography.
 
    Value
-      How light or dark something is.
+      An element of design: how light or dark a colour or area is.
 
    Emphasis
-      Making one part of a design stand out as the focal point.
+      A principle of design: making one part of a design stand out as the focal
+      point.
 
    Font pairing
-      Choosing two fonts that work well together, usually one for headings and one
-      for body text.
+      A typography technique: choosing two fonts that work well together,
+      usually one for headings and one for body text.
 
    Hex code
-      A colour written as ``#`` and six characters, such as ``#1F3B63``. The pairs
-      give the amount of red, green and blue.
+      A colour written as ``#`` and six hexadecimal digits (``0–9`` and ``A–F``),
+      such as ``#1F3B63``. The pairs give the amount of red, green and blue.
 
    Hierarchy
-      Arranging elements so the audience sees the most important thing first, then
-      the next, and so on. Size, colour and position create hierarchy.
+      A principle of design: arranging elements so the audience sees the most
+      important thing first, then the next, and so on. Size, colour and position
+      create hierarchy.
 
    Layer
       A see-through sheet in Photoshop that holds part of an image. Layers let you
       change one part without changing the rest.
 
    Mask
-      A Photoshop tool that hides parts of a layer without deleting them. Black
-      hides and white shows.
+      A Photoshop feature that hides parts of a layer without deleting them.
+      Black hides and white shows.
 
    Monochromatic
-      Using shades, tints and tones of a single colour.
+      A colour scheme that uses :term:`shades <Shade>`, :term:`tints <Tint>` and
+      :term:`tones <Tone>` of a single colour.
+
+   Shade
+      A colour with black added, which makes it darker and deeper. For example,
+      navy is a shade of blue and maroon is a shade of red.
+
+   Tint
+      A colour with white added, which makes it lighter and softer. For example,
+      sky blue is a tint of blue and pink is a tint of red.
+
+   Tone
+      A colour with grey added, which makes it duller and more muted. For
+      example, slate blue is a tone of blue and dusty rose is a tone of red.
 
    Non-destructive editing
-      Editing in a way that can be undone or changed later, such as adjustment
-      layers and masks, instead of changing the original pixels.
+      An editing technique that lets you undo or change your work later, such as
+      using adjustment layers and masks, instead of changing the original
+      pixels.
 
    Principles of design
       The ways elements are arranged: balance, contrast, alignment, repetition,
       proximity, hierarchy, emphasis, white space and unity.
 
    Proximity
-      Putting related things close together so the audience sees them as a group.
+      A principle of design: putting related things close together so the
+      audience sees them as a group.
 
    Repetition
-      Using the same colours, fonts or shapes again to tie a design (or a set of
-      designs) together.
+      A principle of design: using the same colours, fonts or shapes again to
+      tie a design (or a set of designs) together.
 
    Resolution
-      How many pixels an image has, such as 1080 × 1080. More pixels show more
-      detail.
+      How many pixels an image has (pixel dimensions, such as 1080 × 1080) or how
+      tightly pixels are packed for print (pixels per inch, or ppi). More pixels
+      show more detail.
 
    RGB
       Red, green and blue: the colours of light that screens use. Design for
@@ -393,14 +482,37 @@ Graphic design words
       New Roman.
 
    Typography
-      The style and arrangement of text: the fonts, sizes, spacing and layout.
+      An element of design: the style and arrangement of text, including the
+      fonts, sizes, spacing and layout.
 
    Unity
-      When all parts of a design look like they belong together.
+      A principle of design: the feeling that all parts of a design belong
+      together.
 
    White space
-      Empty space around and between elements. It gives a design room to breathe
-      and makes it easier to read. It does not have to be white.
+      A principle of design: empty space around and between elements. It gives a
+      design room to breathe and makes it easier to read. It does not have to be
+      white.
+
+   Clipping mask
+      A Photoshop feature that uses the shape of one layer to control what shows
+      of the layer above it. For example, clip a photo to a circle shape, and the
+      photo appears only inside the circle.
+
+   Adjustment layer
+      A Photoshop feature that changes the colour or brightness of the layers
+      below without changing their pixels. It can be edited or deleted at any
+      time.
+
+   Kerning
+      A typography setting: the space between two particular letters.
+
+   Tracking
+      A typography setting: the even space between all the letters in a word or
+      line.
+
+   Leading
+      A typography setting: the space between lines of text. Say it "ledding".
 
 ----
 
@@ -423,15 +535,15 @@ Web design words
       that page only.
 
    Accessibility
-      Making websites that everyone can use, including people who use screen
-      readers, a keyboard only, or who are colour blind.
+      A design goal: making websites that everyone can use, including people who
+      use screen readers, a keyboard only, or who are colour blind.
 
    Alt text
       A short description of an image in the ``alt`` attribute. Screen readers read
       it aloud, and it shows if the image cannot load.
 
    Attribute
-      Extra information inside an opening tag, such as ``href`` in
+      Extra information inside an opening tag, such as ``href="about.html"`` in
       ``<a href="about.html">``.
 
    Box model
@@ -447,7 +559,7 @@ Web design words
 
    Console
       The part of the browser developer tools that shows JavaScript messages and
-      errors. Open it with **F12**.
+      errors. Open developer tools with **F12** and choose the Console tab.
 
    CSS
       Cascading Style Sheets: the language that controls how a web page looks
@@ -459,11 +571,11 @@ Web design words
 
    Element
       An opening tag, its content and its closing tag together, such as
-      ``<p>Hello</p>``.
+      ``<p>Hello</p>``. (Some elements, such as ``<img>``, have only one tag.)
 
    Event
-      Something that happens on a page, such as a click or a key press, that
-      JavaScript can respond to.
+      An action on a page, such as a click or a key press, that JavaScript can
+      respond to.
 
    Flexbox
       A CSS layout tool that puts boxes in a row or column and controls their
@@ -481,9 +593,8 @@ Web design words
       Clickable text or an image that takes you to another page or website. Made
       with the ``<a>`` tag.
 
-   Id
-      A unique name for one element (``id="menu"``). In CSS and JavaScript an id
-      starts with a hash: ``#menu``.
+   ID
+      A unique name for one element (``id="menu"``). In CSS, an ID starts with a hash: ``#menu``.
 
    JavaScript
       The programming language that makes web pages interactive.
@@ -497,15 +608,17 @@ Web design words
       JavaScript, information about an object, such as ``textContent``.
 
    Responsive design
-      Designing a website so it works well on phones, tablets and computers.
+      A web design approach that makes a website work well on phones, tablets
+      and computers.
 
    Selector
       The part of a CSS rule that chooses which elements to style, such as ``h1``,
       ``.card`` or ``#menu``.
 
    Semantic HTML
-      Using tags that describe the meaning of content, such as ``<header>``,
-      ``<nav>``, ``<main>`` and ``<footer>``, instead of plain ``<div>`` tags.
+      A way of writing HTML that uses tags to describe the meaning of content,
+      such as ``<header>``, ``<nav>``, ``<main>`` and ``<footer>``, instead of
+      plain ``<div>`` tags.
 
    Site map
       A diagram that shows all the pages of a website and how they link together.
@@ -517,7 +630,8 @@ Web design words
       User interface: what users see and click, such as buttons, menus and colours.
 
    URL
-      A web address, such as ``https://www.example.com/about.html``.
+      Uniform Resource Locator: a web address, such as
+      ``https://www.example.com/about.html``.
 
    UX
       User experience: how easy and enjoyable a website is to use.
@@ -533,22 +647,52 @@ Web design words
       A simple sketch of a page layout that shows where things go, without colours
       or images.
 
-----
+   Server
+      A computer that stores websites and sends their files to your browser when
+      you ask for a page.
 
-Test yourself
--------------
+   Code editor
+      A program for writing code, such as VS Code, with helpful features like
+      colour-coded text and auto-complete.
 
-.. flashcards:: Key words from all three units
-   :id: y10mm-glossary-mix
-   :shuffle:
+   File path
+      The address of a file. A relative path, such as ``images/dog.jpg``, starts
+      from the folder the current page is in.
 
-   Easing | Speeding up and slowing down gradually, instead of moving at one speed
-   Spacing | How far an object moves between one frame and the next
-   Delay | How long a frame stays on screen before the next one
-   Hierarchy | Arranging elements so the audience sees the most important thing first
-   Contrast ratio | A number that shows how readable text is on its background (normal text needs 4.5 : 1)
-   Call to action | Words that tell the audience what to do next
-   Selector | The part of a CSS rule that chooses which elements to style
-   Media query | A CSS rule that only applies at certain screen sizes
-   Alt text | A short description of an image, read aloud by screen readers
-   Wireframe | A simple sketch of a page layout that shows where things go
+   Padding
+      A part of the box model: the space inside an element, between its content
+      and its border.
+
+   Margin
+      A part of the box model: the space outside an element's border, which
+      pushes other elements away.
+
+   Block element
+      An HTML element that starts on a new line and takes up the full width
+      available, such as ``<p>`` or ``<div>``.
+
+   Inline element
+      An HTML element that sits inside a line of text and only takes up the
+      width it needs, such as ``<a>`` or ``<strong>``.
+
+   Usability
+      A way to judge a website: how easily users can find what they need and do
+      what they came to do.
+
+   Functionality
+      A way to judge a website: whether every part works as it should, such as
+      links, buttons and forms.
+
+   Aesthetics
+      A way to judge a website: how attractive it looks and whether its style
+      suits the audience.
+
+   Method
+      In JavaScript, an action that an object can do. You call a method with
+      brackets after its name, such as ``console.log("Hello")``,
+      ``document.querySelector("#menu")`` or
+      ``button.addEventListener("click", showMenu)``.
+
+   Debugging
+      The process of finding and fixing mistakes (bugs) in code.
+

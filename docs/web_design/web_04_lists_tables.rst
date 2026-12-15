@@ -9,6 +9,13 @@ Lists, tables and media
    * Embed video and audio
    * Use a simple form
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Tag`: a keyword in angle brackets, such as <p>
+   * :term:`Element`: an opening tag, its content and its closing tag
+   * :term:`Attribute`: extra information in an opening tag, such as href="..."
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

@@ -10,6 +10,16 @@ What is graphic design?
    * Choose the right Adobe program for a design job
    * Research how a brand uses design to communicate its values
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Design brief`: the client's instructions for a design
+   * :term:`Client`: the person or organisation you design for
+   * :term:`Design process`: investigate, generate ideas, plan, produce, evaluate
+   * :term:`Audience`: the people who view, read or use a media product
+   * :term:`Brand`: the name, logo and look that identify a company
+   * :term:`Vector image`: a picture made of lines and curves; it stays sharp at any size
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

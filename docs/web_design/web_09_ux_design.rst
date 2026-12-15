@@ -11,6 +11,19 @@ UX and UI design: planning a website
    * Draw a site map and wireframes
    * Compare and evaluate different design ideas
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`UX`: user experience: how easy and enjoyable a site is to use
+   * :term:`UI`: user interface: what users see and click
+   * :term:`Usability`: how easily users can do what they came to do
+   * :term:`Functionality`: whether every part of a site works
+   * :term:`Accessibility`: making websites that everyone can use
+   * :term:`Aesthetics`: how attractive a site looks
+   * :term:`Site map`: a diagram of all the pages and how they link
+   * :term:`Wireframe`: a simple sketch of a page layout
+   * :term:`Criteria`: the rules used to judge whether a design is successful
+
 .. container:: lesson-paths
 
    .. admonition:: Core path

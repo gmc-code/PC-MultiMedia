@@ -11,6 +11,18 @@ Advertising, persuasion and social media
    * Explain what a brand is and how businesses use social media to build one
    * Plan a social media campaign and write an analytical essay on an ad
 
+.. dropdown:: Key words for this lesson
+   :icon: book
+
+   * :term:`Audience`: the people who view, read or use a media product
+   * :term:`Purpose`: what a product is for: inform, persuade, entertain or teach
+   * :term:`Ethos`: persuading through trust and credibility
+   * :term:`Pathos`: persuading through emotion
+   * :term:`Logos`: persuading through logic and facts
+   * :term:`Weasel words`: words that sound strong but promise little
+   * :term:`Brand`: the name, logo and look that identify a company
+   * :term:`Campaign`: a set of ads or posts with the same message and look
+
 .. container:: lesson-paths
 
    .. admonition:: Core path
