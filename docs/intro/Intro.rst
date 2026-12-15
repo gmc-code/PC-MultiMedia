@@ -9,7 +9,7 @@ Read this page first so you know how to get the most out of it.
 .. admonition:: In this course you will
 
    * make **animated GIFs** in Photoshop
-   * design **social media posts** for a real client
+   * design **social media posts** for a client
    * build your own **website** with HTML, CSS and JavaScript
 
    See the :doc:`/course/course_overview` for the full plan and how you are
@@ -39,7 +39,7 @@ Every lesson follows the same pattern, so you always know where you are.
      - Interactive tools that let you try the idea straight away, right on the
        page.
    * - **Tutorial**
-     - Step-by-step instructions to follow in Photoshop or VS Code. Do one step
+     - Step-by-step instructions to follow in Photoshop or VS Code/Adobe DreamWeaver. Do one step
        at a time and tick it off.
    * - **Check your understanding**
      - Quick quizzes at the bottom. You get feedback straight away. They are not
@@ -120,32 +120,26 @@ Useful keyboard shortcuts
 
 .. list-table::
    :header-rows: 1
-   :widths: 35 35 30
+   :widths: 35 65
 
    * - Action
      - Windows
-     - Mac
    * - Save
      - **Ctrl + S**
-     - **Cmd + S**
    * - Undo
      - **Ctrl + Z**
-     - **Cmd + Z**
    * - Redo
      - **Ctrl + Shift + Z** (Photoshop) or **Ctrl + Y**
-     - **Cmd + Shift + Z**
    * - Copy and paste
      - **Ctrl + C**, **Ctrl + V**
-     - **Cmd + C**, **Cmd + V**
    * - Zoom in and out in a web page
      - **Ctrl +** and **Ctrl -**
-     - **Cmd +** and **Cmd -**
    * - Open the browser developer tools
      - **F12**
-     - **Cmd + Option + I**
+       **Ctrl + Shift + I**
    * - Search this website
      - Use the search box at the top of the menu
-     -
+
 
 ----
 
@@ -154,6 +148,8 @@ Quick check
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 

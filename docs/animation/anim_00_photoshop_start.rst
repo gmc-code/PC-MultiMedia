@@ -262,29 +262,23 @@ Useful shortcuts
 
 .. list-table::
    :header-rows: 1
-   :widths: 34 33 33
+   :widths: 40 60
 
    * - Job
      - Windows
-     - Mac
    * - Free Transform (resize, rotate)
      - Ctrl + T, then Enter
-     - Cmd + T, then Return
    * - Deselect (remove the "marching ants")
      - Ctrl + D
-     - Cmd + D
    * - Undo (press again to step further back)
      - Ctrl + Z
-     - Cmd + Z
    * - Copy / paste
      - Ctrl + C / Ctrl + V
-     - Cmd + C / Cmd + V
    * - Invert a mask or selection colour
      - Ctrl + I
-     - Cmd + I
    * - Zoom in / out
      - Ctrl + plus / Ctrl + minus
-     - Cmd + plus / Cmd + minus
+
 
 .. tip::
 
@@ -489,6 +483,7 @@ Check your understanding
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
    :shuffle-questions:
 
    .. multichoice::

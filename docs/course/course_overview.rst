@@ -3,13 +3,13 @@ Year 10 Multimedia: course guide
 ==================================
 
 Welcome to Multimedia. In this subject you will make **animations**, design
-**graphics** for social media and build your own **website**. You will also
+**graphics** for social media and build your own **website pages**. You will also
 learn to plan your work, test it and say what you would do better next time.
 
 .. admonition:: What you will be able to do by the end
 
-   * Plan and make an animated GIF that tells a short story or sends a message
-   * Design social media graphics for a real client, using a design brief
+   * Plan and make an animated GIF that tells a short story or presents a message
+   * Design social media graphics for a client, using a design brief
    * Build a small website with HTML and CSS, and add a little JavaScript
    * Use design words to explain and judge your work and the work of others
    * Use images, music and fonts legally and give credit to their creators
@@ -67,6 +67,12 @@ Assessment
    * - Web design
      - Website portfolio
      - Wireframes, the website folder (HTML, CSS, images) and a testing table
+   * - Exam
+     -
+     -
+
+
+----
 
 How your work is judged
 ~~~~~~~~~~~~~~~~~~~~~~~
@@ -162,6 +168,8 @@ Quick check
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 

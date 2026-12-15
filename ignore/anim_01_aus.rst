@@ -44,6 +44,7 @@ screen.
         :class-container: sd-dropdown-container
 
         .. tab-set::
+            :class: bordered-tabs
 
             .. tab-item:: Q1
 

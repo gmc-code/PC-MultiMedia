@@ -61,6 +61,7 @@ Each time you start, you get 10 questions picked at random.
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
    :shuffle-questions:
    :num-questions: 10
 
@@ -265,6 +266,8 @@ Revise: :doc:`anim_01_what_is_animation`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -369,6 +372,8 @@ Revise: :doc:`anim_02_principles`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -404,6 +409,8 @@ Revise: :doc:`anim_03_photoshop_timeline`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -466,6 +473,8 @@ Revise: :doc:`anim_04_bouncing_ball`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -531,6 +540,8 @@ Revise: :doc:`anim_05_tweening_banner`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -619,6 +630,8 @@ Revise: :doc:`anim_06_telling_a_story`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -686,6 +699,8 @@ Revise: :doc:`anim_07_shots_and_angles`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 

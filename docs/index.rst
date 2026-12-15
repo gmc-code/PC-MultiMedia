@@ -58,4 +58,4 @@ New here? Start with :doc:`intro/Intro`.
     :maxdepth: 1
     :caption: Teacher notes:
 
-    teacher/teacher_index.rst
+    .. teacher/teacher_index.rst

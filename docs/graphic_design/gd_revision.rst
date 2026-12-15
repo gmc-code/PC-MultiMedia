@@ -50,6 +50,7 @@ Mixed quiz
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
    :shuffle-questions:
    :num-questions: 10
 
@@ -231,6 +232,8 @@ Revise: :doc:`gd_01_elements_principles`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -290,6 +293,8 @@ Revise: :doc:`gd_02_colour`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -384,6 +389,8 @@ Revise: :doc:`gd_03_typography`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -432,6 +439,8 @@ Revise: :doc:`gd_04_images_copyright`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -523,6 +532,8 @@ Revise: :doc:`gd_05_social_post_tutorial`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -589,6 +600,8 @@ Revise: :doc:`gd_06_photo_editing`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 

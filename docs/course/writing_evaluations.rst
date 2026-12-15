@@ -187,6 +187,7 @@ Weak and strong answers
 Read each pair. What makes the strong answer better?
 
 .. tab-set::
+   :class: bordered-tabs
 
    .. tab-item:: Animation
 

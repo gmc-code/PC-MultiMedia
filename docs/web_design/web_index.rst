@@ -85,7 +85,7 @@ For the full lists with worked examples, see the :doc:`web_ref_html` and the
 What you need
 -------------
 
-* **Visual Studio Code** (VS Code), or the code editor your school uses
+* **Visual Studio Code** (VS Code), or **Adobe DreamWeaver**
 * A web browser such as **Chrome**, **Edge** or **Firefox**
 * Optional: the **Live Server** extension for VS Code, which refreshes your page
   every time you save

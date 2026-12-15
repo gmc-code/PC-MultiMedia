@@ -43,6 +43,7 @@ Choose a client
 ---------------
 
 .. tab-set::
+   :class: bordered-tabs
 
    .. tab-item:: Riverbend Community Garden
 

@@ -311,6 +311,7 @@ Check your understanding
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
    :shuffle-questions:
 
    .. multichoice::

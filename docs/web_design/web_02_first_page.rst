@@ -384,6 +384,7 @@ Put the lines of this page in the correct order.
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
    :shuffle-questions:
 
    .. multichoice::

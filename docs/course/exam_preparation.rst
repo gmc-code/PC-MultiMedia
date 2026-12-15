@@ -113,6 +113,7 @@ Practice: multiple choice
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
    :shuffle-questions:
 
    .. multichoice::

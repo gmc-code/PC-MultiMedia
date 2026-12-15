@@ -50,6 +50,7 @@ Mixed quiz
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
    :shuffle-questions:
    :num-questions: 10
 
@@ -259,6 +260,8 @@ Revise: :doc:`web_01_how_the_web_works`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -317,6 +320,8 @@ Revise: :doc:`web_02_first_page`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -370,6 +375,8 @@ Revise: :doc:`web_03_text_links_images`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -429,6 +436,8 @@ Revise: :doc:`web_04_lists_tables`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -482,6 +491,8 @@ Revise: :doc:`web_05_css_basics`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -551,6 +562,8 @@ Revise: :doc:`web_06_box_model`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -599,6 +612,8 @@ Revise: :doc:`web_07_layout_flexbox`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -658,6 +673,8 @@ Revise: :doc:`web_08_responsive_accessibility`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -737,6 +754,8 @@ Revise: :doc:`web_09_ux_design`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 
@@ -798,6 +817,8 @@ Revise: :doc:`web_10_javascript`
 
 .. mcqgroup::
    :show-instant-feedback:
+   :enable-instant-feedback:
+   :shuffle-questions:
 
    .. multichoice::
 

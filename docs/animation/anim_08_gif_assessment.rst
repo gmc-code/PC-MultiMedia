@@ -43,6 +43,7 @@ client wants, who the audience is, and any rules you must follow. Choose **one**
 brief.
 
 .. tab-set::
+   :class: bordered-tabs
 
    .. tab-item:: Brief A: Local hero
 

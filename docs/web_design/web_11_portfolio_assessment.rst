@@ -45,6 +45,7 @@ The brief
 Your teacher will tell you which option your class is doing.
 
 .. tab-set::
+   :class: bordered-tabs
 
    .. tab-item:: Option A: your portfolio
 

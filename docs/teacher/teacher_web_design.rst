@@ -15,7 +15,7 @@ playground, one to add the new skill to the student's own fact page or site.
      - Must finish in class
    * - :doc:`/web_design/web_01_how_the_web_works`
      - 1
-     - Folder and VS Code set up; Inspect "Try it"
+     - Folder and VS Code/Adobe DreamWeaver set up; Inspect "Try it"
    * - :doc:`/web_design/web_02_first_page`
      - 2
      - "About me" page (period 1); bug hunt (period 2)

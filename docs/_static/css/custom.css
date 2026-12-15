@@ -487,3 +487,16 @@ button.toggle-button .tb-icon {
         flex-wrap: wrap;
     }
 }
+
+
+/* Border around the whole tab set uisng :class: bordered-tabs*/
+
+:root {
+  --tab-border: #aaaaaa;
+}
+
+.sd-tab-set.bordered-tabs {
+  border: 1px solid var(--tab-border);
+  border-radius: 8px;
+  padding: 0 1em 0.5em;
+}
